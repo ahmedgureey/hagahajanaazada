@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "_note": "Religious content bundled for offline use. Source: Phase 1 research document (content/*.md). ALL items are DRAFT until approved by a qualified Shafiʿi scholar. Never edit arabicOriginal except to apply a scholar's correction. This is a sample of the Phase 1 items; the full washing/shrouding/prayer modules are added in a later phase.",
+  "items": [
+    {
+      "id": "prep_04",
+      "step": 1,
+      "category": "preparation",
+      "gender": "both",
+      "title": {
+        "ar": "تغميض عيني الميت",
+        "so": "Isku qabashada indhaha meydka",
+        "en": "Closing the eyes of the deceased"
+      },
+      "arabicOriginal": null,
+      "explanation": {
+        "ar": "إذا تُيُقِّن الموتُ غُمِّضت عيناه برفق، ويُدعى له بخير، لأن الملائكة يؤمِّنون على ما يُقال.",
+        "so": "Marka la hubiyo in qofku dhintay, indhihiisa si tartiib ah ayaa loo isku qabtaa, waxaana loogu duceeyaa khayr, maxaa yeelay malaa'igtu waxay \"aamiin\" ku dhahaan waxa la yiraahdo.",
+        "en": "Once death is certain, gently close the eyes and pray for good for the deceased, because the angels say “Āmīn” to what is said."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Umm Salamah", "so": "Umm Salama", "ar": "أم سلمة" } },
+        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "prep_05",
+      "step": 2,
+      "category": "preparation",
+      "gender": "both",
+      "title": {
+        "ar": "شدُّ اللحيين بعصابة",
+        "so": "Xiridda daanka",
+        "en": "Tying the jaw"
+      },
+      "arabicOriginal": null,
+      "explanation": {
+        "ar": "يُشدُّ لحياه بعصابة عريضة تُربط فوق رأسه، لئلا يبقى فمه مفتوحًا.",
+        "so": "Daanka waxaa lagu xiraa maro ballaaran oo laga soo wareejiyo garka hoostiisa laguna xiro madaxa korkiisa, si afku u xirmo.",
+        "en": "Tie the jaw with a broad strip of cloth passed under the chin and knotted on top of the head, so the mouth does not stay open."
+      },
+      "ruling": "mustahabb",
+      "references": [
+        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } },
+        { "source": { "en": "al-Majmūʿ", "so": "Al-Majmuuc", "ar": "المجموع" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "wash_m_06",
+      "step": 6,
+      "category": "washing",
+      "gender": "male",
+      "title": {
+        "ar": "توضئة الميت",
+        "so": "Weysaynta meydka",
+        "en": "Giving the deceased wuḍūʾ"
+      },
+      "arabicOriginal": null,
+      "explanation": {
+        "ar": "يُوضِّئه كوضوء الحي، ويُميل رأسه في المضمضة والاستنشاق لئلا يصل الماء إلى باطنه.",
+        "so": "Waxaa loo weyseeyaa sida qofka nool: wejiga, gacmaha ilaa xusulka, madax-marinta, kadibna cagaha ilaa canqowga. Marka afka iyo sanka biyo la marinayo, madaxa waa la janjeeriyaa si biyuhu aysan gudaha ugu gelin.",
+        "en": "Perform wuḍūʾ for him as for a living person: face, arms to the elbows, wipe the head, feet to the ankles. When rinsing mouth and nose, tilt the head so water does not enter the body."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "al-Bukhārī & Muslim", "so": "Bukhaari iyo Muslim", "ar": "البخاري ومسلم" }, "detail": { "en": "Umm ʿAṭiyyah", "so": "Umm Cadiyya", "ar": "أم عطية" } },
+        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "wash_f_05",
+      "step": 5,
+      "category": "washing",
+      "gender": "female",
+      "title": {
+        "ar": "ضفر شعرها ثلاثة قرون",
+        "so": "Timaheeda oo saddex tidcood laga dhigo",
+        "en": "Braiding the hair into three plaits"
+      },
+      "arabicOriginal": null,
+      "explanation": {
+        "ar": "بعد الغسل يُسرَّح شعرها برفق، ويُضفر ثلاثة قرون، وتُلقى خلفها.",
+        "so": "Maydhista kadib, timaheeda si tartiib ah ayaa loo shanleeyaa, waxaana laga dhigaa saddex tidcood, kadibna gadaasheeda ayaa la dhigaa.",
+        "en": "After washing, comb her hair gently, braid it into three plaits and lay them behind her."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Ṣaḥīḥ al-Bukhārī", "so": "Saxiix al-Bukhaari", "ar": "صحيح البخاري" }, "detail": { "en": "Umm ʿAṭiyyah", "so": "Umm Cadiyya", "ar": "أم عطية" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "dua_02",
+      "step": 1,
+      "category": "supplication",
+      "gender": "both",
+      "title": {
+        "ar": "عند سماع خبر الوفاة",
+        "so": "Marka la maqlo geeri",
+        "en": "On hearing of a death"
+      },
+      "arabicOriginal": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+      "explanation": {
+        "ar": "يُسنُّ لمن أصيب بموت قريب أن يسترجع ويدعو بهذا الدعاء.",
+        "so": "Qofka geeri ku dhacday waxaa sunno u ah inuu yiraahdo istirjaaca oo ku duceeyo ducadan.",
+        "en": "Whoever is struck by a death should say the istirjāʿ and make this supplication."
+      },
+      "translation": {
+        "so": "Annagu Allaah baan leenahay, xaggiisaana waan u noqon doonnaa. Allow igu ajar sii musiibadayda, oo iigu beddel wax ka khayr badan.",
+        "en": "Indeed we belong to Allah and to Him we shall return. O Allah, reward me in my affliction and replace it for me with something better."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Qur'an, al-Baqarah 2:155–157", "so": "Qur'aanka, Al-Baqara 2:155–157", "ar": "القرآن الكريم، البقرة ١٥٥–١٥٧" } },
+        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Umm Salamah", "so": "Umm Salama", "ar": "أم سلمة" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "dua_06",
+      "step": 2,
+      "category": "supplication",
+      "gender": "male",
+      "title": {
+        "ar": "الدعاء للميت بعد التكبيرة الثالثة",
+        "so": "Ducada meydka kadib takbiirta saddexaad",
+        "en": "Supplication after the third takbīr"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ",
+      "explanation": {
+        "ar": "يُقال في صلاة الجنازة بعد التكبيرة الثالثة للميت الذكر.",
+        "so": "Waxaa la yiraahdaa salaadda janaasada, takbiirta saddexaad kadib, marka meydku nin yahay.",
+        "en": "Said in the funeral prayer after the third takbīr, for a deceased man."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf oo u naxariiso, caafimaad sii oo cafis u fal. Sharaf u yeel martiqaadkiisa, una ballaari meesha uu galayo. Ku maydh biyo, baraf iyo roobdhagax, kana nadiifi gafafka sida aad maradda cad uga nadiifisay wasakhda. U beddel guri ka khayr badan gurigiisii, ehel ka khayr badan ehelkiisii, iyo xaas ka khayr badan xaaskiisii. Geli Jannada, kana magangeli cadaabka qabriga iyo cadaabka Naarta.",
+        "en": "O Allah, forgive him and have mercy on him, keep him safe and pardon him. Honour his reception and make his entrance wide. Wash him with water, snow and hail, and cleanse him of sins as You cleanse a white garment of dirt. Give him a home better than his home, a family better than his family, and a spouse better than his spouse. Admit him to Paradise and protect him from the punishment of the grave and the punishment of the Fire."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "ʿAwf ibn Mālik", "so": "Cawf ibn Maalik", "ar": "عوف بن مالك" } },
+        { "source": { "en": "al-Adhkār (al-Nawawī)", "so": "Al-Adhkaar (Imaam Nawawi)", "ar": "الأذكار للنووي" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "dua_07",
+      "step": 2,
+      "category": "supplication",
+      "gender": "female",
+      "title": {
+        "ar": "الدعاء للميتة بعد التكبيرة الثالثة",
+        "so": "Ducada haweeneyda dhimatay kadib takbiirta saddexaad",
+        "en": "Supplication after the third takbīr (woman)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مُدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهَا دَارًا خَيْرًا مِنْ دَارِهَا، وَأَهْلًا خَيْرًا مِنْ أَهْلِهَا، وَأَدْخِلْهَا الْجَنَّةَ، وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ",
+      "explanation": {
+        "ar": "يُقال في صلاة الجنازة بعد التكبيرة الثالثة للميتة الأنثى. (عبارة «وزوجًا خيرًا من زوجها» محذوفة بانتظار قرار العالم المراجِع — rev_17.)",
+        "so": "Waxaa la yiraahdaa salaadda janaasada, takbiirta saddexaad kadib, marka meydku haweeney yahay. (Erayga \"xaas ka khayr badan\" waa laga saaray ilaa sheekhu go'aan ka gaaro — rev_17.)",
+        "en": "Said in the funeral prayer after the third takbīr, for a deceased woman. (The phrase “a spouse better than her spouse” is omitted pending the reviewing scholar's decision — rev_17.)"
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf oo u naxariiso, caafimaad sii oo cafis u fal. Sharaf u yeel martiqaadkeeda, una ballaari meesha ay galayso. Ku maydh biyo, baraf iyo roobdhagax, kana nadiifi gafafka sida aad maradda cad uga nadiifisay wasakhda. U beddel guri ka khayr badan gurigeedii, iyo ehel ka khayr badan ehelkeedii. Geli Jannada, kana magangeli cadaabka qabriga iyo cadaabka Naarta.",
+        "en": "O Allah, forgive her and have mercy on her, keep her safe and pardon her. Honour her reception and make her entrance wide. Wash her with water, snow and hail, and cleanse her of sins as You cleanse a white garment of dirt. Give her a home better than her home and a family better than her family. Admit her to Paradise and protect her from the punishment of the grave and the punishment of the Fire."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Ṣaḥīḥ Muslim (feminine adaptation)", "so": "Saxiix Muslim (qaabka dheddigga)", "ar": "صحيح مسلم (بصيغة المؤنث)" }, "detail": { "en": "ʿAwf ibn Mālik", "so": "Cawf ibn Maalik", "ar": "عوف بن مالك" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    },
+    {
+      "id": "dua_14",
+      "step": 3,
+      "category": "supplication",
+      "gender": "both",
+      "title": {
+        "ar": "عند زيارة القبور",
+        "so": "Booqashada qubuurta",
+        "en": "Visiting the graves"
+      },
+      "arabicOriginal": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَلَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+      "explanation": {
+        "ar": "يُسنُّ للرجال قول هذا الدعاء عند زيارة القبور.",
+        "so": "Waxaa sunno u ah ragga inay yiraahdaan ducadan marka ay booqdaan qubuurta.",
+        "en": "It is Sunnah for men to say this when visiting graves."
+      },
+      "translation": {
+        "so": "Nabadgelyo korkiinna ha ahaato, dadka degan guryahan ee mu'miniinta iyo muslimiinta ah. Annaguna, haddii Allaah idmo, waan idin raaci doonnaa. Waxaan Allaah weydiisanayaa caafimaad annaga iyo idinkaba.",
+        "en": "Peace be upon you, O inhabitants of these dwellings, believers and Muslims. We shall, if Allah wills, join you. I ask Allah for well-being for us and for you."
+      },
+      "ruling": "sunnah",
+      "references": [
+        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Buraydah", "so": "Burayda", "ar": "بريدة" } }
+      ],
+      "illustration": null,
+      "verification": "draft"
+    }
+  ]
+}

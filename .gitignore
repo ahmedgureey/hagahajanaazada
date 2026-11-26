@@ -1,0 +1,7 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local Claude Code settings (may contain machine-specific data)
+.claude/settings.local.json

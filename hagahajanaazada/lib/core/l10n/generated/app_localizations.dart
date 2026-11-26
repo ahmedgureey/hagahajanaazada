@@ -1,0 +1,546 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations_ar.dart';
+import 'app_localizations_en.dart';
+import 'app_localizations_so.dart';
+
+// ignore_for_file: type=lint
+
+/// Callers can lookup localized strings with an instance of AppLocalizations
+/// returned by `AppLocalizations.of(context)`.
+///
+/// Applications need to include `AppLocalizations.delegate()` in their app's
+/// `localizationDelegates` list, and the locales they support in the app's
+/// `supportedLocales` list. For example:
+///
+/// ```dart
+/// import 'generated/app_localizations.dart';
+///
+/// return MaterialApp(
+///   localizationsDelegates: AppLocalizations.localizationsDelegates,
+///   supportedLocales: AppLocalizations.supportedLocales,
+///   home: MyApplicationHome(),
+/// );
+/// ```
+///
+/// ## Update pubspec.yaml
+///
+/// Please make sure to update your pubspec.yaml to include the following
+/// packages:
+///
+/// ```yaml
+/// dependencies:
+///   # Internationalization support.
+///   flutter_localizations:
+///     sdk: flutter
+///   intl: any # Use the pinned version from flutter_localizations
+///
+///   # Rest of dependencies
+/// ```
+///
+/// ## iOS Applications
+///
+/// iOS applications define key application metadata, including supported
+/// locales, in an Info.plist file that is built into the application bundle.
+/// To configure the locales supported by your app, you’ll need to edit this
+/// file.
+///
+/// First, open your project’s ios/Runner.xcworkspace Xcode workspace file.
+/// Then, in the Project Navigator, open the Info.plist file under the Runner
+/// project’s Runner folder.
+///
+/// Next, select the Information Property List item, select Add Item from the
+/// Editor menu, then select Localizations from the pop-up menu.
+///
+/// Select and expand the newly-created Localizations item then, for each
+/// locale your application supports, add a new item and select the locale
+/// you wish to add from the pop-up menu in the Value field. This list should
+/// be consistent with the languages listed in the AppLocalizations.supportedLocales
+/// property.
+abstract class AppLocalizations {
+  AppLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+
+  final String localeName;
+
+  static AppLocalizations of(BuildContext context) {
+    return Localizations.of<AppLocalizations>(context, AppLocalizations)!;
+  }
+
+  static const LocalizationsDelegate<AppLocalizations> delegate =
+      _AppLocalizationsDelegate();
+
+  /// A list of this localizations delegate along with the default localizations
+  /// delegates.
+  ///
+  /// Returns a list of localizations delegates containing this delegate along with
+  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
+  /// and GlobalWidgetsLocalizations.delegate.
+  ///
+  /// Additional delegates can be added by appending to this list in
+  /// MaterialApp. This list does not have to be used at all if a custom list
+  /// of delegates is preferred or required.
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ];
+
+  /// A list of this localizations delegate's supported locales.
+  static const List<Locale> supportedLocales = <Locale>[
+    Locale('so'),
+    Locale('ar'),
+    Locale('en'),
+  ];
+
+  /// App brand name shown in headers.
+  ///
+  /// In en, this message translates to:
+  /// **'Hagaha Janaasada'**
+  String get appName;
+
+  /// Short tagline under the app name.
+  ///
+  /// In en, this message translates to:
+  /// **'Islamic funeral guide'**
+  String get appSubtitle;
+
+  /// Names the school of jurisprudence the content follows.
+  ///
+  /// In en, this message translates to:
+  /// **'Shafiʿi school'**
+  String get madhabLabel;
+
+  /// No description provided for @welcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome'**
+  String get welcomeTitle;
+
+  /// No description provided for @welcomeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This guide explains, step by step, how to wash, shroud, pray over and supplicate for a deceased Muslim — with dignity and respect.'**
+  String get welcomeBody;
+
+  /// No description provided for @chooseLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your language'**
+  String get chooseLanguage;
+
+  /// Primary button on the first-launch language screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Get started'**
+  String get getStarted;
+
+  /// No description provided for @homeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The deceased is…'**
+  String get homeTitle;
+
+  /// No description provided for @homeIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the gender of the deceased to see the right guidance.'**
+  String get homeIntro;
+
+  /// No description provided for @genderMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Male'**
+  String get genderMale;
+
+  /// No description provided for @genderFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Female'**
+  String get genderFemale;
+
+  /// No description provided for @genderMaleSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Guidance for a deceased man'**
+  String get genderMaleSubtitle;
+
+  /// No description provided for @genderFemaleSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Guidance for a deceased woman'**
+  String get genderFemaleSubtitle;
+
+  /// No description provided for @guideTitleMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Guide for a man'**
+  String get guideTitleMale;
+
+  /// No description provided for @guideTitleFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Guide for a woman'**
+  String get guideTitleFemale;
+
+  /// No description provided for @guideIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Follow the sections in order.'**
+  String get guideIntro;
+
+  /// No description provided for @sectionPreparation.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation & equipment'**
+  String get sectionPreparation;
+
+  /// No description provided for @sectionWashing.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing'**
+  String get sectionWashing;
+
+  /// No description provided for @sectionShrouding.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrouding'**
+  String get sectionShrouding;
+
+  /// No description provided for @sectionPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Janazah prayer'**
+  String get sectionPrayer;
+
+  /// No description provided for @sectionSupplications.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplications'**
+  String get sectionSupplications;
+
+  /// Number of steps in a guide section.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 step} other{{count} steps}}'**
+  String stepCount(int count);
+
+  /// No description provided for @stepProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {current} of {total}'**
+  String stepProgress(int current, int total);
+
+  /// No description provided for @comingNextPhase.
+  ///
+  /// In en, this message translates to:
+  /// **'This section will be added in the next development phase.'**
+  String get comingNextPhase;
+
+  /// No description provided for @navHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Home'**
+  String get navHome;
+
+  /// No description provided for @navGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Guide'**
+  String get navGuide;
+
+  /// No description provided for @navPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer'**
+  String get navPrayer;
+
+  /// No description provided for @navSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get navSettings;
+
+  /// No description provided for @back.
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get back;
+
+  /// No description provided for @next.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get next;
+
+  /// No description provided for @previous.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous'**
+  String get previous;
+
+  /// No description provided for @finish.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get finish;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get settingsLanguage;
+
+  /// No description provided for @settingsAbout.
+  ///
+  /// In en, this message translates to:
+  /// **'About the app'**
+  String get settingsAbout;
+
+  /// No description provided for @settingsAboutBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Version {version} · Shafiʿi school'**
+  String settingsAboutBody(String version);
+
+  /// No description provided for @settingsOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline access'**
+  String get settingsOffline;
+
+  /// No description provided for @settingsOfflineBody.
+  ///
+  /// In en, this message translates to:
+  /// **'All content is stored on this device. No internet needed.'**
+  String get settingsOfflineBody;
+
+  /// No description provided for @settingsReferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Islamic references'**
+  String get settingsReferences;
+
+  /// No description provided for @settingsReferencesBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Minhāj al-Ṭālibīn · al-Majmūʿ · al-Adhkār'**
+  String get settingsReferencesBody;
+
+  /// No description provided for @textSmaller.
+  ///
+  /// In en, this message translates to:
+  /// **'Smaller text'**
+  String get textSmaller;
+
+  /// No description provided for @textLarger.
+  ///
+  /// In en, this message translates to:
+  /// **'Larger text'**
+  String get textLarger;
+
+  /// No description provided for @settingsVerification.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification status'**
+  String get settingsVerification;
+
+  /// Accessibility label for the language switcher control.
+  ///
+  /// In en, this message translates to:
+  /// **'Change language'**
+  String get languageSwitcherLabel;
+
+  /// No description provided for @textDirectionLtr.
+  ///
+  /// In en, this message translates to:
+  /// **'Left to right'**
+  String get textDirectionLtr;
+
+  /// No description provided for @textDirectionRtl.
+  ///
+  /// In en, this message translates to:
+  /// **'Right to left'**
+  String get textDirectionRtl;
+
+  /// No description provided for @rulingLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Ruling:'**
+  String get rulingLabel;
+
+  /// No description provided for @rulingFardKifayah.
+  ///
+  /// In en, this message translates to:
+  /// **'Communal obligation'**
+  String get rulingFardKifayah;
+
+  /// No description provided for @rulingWajib.
+  ///
+  /// In en, this message translates to:
+  /// **'Obligatory'**
+  String get rulingWajib;
+
+  /// No description provided for @rulingSunnah.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunnah'**
+  String get rulingSunnah;
+
+  /// No description provided for @rulingMustahabb.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended'**
+  String get rulingMustahabb;
+
+  /// No description provided for @rulingMubah.
+  ///
+  /// In en, this message translates to:
+  /// **'Permissible'**
+  String get rulingMubah;
+
+  /// No description provided for @rulingMakruh.
+  ///
+  /// In en, this message translates to:
+  /// **'Disliked'**
+  String get rulingMakruh;
+
+  /// No description provided for @rulingHaram.
+  ///
+  /// In en, this message translates to:
+  /// **'Forbidden'**
+  String get rulingHaram;
+
+  /// No description provided for @rulingDisputed.
+  ///
+  /// In en, this message translates to:
+  /// **'Disputed'**
+  String get rulingDisputed;
+
+  /// No description provided for @verificationDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft — awaiting scholar review'**
+  String get verificationDraft;
+
+  /// No description provided for @verificationApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved by a Shafiʿi scholar'**
+  String get verificationApproved;
+
+  /// No description provided for @verificationNeedsRevision.
+  ///
+  /// In en, this message translates to:
+  /// **'Returned for revision'**
+  String get verificationNeedsRevision;
+
+  /// No description provided for @draftBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'Religious content is a draft awaiting approval by a Shafiʿi scholar.'**
+  String get draftBanner;
+
+  /// No description provided for @contentWithheld.
+  ///
+  /// In en, this message translates to:
+  /// **'This content is awaiting scholar approval and is not shown yet.'**
+  String get contentWithheld;
+
+  /// No description provided for @translationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Meaning'**
+  String get translationLabel;
+
+  /// No description provided for @explanationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Explanation'**
+  String get explanationLabel;
+
+  /// No description provided for @referencesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'References'**
+  String get referencesLabel;
+
+  /// Shown when a supplication has no approved translation in the current language. Never replace with machine translation.
+  ///
+  /// In en, this message translates to:
+  /// **'An approved translation in this language is not available yet. The original Arabic is shown.'**
+  String get translationMissing;
+
+  /// No description provided for @explanationMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'This explanation is not yet available in your language.'**
+  String get explanationMissing;
+
+  /// No description provided for @contentLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'The guide content could not be loaded. Please reinstall the app.'**
+  String get contentLoadError;
+
+  /// No description provided for @supplicationsPreviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplications'**
+  String get supplicationsPreviewTitle;
+
+  /// No description provided for @arabicOriginalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Original Arabic text'**
+  String get arabicOriginalLabel;
+}
+
+class _AppLocalizationsDelegate
+    extends LocalizationsDelegate<AppLocalizations> {
+  const _AppLocalizationsDelegate();
+
+  @override
+  Future<AppLocalizations> load(Locale locale) {
+    return SynchronousFuture<AppLocalizations>(lookupAppLocalizations(locale));
+  }
+
+  @override
+  bool isSupported(Locale locale) =>
+      <String>['ar', 'en', 'so'].contains(locale.languageCode);
+
+  @override
+  bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
+
+AppLocalizations lookupAppLocalizations(Locale locale) {
+  // Lookup logic when only language code is specified.
+  switch (locale.languageCode) {
+    case 'ar':
+      return AppLocalizationsAr();
+    case 'en':
+      return AppLocalizationsEn();
+    case 'so':
+      return AppLocalizationsSo();
+  }
+
+  throw FlutterError(
+    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+    'an issue with the localizations generation tool. Please file an issue '
+    'on GitHub with a reproducible sample app and the gen-l10n configuration '
+    'that was used.',
+  );
+}

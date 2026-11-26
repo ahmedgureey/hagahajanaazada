@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "flutter-web",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d hagahajanaazada && flutter run --release -d web-server --web-hostname localhost --web-port 8080"],
+      "port": 8080
+    },
+    {
+      "name": "flutter-web-review",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "cd /d hagahajanaazada && flutter run --release --dart-define=SHOW_DRAFT_CONTENT=true -d web-server --web-hostname localhost --web-port 8081"],
+      "port": 8081
+    }
+  ]
+}

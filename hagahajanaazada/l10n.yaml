@@ -1,0 +1,15 @@
+# Flutter gen-l10n configuration — UI strings only.
+# Religious content is NOT stored here; it lives in assets/content/*.json
+# (see lib/features/content/).
+#
+# To add a language: add lib/core/l10n/arb/app_<code>.arb with every key,
+# then register it in lib/core/localization/app_language.dart.
+arb-dir: lib/core/l10n/arb
+template-arb-file: app_en.arb
+output-dir: lib/core/l10n/generated
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+untranslated-messages-file: build/l10n_untranslated.json
+preferred-supported-locales:
+  - so
