@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "module": "prayer",
+  "productionReady": false,
+  "_note": "Salat al-Janazah module. Source: Phase 1 research document (content/07_janazah_prayer.md, 08_supplications.md). Arabic recitations are copied from Phase 1 / content.json by a build script, never retyped; tests check the third-takbir supplications match the library (dua_06 / dua_07). ALL items are DRAFT until a qualified Shafiʿi scholar approves them. Open review items: rev_02 (Qur'anic text from verified mushaf), rev_13 (al-Fātiḥah after a later takbir), rev_16 (ending of ʿAwf's dua), rev_17 (\"a spouse better than her spouse\"), rev_28 (which side the head of the deceased points — not stated in the reviewed content).",
+  "equipment": [],
+  "items": [
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pp_ruling",
+      "sourceId": "salah_01",
+      "step": 10,
+      "category": "prayer_preparation",
+      "gender": "both",
+      "ruling": "fard_kifayah",
+      "title": {
+        "ar": "حكم صلاة الجنازة وفضلها",
+        "so": "Xukunka iyo fadliga salaadda janaasada",
+        "en": "Purpose, ruling and virtue"
+      },
+      "explanation": {
+        "ar": "صلاة الجنازة دعاء وشفاعة للميت، وهي فرض كفاية، ويسقط الفرض بصلاة ذكر واحد. وتُسنُّ فيها الجماعة وكثرة المصلين.",
+        "so": "Salaadda janaasadu waa duco iyo shafeeco loo sameeyo qofka dhintay. Waa fard kifaayo, waajibkuna wuxuu ku dhacaa haddii hal nin oo baaligh ah tukado. Waxaa sunno ah in jamaaco lagu tukado oo dad badani ka qayb galaan.",
+        "en": "The funeral prayer is a supplication and intercession for the deceased. It is a communal obligation, fulfilled when one adult male prays it. Praying it in congregation, with many people, is Sunnah."
+      },
+      "precautions": {
+        "ar": "عدد من يسقط بهم الفرض وصلاة النساء وحدهن مع وجود الرجال: تفصيل ينتظر التأكيد.",
+        "so": "Tirada waajibka ku dhacayo iyo haddii haween keligood tukadaan iyadoo rag joogo: faahfaahin sugaysa xaqiijin.",
+        "en": "How many fulfil the obligation, and women praying alone when men are present: details await confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "al-Bukhārī & Muslim",
+            "so": "Bukhaari iyo Muslim",
+            "ar": "البخاري ومسلم"
+          },
+          "detail": {
+            "en": "Abū Hurayrah — two qīrāṭs",
+            "so": "Abuu Hurayra — laba qiiraad",
+            "ar": "أبو هريرة — القيراطان"
+          }
+        },
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Ibn ʿAbbās — forty men",
+            "so": "Ibn Cabbaas — afartan nin",
+            "ar": "ابن عباس — أربعون رجلًا"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pp_conditions",
+      "sourceId": "salah_02",
+      "step": 20,
+      "category": "prayer_preparation",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "شروط صلاة الجنازة",
+        "so": "Shuruudaha salaadda janaasada",
+        "en": "Conditions"
+      },
+      "explanation": {
+        "ar": "يُشترط لها شروط سائر الصلوات: الطهارة من الحدث والنجس، وستر العورة، واستقبال القبلة. ويُشترط تقديم غسل الميت (أو تيممه عند العجز)، وألا يتقدم المصلي على الجنازة الحاضرة. وتجوز في كل وقت.",
+        "so": "Waxaa shardi u ah shuruudaha salaadaha kale: daahirnimo (weyso iyo nadaafad najaas ka ah), qarinta cawrada, iyo u jeedista qiblada. Waxaa kale oo shardi ah in meydka la maydho (ama la tayammumiyo haddii maydhis la waayo) ka hor, iyo in qofka tukanayaa uusan ka horreyn meydka joogo. Waa la tukan karaa wakhti kasta.",
+        "en": "It requires the conditions of all prayers: purity from ritual impurity and filth, covering the awrah, facing the qiblah. The deceased must be washed beforehand (or given tayammum if washing is impossible), and the worshipper must not stand ahead of a present body. It may be prayed at any time."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Majmūʿ",
+            "so": "Al-Majmuuc",
+            "ar": "المجموع"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pp_pillars",
+      "sourceId": "salah_04",
+      "step": 30,
+      "category": "prayer_preparation",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "الأركان والسنن",
+        "so": "Rukunnada iyo sunnooyinka",
+        "en": "Obligatory acts and Sunnah practices"
+      },
+      "explanation": {
+        "ar": "أركانها سبعة: النية، وأربع تكبيرات، والقيام للقادر، وقراءة الفاتحة، والصلاة على النبي ﷺ بعد الثانية، والدعاء للميت بعد الثالثة، والتسليمة الأولى. ومن سننها: رفع اليدين مع كل تكبيرة، والتعوذ، والإسرار بالقراءة، وترك دعاء الاستفتاح، والتسليمة الثانية. وليس فيها ركوع ولا سجود.",
+        "so": "Rukunnadeedu waa toddoba: niyadda, afarta takbiir, istaagga qofka awooda, akhriska Al-Faatixa, salaynta Nabiga ﷺ takbiirta labaad kadib, u ducaynta meydka takbiirta saddexaad kadib, iyo salaanta koowaad. Sunnooyinkeeda waxaa ka mid ah: gacmaha oo kor loo qaado takbiir kasta, isticaadada, akhris hoose, ducada furitaanka oo laga tago, iyo salaanta labaad. Rukuuc iyo sujuud ma leh.",
+        "en": "Its seven pillars: intention; four takbīrs; standing, for one able; reciting al-Fātiḥah; ṣalāh upon the Prophet ﷺ after the second; supplication for the deceased after the third; the first salām. Its Sunnahs include raising the hands at each takbīr, seeking refuge, silent recitation, omitting the opening supplication, and the second salām. It has no bowing or prostration."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pp_before",
+      "sourceId": "salah_02",
+      "step": 40,
+      "category": "prayer_preparation",
+      "gender": "both",
+      "ruling": "mustahabb",
+      "title": {
+        "ar": "التهيؤ قبل الصلاة",
+        "so": "Diyaargarowga ka hor salaadda",
+        "en": "Preparing before the prayer"
+      },
+      "explanation": {
+        "ar": "يتوضأ المصلي، ويتأكد من طهارة ثوبه ومكانه، ويستقبل القبلة. وتوضع الجنازة أمام الإمام بعد غسلها وتكفينها، ويُصفُّ المصلون خلفه، ويستحضر النية قبل التكبير.",
+        "so": "Qofka tukanaya ha weyseysto, ha hubiyo daahirnimada dharkiisa iyo meeshiisa, hana u jeesto qiblada. Meydka waxaa la dhigaa imaamka hortiisa kadib marka la maydho oo la kafano, kuwa tukanayaana gadaashiisa ayay safafka u galaan. Niyadda ha diyaariyo ka hor takbiirta.",
+        "en": "Make wuḍūʾ, make sure clothes and place are clean, and face the qiblah. The deceased, already washed and shrouded, is placed in front of the imam; worshippers line up behind him. Have the intention ready before the first takbīr."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pp_masbuq",
+      "sourceId": "salah_10",
+      "step": 50,
+      "category": "prayer_preparation",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "المسبوق",
+        "so": "Qofka soo daaha (masbuuqa)",
+        "en": "Joining late"
+      },
+      "explanation": {
+        "ar": "المسبوق يكبِّر ويقرأ الفاتحة وإن كان الإمام في غيرها، ثم يتبع الإمام، فإذا سلَّم الإمام تدارك ما بقي من التكبيرات بأذكارها.",
+        "so": "Qofka soo daaha wuxuu qaadaa takbiir oo akhriyaa Al-Faatixa xitaa haddii imaamku meel kale marayo, kadibna imaamka ayuu raacaa. Marka imaamku salaamo, wuxuu dhammaystiraa takbiirada ka dhimman iyo waxa lagu akhriyo.",
+        "en": "A latecomer says the takbīr and recites al-Fātiḥah even if the imam is at another stage, then follows the imam. After the imam's salām he completes the remaining takbīrs with their recitations."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/position_male.svg",
+      "verification": "draft",
+      "id": "pa_position_m",
+      "sourceId": "salah_03",
+      "step": 10,
+      "category": "prayer_arrangement",
+      "gender": "male",
+      "ruling": "sunnah",
+      "title": {
+        "ar": "موقف الإمام: عند رأس الرجل",
+        "so": "Meesha imaamka: madaxa ninka agtiisa",
+        "en": "Imam's position: at the head of a man"
+      },
+      "explanation": {
+        "ar": "يقف الإمام والمنفرد عند رأس الرجل. وتوضع الجنازة أمامه معترضة بينه وبين القبلة.",
+        "so": "Imaamka iyo qofka keligiis tukanayaa waxay istaagaan madaxa ninka agtiisa. Meydka waxaa la dhigaa hortiisa, isagoo u dhexeeya isaga iyo qiblada.",
+        "en": "The imam (or one praying alone) stands at the head of the deceased man. The body is placed crosswise in front of him, between him and the qiblah."
+      },
+      "precautions": {
+        "ar": "إلى أي جهة يكون رأس الميت لم يُذكر في المحتوى المراجَع؛ الرسم لا يحدد ذلك (rev_28).",
+        "so": "Dhinaca madaxa meydku u jeedo laguma sheegin content-ka la eegay; sawirku ma go'aamiyo (rev_28).",
+        "en": "Which side the head points to is not stated in the reviewed content; the diagram does not decide it (rev_28)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd & al-Tirmidhī",
+            "so": "Sunan Abii Daawuud iyo Tirmidi",
+            "ar": "سنن أبي داود والترمذي"
+          },
+          "detail": {
+            "en": "Anas",
+            "so": "Anas",
+            "ar": "أنس"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/position_female.svg",
+      "verification": "draft",
+      "id": "pa_position_f",
+      "sourceId": "salah_03",
+      "step": 10,
+      "category": "prayer_arrangement",
+      "gender": "female",
+      "ruling": "sunnah",
+      "title": {
+        "ar": "موقف الإمام: عند وسط المرأة",
+        "so": "Meesha imaamka: dhexda haweeneyda",
+        "en": "Imam's position: at the middle of a woman"
+      },
+      "explanation": {
+        "ar": "يقف الإمام والمنفرد عند عجيزة المرأة (وسطها). وتوضع الجنازة أمامه معترضة بينه وبين القبلة.",
+        "so": "Imaamka iyo qofka keligiis tukanayaa waxay istaagaan dhexda haweeneyda (sinta agteeda). Meydka waxaa la dhigaa hortiisa, isagoo u dhexeeya isaga iyo qiblada.",
+        "en": "The imam (or one praying alone) stands at the middle (hips) of the deceased woman. The body is placed crosswise in front of him, between him and the qiblah."
+      },
+      "precautions": {
+        "ar": "إلى أي جهة يكون رأس الميتة لم يُذكر في المحتوى المراجَع (rev_28).",
+        "so": "Dhinaca madaxa meydku u jeedo laguma sheegin content-ka la eegay (rev_28).",
+        "en": "Which side the head points to is not stated in the reviewed content (rev_28)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "al-Bukhārī & Muslim",
+            "so": "Bukhaari iyo Muslim",
+            "ar": "البخاري ومسلم"
+          },
+          "detail": {
+            "en": "Samurah ibn Jundub",
+            "so": "Samura ibn Jundub",
+            "ar": "سمرة بن جندب"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/qiblah.svg",
+      "verification": "draft",
+      "id": "pa_qiblah",
+      "sourceId": "salah_02",
+      "step": 20,
+      "category": "prayer_arrangement",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "استقبال القبلة",
+        "so": "U jeedista qiblada",
+        "en": "Facing the qiblah"
+      },
+      "explanation": {
+        "ar": "يستقبل الإمام والمصلون القبلة، والجنازة بينهم وبين القبلة، ولا يتقدم أحد على الجنازة.",
+        "so": "Imaamka iyo kuwa tukanayaa waxay u jeedaan qiblada, meydkuna wuxuu u dhexeeyaa iyaga iyo qiblada. Cidna kama horreyso meydka.",
+        "en": "The imam and worshippers face the qiblah, with the deceased between them and the qiblah. Nobody stands ahead of the body."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/rows.svg",
+      "verification": "draft",
+      "id": "pa_rows",
+      "sourceId": "salah_01",
+      "step": 30,
+      "category": "prayer_arrangement",
+      "gender": "both",
+      "ruling": "sunnah",
+      "title": {
+        "ar": "صفوف المصلين",
+        "so": "Safafka kuwa tukanaya",
+        "en": "Rows of worshippers"
+      },
+      "explanation": {
+        "ar": "يقف المصلون خلف الإمام صفوفًا، ويُسنُّ أن يُجعلوا ثلاثة صفوف فأكثر. ويجوز للنساء الصلاة خلف صفوف الرجال.",
+        "so": "Kuwa tukanayaa waxay safaf ahaan uga istaagaan imaamka gadaashiisa. Waxaa sunno ah in laga dhigo saddex saf ama ka badan. Haweenka waxaa u bannaan inay ka tukadaan safafka ragga gadaashooda.",
+        "en": "Worshippers stand behind the imam in rows; three or more rows is Sunnah. Women may pray behind the men's rows."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd & al-Tirmidhī",
+            "so": "Sunan Abii Daawuud iyo Tirmidi",
+            "ar": "سنن أبي داود والترمذي"
+          },
+          "detail": {
+            "en": "Mālik ibn Hubayrah",
+            "so": "Maalik ibn Hubayra",
+            "ar": "مالك بن هبيرة"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": null,
+      "verification": "draft",
+      "id": "pa_multiple",
+      "sourceId": "salah_12",
+      "step": 40,
+      "category": "prayer_arrangement",
+      "gender": "both",
+      "ruling": "mubah",
+      "title": {
+        "ar": "اجتماع الجنائز",
+        "so": "Meydad badan oo isku mar ah",
+        "en": "Several bodies at once"
+      },
+      "explanation": {
+        "ar": "يجوز أن يُصلَّى عليهم صلاة واحدة، ويُقدَّم إلى الإمام الرجل، ثم الصبي، ثم المرأة.",
+        "so": "Waa bannaan tahay in hal salaad lagu wada tukado. Imaamka waxaa u dhow ninka, kadib wiilka yar, kadib haweeneyda.",
+        "en": "One prayer may be performed for all. The man is placed nearest the imam, then a boy, then a woman."
+      },
+      "precautions": {
+        "ar": "الترتيب الكامل وصيغة النية للجمع ينتظران التأكيد.",
+        "so": "Kala horreynta oo dhammaystiran iyo erayga niyadda waxay sugayaan xaqiijin.",
+        "en": "The full ordering and the intention wording for several bodies await confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "al-Majmūʿ",
+            "so": "Al-Majmuuc",
+            "ar": "المجموع"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/takbir.svg",
+      "verification": "draft",
+      "id": "pt_takbir1",
+      "sourceId": "salah_05",
+      "step": 10,
+      "category": "prayer",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الأولى والفاتحة",
+        "so": "Takbiirta 1aad iyo Al-Faatixa",
+        "en": "First takbīr and al-Fātiḥah"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nأَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾ الرَّحْمَٰنِ الرَّحِيمِ ﴿٣﴾ مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾",
+      "explanation": {
+        "ar": "انوِ الصلاة على الميت بقلبك، وارفع يديك وكبِّر، وضع اليمنى على اليسرى، ولا تقرأ دعاء الاستفتاح. ثم تعوَّذ واقرأ الفاتحة سرًّا. النية والتكبير والفاتحة أركان، والرفع والتعوذ والإسرار سنن.",
+        "so": "Qalbiga ku niyeyso inaad ku tukanayso meydka, gacmaha kor u qaad oo dheh «Allaahu Akbar», midigta bidixda saar, ducada furitaankana ha akhriyin. Kadib isticaado oo si hoose u akhri Al-Faatixa. Niyadda, takbiirta iyo Al-Faatixa waa rukun; gacmo-qaadka, isticaadada iyo akhriska hoose waa sunno.",
+        "en": "Intend in your heart to pray over the deceased, raise your hands and say the takbīr, place the right hand over the left, and do not recite the opening supplication. Then seek refuge and recite al-Fātiḥah silently. Intention, takbīr and al-Fātiḥah are pillars; raising the hands, seeking refuge and silent recitation are Sunnah."
+      },
+      "translation": {
+        "so": "Waxaan Allaah ka magan galayaa shaydaanka la fogeeyay. — Magaca Allaah ee Naxariista Guud iyo Naxariista Gaarka leh. Mahad waxaa iska leh Allaah, Rabbiga caalamka. Naxariista Guud iyo Naxariista Gaarka leh. Boqorka Maalinta Abaal-marinta. Adiga keliya ayaan caabudnaa, Adiga keliya ayaan kaalmo weydiisanaa. Na hadee jidka toosan. Jidka kuwa aad nicmaysay, ee aan ahayn kuwa loo cadhooday iyo kuwa lumay.",
+        "en": "I seek refuge in Allah from Satan the outcast. — In the name of Allah, the Most Gracious, the Most Merciful. All praise is for Allah, Lord of the worlds; the Most Gracious, the Most Merciful; Master of the Day of Judgement. You alone we worship and You alone we ask for help. Guide us to the straight path — the path of those You have blessed, not of those who earned anger, nor of those who went astray."
+      },
+      "precautions": {
+        "ar": "النص القرآني يُستبدل بنص من مصحف موثَّق قبل النشر (rev_02). وجواز تأخير الفاتحة إلى تكبيرة لاحقة ينتظر قرار العالم (rev_13).",
+        "so": "Qoraalka Qur'aanka waa in laga keenaa mus-haf la hubiyay ka hor daabacaadda (rev_02). In Al-Faatixa dib loogu dhigi karo takbiir kale wuxuu sugayaa go'aanka sheekha (rev_13).",
+        "en": "The Qur'anic text must be replaced from a verified mushaf before publishing (rev_02). Whether al-Fātiḥah may be moved to a later takbīr awaits the scholar's decision (rev_13)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ al-Bukhārī",
+            "so": "Saxiix al-Bukhaari",
+            "ar": "صحيح البخاري"
+          },
+          "detail": {
+            "en": "Ibn ʿAbbās",
+            "so": "Ibn Cabbaas",
+            "ar": "ابن عباس"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Bukhārī & Muslim",
+            "so": "Bukhaari iyo Muslim",
+            "ar": "البخاري ومسلم"
+          },
+          "detail": {
+            "en": "al-Najāshī — four takbīrs",
+            "so": "Najaashi — afar takbiir",
+            "ar": "النجاشي — أربع تكبيرات"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/takbir.svg",
+      "verification": "draft",
+      "id": "pt_takbir2",
+      "sourceId": "salah_06",
+      "step": 20,
+      "category": "prayer",
+      "gender": "both",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الثانية والصلاة على النبي ﷺ",
+        "so": "Takbiirta 2aad iyo salaynta Nabiga ﷺ",
+        "en": "Second takbīr: ṣalāh upon the Prophet ﷺ"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nاللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ.",
+      "explanation": {
+        "ar": "كبِّر الثانية رافعًا يديك، ثم صلِّ على النبي ﷺ. أقلُّها «اللهم صلِّ على محمد» وهو ركن، والأكمل الصلاة الإبراهيمية.",
+        "so": "Takbiirta labaad qaad adigoo gacmaha kor u qaadaya, kadib ku salli Nabiga ﷺ. Ugu yaraan «Allaahumma salli calaa Muxammad» waa rukun; ta ugu dhammaystiran waa Salaadda Ibraahiimiyada.",
+        "en": "Say the second takbīr raising your hands, then send blessings upon the Prophet ﷺ. The minimum, «O Allah, send blessings upon Muhammad», is a pillar; the complete form is al-Ṣalāh al-Ibrāhīmiyyah."
+      },
+      "translation": {
+        "so": "Allow ku salli Muxammad iyo ehelka Muxammad sidaad ugu sallisay Ibraahiim iyo ehelka Ibraahiim; barakeeyna Muxammad iyo ehelka Muxammad sidaad u barakaysay Ibraahiim iyo ehelka Ibraahiim, caalamka dhexdiisa. Adigu waxaad tahay Mid la mahadiyo oo sharaf leh.",
+        "en": "O Allah, send blessings upon Muhammad and the family of Muhammad as You sent blessings upon Ibrāhīm and the family of Ibrāhīm; and bless Muhammad and the family of Muhammad as You blessed Ibrāhīm and the family of Ibrāhīm, among all the worlds. You are Praiseworthy, Glorious."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Abū Masʿūd al-Anṣārī",
+            "so": "Abuu Mascuud al-Ansaari",
+            "ar": "أبو مسعود الأنصاري"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/takbir.svg",
+      "verification": "draft",
+      "id": "pt_takbir3_m",
+      "sourceId": "salah_07",
+      "step": 30,
+      "category": "prayer",
+      "gender": "male",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الثالثة: الدعاء للميت",
+        "so": "Takbiirta 3aad: u ducaynta meydka",
+        "en": "Third takbīr: supplication for the deceased"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nاللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ، وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ، وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ، وَأَدْخِلْهُ الْجَنَّةَ، وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ",
+      "explanation": {
+        "ar": "كبِّر الثالثة، ثم ادعُ للميت بخصوصه. أقلُّ الدعاء ركن، والأفضل هذا الدعاء المأثور بصيغة المذكر.",
+        "so": "Takbiirta saddexaad qaad, kadibna si gaar ah ugu duceey meydka. Ugu yaraan ducadu waa rukun; waxaa ugu fiican ducadan la soo weriyay ee qaabka labka ah.",
+        "en": "Say the third takbīr, then supplicate specifically for the deceased. A minimal supplication is a pillar; best is this transmitted supplication, in the masculine form."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf oo u naxariiso, caafimaad sii oo cafis u fal. Sharaf u yeel martiqaadkiisa, una ballaari meesha uu galayo. Ku maydh biyo, baraf iyo roobdhagax, kana nadiifi gafafka sida aad maradda cad uga nadiifisay wasakhda. U beddel guri ka khayr badan gurigiisii, ehel ka khayr badan ehelkiisii, iyo xaas ka khayr badan xaaskiisii. Geli Jannada, kana magangeli cadaabka qabriga iyo cadaabka Naarta.",
+        "en": "O Allah, forgive him and have mercy on him, keep him safe and pardon him. Honour his reception and make his entrance wide. Wash him with water, snow and hail, and cleanse him of sins as You cleanse a white garment of dirt. Give him a home better than his home, a family better than his family, and a spouse better than his spouse. Admit him to Paradise and protect him from the punishment of the grave and the punishment of the Fire."
+      },
+      "precautions": {
+        "ar": "صيغة خاتمة الدعاء تنتظر قرار العالم (rev_16).",
+        "so": "Erayga dhammaadka ducada wuxuu sugayaa go'aanka sheekha (rev_16).",
+        "en": "The wording of the ending awaits the scholar's decision (rev_16)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "ʿAwf ibn Mālik",
+            "so": "Cawf ibn Maalik",
+            "ar": "عوف بن مالك"
+          }
+        },
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd",
+            "so": "Sunan Abii Daawuud",
+            "ar": "سنن أبي داود"
+          },
+          "detail": {
+            "en": "“Make the supplication sincere”",
+            "so": "“Ducada daacad uga dhiga”",
+            "ar": "«فأخلصوا له الدعاء»"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/takbir.svg",
+      "verification": "draft",
+      "id": "pt_takbir3_f",
+      "sourceId": "salah_07",
+      "step": 30,
+      "category": "prayer",
+      "gender": "female",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الثالثة: الدعاء للميتة",
+        "so": "Takbiirta 3aad: u ducaynta haweeneyda dhimatay",
+        "en": "Third takbīr: supplication for the deceased woman"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nاللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا، وَعَافِهَا وَاعْفُ عَنْهَا، وَأَكْرِمْ نُزُلَهَا، وَوَسِّعْ مُدْخَلَهَا، وَاغْسِلْهَا بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهَا مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ، وَأَبْدِلْهَا دَارًا خَيْرًا مِنْ دَارِهَا، وَأَهْلًا خَيْرًا مِنْ أَهْلِهَا، وَأَدْخِلْهَا الْجَنَّةَ، وَأَعِذْهَا مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ النَّارِ",
+      "explanation": {
+        "ar": "كبِّر الثالثة، ثم ادعُ للميتة بخصوصها بهذا الدعاء بصيغة المؤنث.",
+        "so": "Takbiirta saddexaad qaad, kadibna si gaar ah ugu duceey iyada ducadan oo qaabka dheddigga ah.",
+        "en": "Say the third takbīr, then supplicate specifically for her with this supplication in the feminine form."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf oo u naxariiso, caafimaad sii oo cafis u fal. Sharaf u yeel martiqaadkeeda, una ballaari meesha ay galayso. Ku maydh biyo, baraf iyo roobdhagax, kana nadiifi gafafka sida aad maradda cad uga nadiifisay wasakhda. U beddel guri ka khayr badan gurigeedii, iyo ehel ka khayr badan ehelkeedii. Geli Jannada, kana magangeli cadaabka qabriga iyo cadaabka Naarta.",
+        "en": "O Allah, forgive her and have mercy on her, keep her safe and pardon her. Honour her reception and make her entrance wide. Wash her with water, snow and hail, and cleanse her of sins as You cleanse a white garment of dirt. Give her a home better than her home and a family better than her family. Admit her to Paradise and protect her from the punishment of the grave and the punishment of the Fire."
+      },
+      "precautions": {
+        "ar": "عبارة «وزوجًا خيرًا من زوجها» محذوفة بانتظار قرار العالم (rev_17).",
+        "so": "Erayga \"xaas ka khayr badan xaaskeedii\" waa laga saaray ilaa sheekhu go'aan ka gaaro (rev_17).",
+        "en": "The phrase “a spouse better than her spouse” is omitted pending the scholar's decision (rev_17)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "ʿAwf ibn Mālik (feminine adaptation)",
+            "so": "Cawf ibn Maalik (qaabka dheddigga)",
+            "ar": "عوف بن مالك (بصيغة المؤنث)"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/tasleem.svg",
+      "verification": "draft",
+      "id": "pt_takbir4_m",
+      "sourceId": "salah_08",
+      "step": 40,
+      "category": "prayer",
+      "gender": "male",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الرابعة والتسليم",
+        "so": "Takbiirta 4aad iyo salaanta",
+        "en": "Fourth takbīr and salām"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nاللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تَفْتِنَّا بَعْدَهُ، وَاغْفِرْ لَنَا وَلَهُ.\nالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "explanation": {
+        "ar": "كبِّر الرابعة وقل هذا الدعاء (سنة)، ثم سلِّم تسليمتين: عن يمينك ثم عن يسارك. التكبيرة الرابعة والتسليمة الأولى ركنان، والثانية سنة.",
+        "so": "Takbiirta afraad qaad oo dheh ducadan (sunno), kadibna laba jeer salaan: midigta kadib bidixda. Takbiirta afraad iyo salaanta koowaad waa rukun; salaanta labaad waa sunno.",
+        "en": "Say the fourth takbīr and this supplication (Sunnah), then give two salāms: to the right, then to the left. The fourth takbīr and the first salām are pillars; the second salām is Sunnah."
+      },
+      "translation": {
+        "so": "Allow ha naga reebin ajarkiisa, hana na fitnayn kadib dhimashadiisa, noona dambi dhaaf annaga iyo isaga. — Nabadgelyo iyo naxariista Allaah korkiinna ha ahaato.",
+        "en": "O Allah, do not deprive us of his reward, do not put us to trial after him, and forgive us and him. — Peace and the mercy of Allah be upon you."
+      },
+      "precautions": {
+        "ar": "زيادة «واغفر لنا وله» موجودة في كتب الشافعية وليست في كل روايات الحديث؛ تنتظر التأكيد.",
+        "so": "Kordhinta «waghfir lanaa wa lahu» waxay ku jirtaa kutubta Shaaficiga, ma aha riwaayadaha xadiiska oo dhan; waxay sugaysaa xaqiijin.",
+        "en": "The addition «and forgive us and him» is in Shafiʿi manuals but not in every hadith wording; awaits confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Adhkār (al-Nawawī)",
+            "so": "Al-Adhkaar (Imaam Nawawi)",
+            "ar": "الأذكار للنووي"
+          }
+        }
+      ]
+    },
+    {
+      "illustration": "assets/illustrations/prayer/tasleem.svg",
+      "verification": "draft",
+      "id": "pt_takbir4_f",
+      "sourceId": "salah_08",
+      "step": 40,
+      "category": "prayer",
+      "gender": "female",
+      "ruling": "wajib",
+      "title": {
+        "ar": "التكبيرة الرابعة والتسليم",
+        "so": "Takbiirta 4aad iyo salaanta",
+        "en": "Fourth takbīr and salām"
+      },
+      "arabicOriginal": "اللَّهُ أَكْبَرُ\nاللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهَا، وَلَا تَفْتِنَّا بَعْدَهَا، وَاغْفِرْ لَنَا وَلَهَا.\nالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+      "explanation": {
+        "ar": "كبِّر الرابعة وقل هذا الدعاء بصيغة المؤنث (سنة)، ثم سلِّم تسليمتين: عن يمينك ثم عن يسارك.",
+        "so": "Takbiirta afraad qaad oo dheh ducadan oo qaabka dheddigga ah (sunno), kadibna laba jeer salaan: midigta kadib bidixda.",
+        "en": "Say the fourth takbīr and this supplication in the feminine form (Sunnah), then give two salāms: to the right, then to the left."
+      },
+      "translation": {
+        "so": "Allow ha naga reebin ajarkeeda, hana na fitnayn kadib dhimashadeeda, noona dambi dhaaf annaga iyo iyada. — Nabadgelyo iyo naxariista Allaah korkiinna ha ahaato.",
+        "en": "O Allah, do not deprive us of her reward, do not put us to trial after her, and forgive us and her. — Peace and the mercy of Allah be upon you."
+      },
+      "precautions": {
+        "ar": "زيادة «واغفر لنا ولها» تنتظر التأكيد.",
+        "so": "Kordhinta «waghfir lanaa wa lahaa» waxay sugaysaa xaqiijin.",
+        "en": "The addition «and forgive us and her» awaits confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Adhkār (al-Nawawī)",
+            "so": "Al-Adhkaar (Imaam Nawawi)",
+            "ar": "الأذكار للنووي"
+          }
+        }
+      ]
+    }
+  ]
+}

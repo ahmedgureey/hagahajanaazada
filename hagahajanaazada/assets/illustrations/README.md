@@ -3,7 +3,7 @@
 Bundled with the app (offline). Referenced from content JSON by path, e.g.
 `"illustration": "assets/illustrations/washing/wudu.svg"`.
 
-## Status: DRAFT — awaiting scholar review
+## Status: DRAFT (washing and shrouding) — awaiting scholar review
 
 The SVGs in `washing/` were made as the Phase 2 placeholder style. **None is
 approved yet.** In the app every illustration on an unapproved item carries an
@@ -35,6 +35,22 @@ labelled placeholder instead (never a crash).
 | `three_washes.svg` | ws_repeat |
 | `braids.svg` | ws_braids_f |
 | `towel.svg` | ws_dry |
+
+## Shrouding set
+
+| File | Used by |
+|---|---|
+| `sheets_three.svg` | sm_lifafa_m, sp_rulings_m, ss_lay_m |
+| `sheets_two_shirt.svg` | ss_lay_f |
+| `five_pieces.svg` | sm_izar_f (cloth summary), sp_rulings_f |
+| `body_on_sheets.svg` | ss_place |
+| `izar.svg` / `qamis.svg` / `khimar.svg` | ss_izar_f / ss_qamis_f / ss_khimar_f |
+| `wrap.svg` | ss_wrap |
+| `tie.svg` | ss_tie |
+| `shroud_kit.svg` | sp_area |
+| `incense.svg` | sm_incense, sp_cut |
+
+No dimensions are drawn: Phase 1 gives no cloth measurements.
 
 Items with `"illustration": null` (e.g. wp_who_m, ws_nails) intentionally show
 the labelled placeholder until an approved drawing exists.

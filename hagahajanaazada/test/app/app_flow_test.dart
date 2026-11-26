@@ -56,7 +56,7 @@ void main() {
 
       await _tap(tester, _key('get-started'));
       expect(find.byType(HomeScreen), findsOneWidget);
-      expect(find.text('المتوفَّى…'), findsOneWidget);
+      expect(find.text('مرحبًا بك في دليل الجنازة'), findsOneWidget);
       expect(store.saved, AppLanguage.arabic);
     });
 
@@ -70,7 +70,7 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await pumpHagaha(tester, store: store);
       expect(find.byType(LanguageSelectionScreen), findsNothing);
-      expect(find.text('The deceased is…'), findsOneWidget);
+      expect(find.text('Welcome to Hagaha Janaasada'), findsOneWidget);
     });
   });
 
@@ -78,14 +78,14 @@ void main() {
     testWidgets('Home switcher cycles all three languages instantly', (tester) async {
       final store = InMemoryLanguageStore(AppLanguage.somali);
       await pumpHagaha(tester, store: store);
-      expect(find.text('Qofka dhintay waa…'), findsOneWidget);
+      expect(find.text('Ku soo dhowow Hagaha Janaasada'), findsOneWidget);
 
       await _tap(tester, _key('lang-compact-ar'));
-      expect(find.text('المتوفَّى…'), findsOneWidget);
+      expect(find.text('مرحبًا بك في دليل الجنازة'), findsOneWidget);
       expect(_appDirection(tester), TextDirection.rtl);
 
       await _tap(tester, _key('lang-compact-en'));
-      expect(find.text('The deceased is…'), findsOneWidget);
+      expect(find.text('Welcome to Hagaha Janaasada'), findsOneWidget);
       expect(_appDirection(tester), TextDirection.ltr);
       expect(store.saved, AppLanguage.english);
     });
@@ -99,7 +99,7 @@ void main() {
       expect(find.text('Dejinta'), findsWidgets);
 
       await _tap(tester, find.byType(DirectionalBackButton));
-      expect(find.text('Qofka dhintay waa…'), findsOneWidget);
+      expect(find.text('Ku soo dhowow Hagaha Janaasada'), findsOneWidget);
       expect(store.saved, AppLanguage.somali);
     });
   });
@@ -107,8 +107,9 @@ void main() {
   group('RTL navigation', () {
     testWidgets('back arrow sits on the right and returns Home in Arabic', (tester) async {
       await pumpHagaha(tester, store: InMemoryLanguageStore(AppLanguage.arabic));
+      await _tap(tester, _key('module-washing'));
       await _tap(tester, _key('gender-female'));
-      expect(find.text('دليل المرأة'), findsOneWidget);
+      expect(find.text('غسل الميتة (المرأة)'), findsOneWidget);
 
       final back = find.byType(DirectionalBackButton);
       expect(tester.getCenter(back).dx, greaterThan(390 / 2));
@@ -120,11 +121,9 @@ void main() {
       for (final language in AppLanguage.values) {
         await tester.pumpWidget(const SizedBox());
         await pumpHagaha(tester, store: InMemoryLanguageStore(language));
-        await _tap(tester, _key('gender-male'));
-        await _tap(tester, _key('section-4'));
+        await _tap(tester, _key('module-duas'));
         await _reveal(tester, _key('dua-dua_06'));
         expect(_key('dua-dua_06'), findsOneWidget, reason: language.code);
-        await _tap(tester, find.byType(DirectionalBackButton));
         await _tap(tester, find.byType(DirectionalBackButton));
         expect(find.byType(HomeScreen), findsOneWidget, reason: language.code);
       }
@@ -133,8 +132,8 @@ void main() {
 
   group('supplications', () {
     Future<void> openSupplications(WidgetTester tester, String gender) async {
-      await _tap(tester, _key('gender-$gender'));
-      await _tap(tester, _key('section-4'));
+      await _tap(tester, _key('module-duas'));
+      await _tap(tester, _key('library-gender-$gender'));
     }
 
     testWidgets('female guide shows the feminine duʿāʾ, not the masculine one', (tester) async {
@@ -183,6 +182,7 @@ void main() {
       await openSupplications(tester, 'male');
 
       final card = _key('dua-dua_02');
+      await _reveal(tester, card);
       expect(
         find.descendant(
           of: card,
@@ -226,12 +226,10 @@ void main() {
         await _tap(tester, _key('get-started'));
         expect(tester.takeException(), isNull);
 
-        await _tap(tester, _key('gender-female'));
-        await _tap(tester, _key('section-4'));
+        await _tap(tester, _key('module-duas'));
         await tester.drag(find.byType(ListView), const Offset(0, -3000));
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull);
-        await _tap(tester, find.byType(DirectionalBackButton));
         await _tap(tester, find.byType(DirectionalBackButton));
 
         await _tap(tester, _key('open-settings'));
@@ -246,8 +244,8 @@ void main() {
       addTearDown(() => HttpOverrides.global = null);
 
       await pumpHagaha(tester, store: InMemoryLanguageStore(AppLanguage.somali));
-      await _tap(tester, _key('gender-male'));
-      await _tap(tester, _key('section-4'));
+      await _tap(tester, _key('module-duas'));
+      await _reveal(tester, _key('dua-dua_02'));
       expect(_key('dua-dua_02'), findsOneWidget);
       expect(find.textContaining('Annagu Allaah baan leenahay'), findsOneWidget);
     });

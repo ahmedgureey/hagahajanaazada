@@ -2,18 +2,24 @@ import 'package:flutter/material.dart';
 
 import '../localization/app_language.dart';
 
-/// Colour tokens from the Phase 2 design system.
+/// Colour tokens (UI/UX design system v2 — see docs/REFINEMENT.md).
 abstract final class AppColors {
-  static const primary = Color(0xFF0E5A4B);
-  static const primaryPressed = Color(0xFF0A4A3D);
-  static const primaryTint = Color(0xFFEEF5F2);
-  static const gold = Color(0xFFA8834A);
-  static const goldText = Color(0xFF7D5F2C);
-  static const goldTint = Color(0xFFF7F1E6);
-  static const ink = Color(0xFF15201C);
-  static const muted = Color(0xFF56635E);
-  static const line = Color(0xFFE2E8E5);
-  static const surface = Color(0xFFF7F9F8);
+  static const primary = Color(0xFF145C48);
+  static const primaryPressed = Color(0xFF0F4A3A);
+  static const secondary = Color(0xFF23866D);
+  static const primaryTint = Color(0xFFEEF5F1);
+  static const gold = Color(0xFFC4A46B);
+
+  /// Gold for TEXT (the accent itself is too light for text: 2.3:1).
+  static const goldText = Color(0xFF6E5223);
+  static const goldTint = Color(0xFFF4EEE2);
+  static const ink = Color(0xFF1C2925);
+  static const muted = Color(0xFF687770);
+  static const line = Color(0xFFE4EAE6);
+
+  /// Page background (warm off-white); cards sit on it in white.
+  static const background = Color(0xFFF8F9F5);
+  static const surface = Color(0xFFFFFFFF);
   static const draftBg = Color(0xFFFFF4D6);
   static const draftFg = Color(0xFF5C4300);
 }
@@ -45,7 +51,7 @@ abstract final class AppTheme {
         primary: AppColors.primary,
         surface: Colors.white,
       ),
-      scaffoldBackgroundColor: Colors.white,
+      scaffoldBackgroundColor: AppColors.background,
       fontFamily: language.isRtl ? AppFonts.arabicUi : null,
       fontFamilyFallback: AppFonts.uiFallback,
     );
@@ -80,19 +86,54 @@ abstract final class AppTheme {
         ),
         labelLarge: textTheme.labelLarge?.copyWith(fontSize: 16, fontWeight: FontWeight.w600),
       ),
-      appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.white,
-        foregroundColor: AppColors.ink,
+      // Deep green header with white title, as in the design.
+      appBarTheme: AppBarTheme(
+        backgroundColor: AppColors.primary,
+        foregroundColor: Colors.white,
         elevation: 0,
         scrolledUnderElevation: 0,
-        centerTitle: false,
+        centerTitle: true,
+        toolbarHeight: 64,
+        titleTextStyle: textTheme.titleMedium?.copyWith(
+          color: Colors.white,
+          fontSize: 18,
+          fontWeight: FontWeight.w600,
+        ),
+        iconTheme: const IconThemeData(color: Colors.white),
+        actionsIconTheme: const IconThemeData(color: Colors.white),
+      ),
+      segmentedButtonTheme: SegmentedButtonThemeData(
+        style: ButtonStyle(
+          backgroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? AppColors.primary : Colors.white,
+          ),
+          foregroundColor: WidgetStateProperty.resolveWith(
+            (s) => s.contains(WidgetState.selected) ? Colors.white : AppColors.primary,
+          ),
+          side: const WidgetStatePropertyAll(BorderSide(color: AppColors.line)),
+          shape: WidgetStatePropertyAll(
+            RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+          ),
+          textStyle: const WidgetStatePropertyAll(
+            TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+          ),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.primary,
+          backgroundColor: Colors.white,
+          side: const BorderSide(color: AppColors.line),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+          textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: FilledButton.styleFrom(
           backgroundColor: AppColors.primary,
           foregroundColor: Colors.white,
           minimumSize: const Size.fromHeight(56),
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           textStyle: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
         ),
       ),

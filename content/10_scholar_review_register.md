@@ -40,6 +40,7 @@
 | `rev_25` | `prep_08` | 🟡 Keep "weight on the stomach" for modern users? | keep / drop | |
 | `rev_26` | `salah_13`, `dua_14` | 🟡 Women following the bier / visiting graves — wording | confirm | |
 | `rev_27` | — | Terminology: keep separate "Sunnah" and "Mustahabb" labels, or merge (synonyms in Shafi'i usul)? | keep / merge | |
+| `rev_28` | `pa_position_m`, `pa_position_f` (app) | 🔴 Which side the deceased's head points when placed before the imam is not stated in the Phase 1 content; the app's diagrams show one side for illustration only | state the Shafiʿi practice | |
 
 ## C. Approval sheet
 

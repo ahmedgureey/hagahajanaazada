@@ -370,8 +370,239 @@ class AppLocalizationsAr extends AppLocalizations {
   String get contentPartiallyInvalid => 'تعذَّر تحميل بعض المحتوى فأُخفي.';
 
   @override
+  String get shroudingTitleMale => 'تكفين الميت (الرجل)';
+
+  @override
+  String get shroudingTitleFemale => 'تكفين الميتة (المرأة)';
+
+  @override
+  String get shroudingIntro =>
+      'جهِّز مواد الكفن، واقرأ التهيئة، ثم اتبع الخطوات بالترتيب.';
+
+  @override
+  String get materialsTitle => 'مواد الكفن';
+
+  @override
+  String get materialsRequiredNote =>
+      'الواجب: ثوب واحد على الأقل يستر البدن، وقدر ما يستره بانتظار قرار العالم. وتمام القطع والأدوات مستحب.';
+
+  @override
+  String get clothPiecesTitle => 'قطع الكفن';
+
+  @override
+  String clothPiecesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count قطعة مستحبة',
+      many: '$count قطعة مستحبة',
+      few: '$count قطع مستحبة',
+      two: 'قطعتان مستحبتان',
+      one: 'قطعة واحدة مستحبة',
+      zero: 'لا قطع',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String quantityTimes(int count) {
+    return '×$count';
+  }
+
+  @override
+  String get equipmentOptional => 'جائز (اختياري)';
+
+  @override
+  String get shroudPrepTitle => 'قبل التكفين';
+
+  @override
+  String get shroudStepGuideTitle => 'التكفين خطوةً بخطوة';
+
+  @override
+  String get shroudCompletionTitle => 'اكتمل دليل التكفين';
+
+  @override
+  String get shroudCompletionBody =>
+      'لقد مررت بجميع الخطوات. المرحلة التالية هي صلاة الجنازة.';
+
+  @override
+  String get continueToPrayer => 'الانتقال إلى صلاة الجنازة';
+
+  @override
+  String get prayerComingSoon => 'سيُضاف قسم صلاة الجنازة في المرحلة التالية.';
+
+  @override
+  String get copyText => 'نسخ';
+
+  @override
+  String get copied => 'تم النسخ';
+
+  @override
+  String get prayerTitleMale => 'صلاة الجنازة على الرجل';
+
+  @override
+  String get prayerTitleFemale => 'صلاة الجنازة على المرأة';
+
+  @override
+  String get prayerIntro =>
+      'تعرَّف على الصلاة، وانظر ترتيب الصفوف، ثم مرَّ على التكبيرات الأربع.';
+
+  @override
+  String get prayerAboutTitle => 'عن صلاة الجنازة';
+
+  @override
+  String get prayerArrangementTitle => 'المواقف والصفوف';
+
+  @override
+  String get prayerStepGuideTitle => 'التكبيرات الأربع';
+
+  @override
+  String get prayerNotice =>
+      'إرشاد تعليمي: تعلَّمه قبل الصلاة، ولا حاجة إلى استعمال الهاتف أثناء الصلاة نفسها.';
+
+  @override
+  String get prayerCompletionTitle => 'تعلَّمت التكبيرات الأربع';
+
+  @override
+  String get prayerCompletionBody => 'لقد مررت على صلاة الجنازة كاملة.';
+
+  @override
+  String get returnHome => 'العودة إلى الرئيسية';
+
+  @override
+  String get librarySubtitle => 'أدعية الجنازة للرجل والمرأة';
+
+  @override
+  String get modeQuick => 'مرجع سريع';
+
+  @override
+  String get modeSteps => 'خطوة بخطوة';
+
+  @override
+  String get expandAll => 'توسيع الكل';
+
+  @override
+  String get collapseAll => 'طي الكل';
+
+  @override
+  String get openInSteps => 'افتح خطوة بخطوة';
+
+  @override
+  String get backToList => 'كل الخطوات';
+
+  @override
+  String get jumpToStep => 'انتقل إلى خطوة';
+
+  @override
+  String get completionSection => 'الإتمام';
+
+  @override
+  String get showSupplication => 'إظهار الدعاء';
+
+  @override
+  String get hideSupplication => 'إخفاء الدعاء';
+
+  @override
+  String get genderGuideIntro => 'افتح أي قسم مباشرة، ولا يلزم الترتيب.';
+
+  @override
   String get supplicationsPreviewTitle => 'الأدعية';
 
   @override
   String get arabicOriginalLabel => 'النص العربي الأصلي';
+
+  @override
+  String get updatesTitle => 'تحديثات المحتوى';
+
+  @override
+  String get updatesOfflineReady =>
+      'جميع الإرشادات محفوظة على هذا الهاتف وتعمل دون إنترنت.';
+
+  @override
+  String updatesInstalledVersion(int version) {
+    return 'المحتوى المثبّت: الإصدار $version';
+  }
+
+  @override
+  String get updatesSourceBundled => 'مضمَّن مع التطبيق';
+
+  @override
+  String get updatesSourceRemote => 'تحديث تم تنزيله';
+
+  @override
+  String updatesLastSuccess(String date) {
+    return 'آخر تحقق ناجح: $date';
+  }
+
+  @override
+  String get updatesNever => 'لم يتم التحقق بعد';
+
+  @override
+  String get updatesCheck => 'التحقق من التحديثات';
+
+  @override
+  String get updatesChecking => 'جارٍ التحقق…';
+
+  @override
+  String get updatesUpToDate => 'المحتوى محدَّث.';
+
+  @override
+  String updatesAvailable(int version) {
+    return 'يتوفر تحديث: الإصدار $version';
+  }
+
+  @override
+  String get updatesDownload => 'تنزيل التحديث';
+
+  @override
+  String get updatesDownloading => 'جارٍ التنزيل… يمكنك متابعة استخدام الدليل.';
+
+  @override
+  String get updatesInstalling => 'جارٍ التثبيت…';
+
+  @override
+  String updatesSuccess(int version) {
+    return 'تم التحديث إلى الإصدار $version. سيُستخدم عند فتح الدليل في المرة القادمة.';
+  }
+
+  @override
+  String get updatesOffline =>
+      'تعذّر الوصول إلى خادم التحديثات. ما زالت الإرشادات تعمل دون إنترنت.';
+
+  @override
+  String get updatesFailed =>
+      'تعذّر تثبيت التحديث. تم الإبقاء على المحتوى الحالي.';
+
+  @override
+  String get updatesFailedStorage =>
+      'لا توجد مساحة تخزين كافية للتحديث. تم الإبقاء على المحتوى الحالي.';
+
+  @override
+  String get updatesNotConfigured =>
+      'التحديثات عبر الإنترنت غير مفعّلة في هذا الإصدار. كل المحتوى مضمَّن في التطبيق.';
+
+  @override
+  String get homeWelcomeTitle => 'مرحبًا بك في دليل الجنازة';
+
+  @override
+  String get homeWelcomeBody =>
+      'إرشاد شرعي موجز وواضح يمكن الاعتماد عليه. افتح أي قسم مباشرة.';
+
+  @override
+  String get moduleWashingDesc => 'كيفية غسل الميت غسلًا شرعيًا';
+
+  @override
+  String get moduleShroudingDesc => 'كيفية تكفين الميت ولفّه';
+
+  @override
+  String get modulePrayerDesc => 'التكبيرات الأربع وكيفية الصلاة';
+
+  @override
+  String get moduleDuasDesc => 'الأدعية التي تُقرأ للميت';
+
+  @override
+  String get comingSoonModules => 'قريبًا: الاحتضار · الدفن · التعزية';
+
+  @override
+  String get deceasedGenderLabel => 'جنس المتوفى';
 }

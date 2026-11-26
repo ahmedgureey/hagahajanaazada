@@ -41,9 +41,11 @@ class ContentVisibilityPolicy {
 
   final bool allowDrafts;
 
-  bool canShow(ContentItem item) =>
-      item.verification.isApproved ||
-      (allowDrafts && item.verification == VerificationStatus.draft);
+  bool canShow(ContentItem item) => canShowStatus(item.verification);
+
+  /// Same rule for anything carrying a verification status (e.g. materials).
+  bool canShowStatus(VerificationStatus status) =>
+      status.isApproved || (allowDrafts && status == VerificationStatus.draft);
 }
 
 class ContentLocalizer {

@@ -22,7 +22,7 @@ lib/
 │   └── widgets/                      RTL-safe reusable components
 │       ├── language_switcher.dart    .compact (SO·ع·EN) and .list variants
 │       ├── sacred_text_block.dart    Arabic original (always RTL) + translation
-│       ├── status_badges.dart        RulingBadge, DraftNotice, label extensions
+│       ├── status_badges.dart        IslamicRulingIndicator, DraftNotice, label extensions
 │       └── directional_icons.dart    Auto-mirroring icons, localized back button
 └── features/
     ├── content/                      Religious content — separate from UI strings

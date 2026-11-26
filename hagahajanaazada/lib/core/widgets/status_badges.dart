@@ -27,8 +27,8 @@ extension VerificationL10n on VerificationStatus {
 }
 
 /// Ruling pill: text label + shape, never colour alone (design system §5).
-class RulingBadge extends StatelessWidget {
-  const RulingBadge(this.ruling, {super.key});
+class IslamicRulingIndicator extends StatelessWidget {
+  const IslamicRulingIndicator(this.ruling, {super.key});
 
   final Ruling ruling;
 
@@ -38,7 +38,7 @@ class RulingBadge extends StatelessWidget {
       Ruling.fardKifayah || Ruling.wajib => (AppColors.primary, Colors.white, '◆'),
       Ruling.sunnah => (const Color(0xFFE6F1ED), const Color(0xFF0B4A3E), '◆'),
       Ruling.mustahabb => (const Color(0xFFF6EEDF), const Color(0xFF6E5223), '◆'),
-      Ruling.mubah => (AppColors.surface, AppColors.muted, '○'),
+      Ruling.mubah => (AppColors.background, AppColors.muted, '○'),
       Ruling.makruh => (const Color(0xFFFBEBDD), const Color(0xFF8A4510), '○'),
       Ruling.haram => (const Color(0xFFF9E3E3), const Color(0xFF8E1B1B), '✕'),
       Ruling.disputed => (const Color(0xFFECE8F6), const Color(0xFF4A3D80), '?'),

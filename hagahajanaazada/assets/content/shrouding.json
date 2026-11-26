@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "module": "shrouding",
+  "productionReady": false,
+  "_note": "Takfīn al-mayyit module. Source: Phase 1 research document (content/05_shrouding_male.md, 06_shrouding_female.md, 02_equipment.md, 09_exceptions_and_differences.md). Each item's sourceId points to its Phase 1 step. ALL items are DRAFT until a qualified Shafiʿi scholar approves them; productionReady stays false until then. No cloth measurements are given because Phase 1 gives none. Piece counts (3 for a man, 5 for a woman) come from Phase 1. Open review items: rev_04 (minimum shroud), rev_05 (estate/husband pays), rev_11 (folding order), rev_12 (woman's five pieces, hadith grade, silk).",
+
+  "equipment": [
+    {
+      "id": "sm_min_garment", "sourceId": "kafan_m_01", "kind": "cloth", "gender": "both", "quantity": 1,
+      "icon": "sheet", "classification": "required", "ruling": "wajib", "verification": "draft",
+      "name": { "ar": "ثوب واحد على الأقل يستر البدن", "so": "Ugu yaraan hal maro oo jidhka daboosha", "en": "At least one garment covering the body" },
+      "description": {
+        "ar": "أقل الكفن ثوب واحد. وهل يجب أن يعمَّ جميع البدن أو يستر العورة فقط: ينتظر قرار العالم المراجِع (rev_04). والقطع المستحبة أدناه تشمل هذا الثوب.",
+        "so": "Ugu yaraan kafanku waa hal maro. In ay jidhka oo dhan daboosho ama cawrada oo kaliya: waxay sugaysaa go'aanka sheekha (rev_04). Maryaha la jecel yahay ee hoose waxay ku jiraan maradan.",
+        "en": "The minimum shroud is one garment. Whether it must cover the whole body or only the awrah awaits the reviewing scholar's decision (rev_04). The recommended pieces below include this garment."
+      }
+    },
+    {
+      "id": "sm_lifafa_m", "sourceId": "kafan_m_01", "kind": "cloth", "gender": "male", "quantity": 3,
+      "icon": "sheet", "classification": "recommended", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/sheets_three.svg",
+      "name": { "ar": "لفائف", "so": "Go'yaal lagu duubo (lifaafo)", "en": "Wrapping sheets (lifāfah)" },
+      "description": {
+        "ar": "بيض نظيفة، تعمُّ كلُّ واحدة جميع البدن، حسنة من غير مغالاة. والأفضل للرجل ثلاث لفائف ليس فيها قميص ولا عمامة.",
+        "so": "Cadcad oo nadiif ah, mid walba jidhka oo dhan daboosho, wanaagsan iyadoon xad-dhaaf lahayn. Waxaa ugu fiican ninka saddex go' oo aan lahayn qamiis iyo cimaamad.",
+        "en": "White and clean, each covering the whole body, good quality without extravagance. Best for a man: three sheets, with no shirt or turban."
+      }
+    },
+    {
+      "id": "sm_extra_m", "sourceId": "kafan_m_01", "kind": "cloth", "gender": "male",
+      "icon": "extra", "classification": "optional", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "قميص وعمامة تحت اللفائف", "so": "Qamiis iyo cimaamad go'yaasha hoostooda", "en": "Shirt and turban beneath the sheets" },
+      "description": {
+        "ar": "يجوز للرجل رابع وخامس بزيادة قميص وعمامة تحت اللفائف الثلاث، والزيادة على خمسة مكروهة.",
+        "so": "Ninka waa u bannaan tahay maro afraad iyo shanaad: qamiis iyo cimaamad oo la geliyo saddexda go' hoostooda. Wixii shan ka badan waa makruuh.",
+        "en": "Permitted for a man: a fourth and fifth piece — a shirt and a turban under the three sheets. More than five is disliked."
+      }
+    },
+    {
+      "id": "sm_izar_f", "sourceId": "kafan_f_01", "kind": "cloth", "gender": "female", "quantity": 1,
+      "icon": "waist", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/five_pieces.svg",
+      "name": { "ar": "إزار", "so": "Izaar (marada hoose)", "en": "Waist-wrapper (izār)" },
+      "description": {
+        "ar": "يُشدُّ على الوسط فيستر ما بين السرة والركبة وأسفل من ذلك.",
+        "so": "Waxaa lagu xiraa dhexda, wuxuuna qariyaa inta u dhexeysa xudunta iyo jilibka iyo ka hoosba.",
+        "en": "Tied around the middle, covering from the navel to the knees and below."
+      }
+    },
+    {
+      "id": "sm_qamis_f", "sourceId": "kafan_f_01", "kind": "cloth", "gender": "female", "quantity": 1,
+      "icon": "qamis", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "قميص (درع)", "so": "Qamiis (dirac)", "en": "Shirt (qamīṣ / dirʿ)" },
+      "description": {
+        "ar": "يستر البدن من العنق إلى القدمين.",
+        "so": "Wuxuu jidhka ka daboolaa qoorta ilaa cagaha.",
+        "en": "Covers the body from the neck to the feet."
+      }
+    },
+    {
+      "id": "sm_khimar_f", "sourceId": "kafan_f_01", "kind": "cloth", "gender": "female", "quantity": 1,
+      "icon": "khimar", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "خمار", "so": "Khimaar (shash madaxa)", "en": "Head-covering (khimār)" },
+      "description": {
+        "ar": "يُغطَّى به الرأس والوجه.",
+        "so": "Waxaa lagu daboolaa madaxa iyo wejiga.",
+        "en": "Covers the head and face."
+      }
+    },
+    {
+      "id": "sm_lifafa_f", "sourceId": "kafan_f_01", "kind": "cloth", "gender": "female", "quantity": 2,
+      "icon": "sheet", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "لفافتان", "so": "Laba go' oo lagu duubo", "en": "Two wrapping sheets" },
+      "description": {
+        "ar": "بيض نظيفة تُلفُّ فوق القطع الأخرى.",
+        "so": "Cadcad oo nadiif ah, waxaa lagu duubaa maryaha kale korkooda.",
+        "en": "White and clean, wrapped over the other pieces."
+      }
+    },
+    {
+      "id": "sm_hanut", "sourceId": "equip_14", "kind": "accessory", "gender": "both",
+      "icon": "hanut", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "حنوط", "so": "Xanuud", "en": "Ḥanūṭ (perfume for the dead)" },
+      "description": {
+        "ar": "يُذرُّ على اللفائف ومواضع السجود. ولا يُستعمل للمُحرِم.",
+        "so": "Waxaa lagu saydaa go'yaasha iyo meelaha sujuudda. Looma isticmaalo qofka ihraamka ku dhintay.",
+        "en": "Sprinkled on the sheets and the places of prostration. Not used for someone who died in iḥrām."
+      }
+    },
+    {
+      "id": "sm_cotton", "sourceId": "equip_13", "kind": "accessory", "gender": "both",
+      "icon": "cotton", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "قطن", "so": "Cudbi", "en": "Cotton wool" },
+      "description": {
+        "ar": "يوضع مع الحنوط على منافذ البدن.",
+        "so": "Waxaa lala saaraa xanuudka godadka jidhka.",
+        "en": "Placed with ḥanūṭ on the body's openings."
+      }
+    },
+    {
+      "id": "sm_incense", "sourceId": "equip_15", "kind": "accessory", "gender": "both",
+      "icon": "incense", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/incense.svg",
+      "name": { "ar": "بخور", "so": "Uunsi", "en": "Incense" },
+      "description": {
+        "ar": "لتبخير الكفن وترًا.",
+        "so": "Kafanka in lagu uunsiyo tiro kali ah.",
+        "en": "For perfuming the shroud an odd number of times."
+      }
+    },
+    {
+      "id": "sm_ties", "sourceId": "equip_08", "kind": "accessory", "gender": "both",
+      "icon": "ties", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "أربطة", "so": "Xarigyo", "en": "Ties" },
+      "description": {
+        "ar": "تُشدُّ بها اللفائف لئلا تنتشر عند الحمل، وتُحلُّ في القبر.",
+        "so": "Go'yaasha ayaa lagu xiraa si aysan u kala bixin marka la qaadayo; qabriga ayaa lagu furaa.",
+        "en": "Keep the sheets closed while carrying; undone in the grave."
+      }
+    },
+    {
+      "id": "sm_surface", "sourceId": "equip_step_01", "kind": "tool", "gender": "both",
+      "icon": "surface", "classification": "practical", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "مكان نظيف لبسط الكفن", "so": "Meel nadiif ah oo kafanka lagu fidiyo", "en": "Clean surface to lay the shroud out" },
+      "description": {
+        "ar": "يُبسط عليه الكفن قبل وضع الميت.",
+        "so": "Kafanka waxaa lagu fidiyaa ka hor inta aan meydka la saarin.",
+        "en": "The shroud is spread out here before the body is placed on it."
+      }
+    },
+    {
+      "id": "sm_scissors", "sourceId": "equip_17", "kind": "tool", "gender": "both",
+      "icon": "scissors", "classification": "practical", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "مقص", "so": "Maqas", "en": "Scissors" },
+      "description": {
+        "ar": "لقصِّ القماش على قدر البدن.",
+        "so": "Marada in loo jaro si ay jidhka ugu filnaato.",
+        "en": "For cutting the cloth to fit the body."
+      }
+    }
+  ],
+
+  "items": [
+    {
+      "id": "sp_rulings_m", "sourceId": "kafan_m_01", "step": 10, "category": "shrouding_preparation", "gender": "male", "ruling": "fard_kifayah", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/sheets_three.svg",
+      "title": { "ar": "أحكام كفن الرجل", "so": "Axkaamta kafanka ninka", "en": "Rulings of a man's shroud" },
+      "explanation": {
+        "ar": "التكفين فرض كفاية. والأفضل للرجل ثلاث لفائف بيض تعمُّ كل واحدة جميع البدن، ويجوز رابع وخامس. ويُكفَّن من تركته، ويُستحب أن يكون الكفن حسنًا نظيفًا من غير مغالاة، والأبيض أفضل. ويحرم تكفين الرجل في الحرير.",
+        "so": "Kafantu waa fard kifaayo. Waxaa ugu fiican ninka saddex go' oo cadcad ah oo mid walba jidhka oo dhan daboolo; maro afraad iyo shanaadna waa bannaan. Kafanka waxaa laga bixiyaa hantida uu ka tegay. Waxaa la jecel yahay in kafanku noqdo mid wanaagsan oo nadiif ah iyadoon xad-dhaaf lahayn; caddaanka ayaa ugu fiican. Waa xaaraan in ninka lagu kafano xariir.",
+        "en": "Shrouding is a communal obligation. Best for a man is three white sheets, each covering the whole body; a fourth and fifth piece are permitted. The shroud is paid from his estate. It should be good and clean without extravagance; white is best. Silk is forbidden for a man."
+      },
+      "precautions": {
+        "ar": "قدر الكفن الواجب (rev_04) وترتيب الحقوق في التركة (rev_05) ينتظران قرار العالم المراجِع.",
+        "so": "Inta waajibka ah ee kafanka (rev_04) iyo kala horreynta xuquuqda dhaxalka (rev_05) waxay sugayaan go'aanka sheekha.",
+        "en": "The obligatory minimum (rev_04) and the order of claims on the estate (rev_05) await the reviewing scholar's decision."
+      },
+      "references": [
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "عائشة", "so": "Caa'isha", "en": "ʿĀʾishah" } },
+        { "source": { "ar": "سنن أبي داود والترمذي", "so": "Sunan Abii Daawuud iyo Tirmidi", "en": "Sunan Abī Dāwūd & al-Tirmidhī" }, "detail": { "ar": "ابن عباس", "so": "Ibn Cabbaas", "en": "Ibn ʿAbbās" } },
+        { "source": { "ar": "صحيح مسلم", "so": "Saxiix Muslim", "en": "Ṣaḥīḥ Muslim" }, "detail": { "ar": "جابر", "so": "Jaabir", "en": "Jābir" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "sp_rulings_f", "sourceId": "kafan_f_01", "step": 10, "category": "shrouding_preparation", "gender": "female", "ruling": "fard_kifayah", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/five_pieces.svg",
+      "title": { "ar": "أحكام كفن المرأة", "so": "Axkaamta kafanka haweeneyda", "en": "Rulings of a woman's shroud" },
+      "explanation": {
+        "ar": "التكفين فرض كفاية. ويُستحب أن تُكفَّن المرأة في خمسة: إزار، وقميص، وخمار، ولفافتين، وسترها آكد من الرجل. وكفنها على زوجها إن كانت تلزمه نفقتها على الأصح، وإلا فمن تركتها.",
+        "so": "Kafantu waa fard kifaayo. Waxaa la jecel yahay in haweeneyda lagu kafano shan maro: izaar, qamiis, khimaar iyo laba go'. Qarinteedu way ka adag tahay ta ninka. Kharashka kafankeeda waxaa bixiya ninkeeda haddii nafaqadeedu ku waajibtay (qowlka ugu saxsan), haddii kale waxaa laga bixiyaa hantideeda.",
+        "en": "Shrouding is a communal obligation. It is recommended to shroud a woman in five pieces: waist-wrapper, shirt, head-covering and two wrapping sheets; her covering is more emphasised than a man's. Her shroud is paid by her husband if he was obliged to maintain her (soundest view), otherwise from her estate."
+      },
+      "precautions": {
+        "ar": "ترتيب القطع الخمس، ودرجة حديث ليلى بنت قانف (في إسناده مقال)، وحكم الحرير للمرأة: تنتظر قرار العالم (rev_12). ومن يدفع الكفن: rev_05.",
+        "so": "Kala horreynta shanta maro, heerka xadiiska Layla bint Qaanif (silsiladdiisa waa la isku khilaafay), iyo xukunka xariirta haweeneyda: waxay sugayaan go'aanka sheekha (rev_12). Cidda bixisa kafanka: rev_05.",
+        "en": "The order of the five pieces, the grade of the Laylā bint Qānif hadith (its chain is disputed) and the ruling on silk for women await the scholar's decision (rev_12). Who pays: rev_05."
+      },
+      "references": [
+        { "source": { "ar": "سنن أبي داود", "so": "Sunan Abii Daawuud", "en": "Sunan Abī Dāwūd" }, "detail": { "ar": "ليلى بنت قانف — في إسناده مقال", "so": "Layla bint Qaanif — silsilad lagu khilaafay", "en": "Laylā bint Qānif — chain disputed" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "sp_area", "sourceId": "equip_step_01", "step": 20, "category": "shrouding_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/shroud_kit.svg",
+      "title": { "ar": "تهيئة مكان التكفين والمواد", "so": "Diyaarinta meesha kafanta iyo qalabka", "en": "Preparing the area and materials" },
+      "explanation": {
+        "ar": "يُهيَّأ مكان نظيف مستور، ويُبسط الكفن في مكان نظيف قريب، وتُجهَّز القطع والحنوط والقطن والأربطة قبل إحضار الميت إليه.",
+        "so": "Diyaari meel nadiif ah oo qarsoon. Kafanka ku fidi meel nadiif ah oo dhow, maryaha, xanuudka, cudbiga iyo xarigyadana diyaari ka hor inta aan meydka la keenin.",
+        "en": "Prepare a clean, private place. Lay the shroud out on a clean surface nearby, and have the pieces, ḥanūṭ, cotton and ties ready before the body is brought."
+      },
+      "references": [
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "sp_privacy", "sourceId": "prep_09", "step": 30, "category": "shrouding_preparation", "gender": "both", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "الستر والخلوة", "so": "Qarinta iyo meel qarsoon", "en": "Covering and privacy" },
+      "explanation": {
+        "ar": "تبقى العورة مستورة حتى يتمَّ اللف، ولا يحضر إلا من يُحتاج إليه، ويتولى الرجالُ الرجلَ.",
+        "so": "Cawradu waxay qarsoonaanaysaa ilaa duubistu dhammaato. Cid kale ma joogto marka laga reebo kuwa loo baahan yahay. Ninka waxaa kafana rag.",
+        "en": "The awrah stays covered until the wrapping is complete. Only those needed are present. Men shroud a man."
+      },
+      "precautions": {
+        "ar": "يحرم النظر إلى العورة ومسُّها بلا حائل.",
+        "so": "Waa xaaraan in cawrada la eego ama la taabto maro la'aan.",
+        "en": "Looking at or touching the awrah without a barrier is forbidden."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "sp_who_f", "sourceId": "kafan_f_08", "step": 35, "category": "shrouding_preparation", "gender": "female", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "من يكفِّن المرأة", "so": "Yaa kafana haweeneyda", "en": "Who shrouds a woman" },
+      "explanation": {
+        "ar": "يتولى تكفينها النساء أو الزوج أو المحارم، لأجل العورة.",
+        "so": "Kafanta haweeneyda waxaa sameeya haween, ninkeeda ama maxramkeeda, sababta oo ah cawrada.",
+        "en": "Women, her husband or her mahram relatives shroud her, because of the awrah."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } },
+        { "source": { "ar": "روضة الطالبين", "so": "Rawdatul Daalibiin", "en": "Rawḍat al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "sp_cut", "sourceId": "kafan_m_02", "step": 40, "category": "shrouding_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/incense.svg",
+      "title": { "ar": "تجهيز القطع وتبخيرها", "so": "Diyaarinta maryaha iyo uunsigooda", "en": "Preparing and perfuming the pieces" },
+      "explanation": {
+        "ar": "تُقطع اللفائف بحيث تستر البدن من الرأس إلى القدمين مع زيادة تُربط عند الطرفين، وتُبخَّر بالعود وترًا.",
+        "so": "Go'yaasha waxaa loo jaraa si ay jidhka uga daboolaan madaxa ilaa cagaha, iyadoo dheeraad laga reebayo si labada daraf loogu xiro. Waxaa lagu uunsiyaa cuud tiro kali ah.",
+        "en": "Cut the sheets to cover the body from head to feet, with extra length at both ends for tying. Perfume them with incense an odd number of times."
+      },
+      "precautions": {
+        "ar": "لا تُذكر هنا مقاسات؛ يُقدَّر القماش على قدر بدن الميت. ودرجة حديث «إذا أجمرتم الميت» تنتظر التأكيد.",
+        "so": "Halkan cabbirro lagama sheegin; marada waxaa lagu qiyaasaa jidhka meydka. Heerka xadiiska uunsiga wuxuu sugayaa xaqiijin.",
+        "en": "No measurements are given here: the cloth is measured against the deceased's body. The grade of the hadith on perfuming the shroud awaits confirmation."
+      },
+      "references": [
+        { "source": { "ar": "مسند أحمد والمستدرك", "so": "Musnad Axmad iyo Mustadrak", "en": "Musnad Aḥmad & al-Mustadrak" }, "detail": { "ar": "جابر", "so": "Jaabir", "en": "Jābir" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+
+    {
+      "id": "ss_lay_m", "sourceId": "kafan_m_03", "step": 10, "category": "shrouding", "gender": "male", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/sheets_three.svg",
+      "title": { "ar": "بسط اللفائف الثلاث وذرُّ الحنوط", "so": "Fidinta saddexda go' iyo ku saynta xanuudka", "en": "Spreading the three sheets with ḥanūṭ" },
+      "explanation": {
+        "ar": "تُبسط أحسن اللفائف وأوسعها أولًا، ثم الثانية فوقها، ثم الثالثة، ويُذرُّ على كل واحدة حنوط.",
+        "so": "Go'a ugu wanaagsan uguna ballaaran ayaa marka hore la fidiyaa, kadib kan labaad korkiisa, kadib kan saddexaad. Mid walba waxaa lagu saydaa xanuud.",
+        "en": "Spread the best and widest sheet first, then the second on top of it, then the third, sprinkling ḥanūṭ on each."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ss_lay_f", "sourceId": "kafan_f_02", "step": 10, "category": "shrouding", "gender": "female", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/sheets_two_shirt.svg",
+      "title": { "ar": "ترتيب القطع قبل وضع الميتة", "so": "Habaynta maryaha ka hor dhigista meydka", "en": "Laying out the pieces" },
+      "explanation": {
+        "ar": "تُبسط اللفافتان إحداهما فوق الأخرى مع الحنوط، ثم يوضع القميص فوقهما، ويُهيَّأ الإزار والخمار بجانبها.",
+        "so": "Labada go' ayaa la fidiyaa mid kan kale korkiisa ah, xanuud la saaro. Kadib qamiiska ayaa la dul dhigaa, izaarka iyo khimaarkana dhinaca ayaa la dhigaa iyagoo diyaar ah.",
+        "en": "Spread the two wrapping sheets, one over the other, with ḥanūṭ; lay the shirt on top; keep the waist-wrapper and head-covering ready beside them."
+      },
+      "precautions": {
+        "ar": "ترتيب البسط العملي ينتظر تأكيد العالم المراجِع.",
+        "so": "Habka fidinta wuxuu sugayaa xaqiijinta sheekha.",
+        "en": "The practical laying-out order awaits the reviewing scholar's confirmation."
+      },
+      "references": [
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } },
+        { "source": { "ar": "مغني المحتاج", "so": "Mughnil Muxtaaj", "en": "Mughnī al-Muḥtāj" } }
+      ]
+    },
+    {
+      "id": "ss_place", "sourceId": "kafan_m_04", "step": 20, "category": "shrouding", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/body_on_sheets.svg",
+      "title": { "ar": "وضع الميت وتطييب منافذه ومساجده", "so": "Dhigista meydka iyo udgoonka godadka iyo meelaha sujuudda", "en": "Placing the body; cotton and ḥanūṭ" },
+      "explanation": {
+        "ar": "يوضع الميت فوق اللفائف مستلقيًا على ظهره، ويُجعل قطن عليه حنوط على منافذ بدنه، وتُطيَّب مواضع السجود: الجبهة والأنف والكفان والركبتان وأطراف القدمين.",
+        "so": "Meydka waxaa la saaraa go'yaasha korkooda isagoo dhabarka u jiifa. Cudbi xanuud lagu daray ayaa la saaraa godadka jidhkiisa. Waxaa la udgoomiyaa meelaha sujuudda: foodda, sanka, labada calaacal, labada jilib iyo farta cagaha.",
+        "en": "Lay the body on its back on top of the sheets. Place cotton with ḥanūṭ on the body's openings, and perfume the places of prostration: forehead, nose, palms, knees and toes."
+      },
+      "precautions": {
+        "ar": "يبقى البدن مستورًا، ولا يُطيَّب المُحرِم.",
+        "so": "Jidhku wuu daboolnaanayaa. Qofka ihraamka ku dhintay lama udgoomiyo.",
+        "en": "Keep the body covered. Someone who died in iḥrām is not perfumed."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+    {
+      "id": "ss_izar_f", "sourceId": "kafan_f_04", "step": 30, "category": "shrouding", "gender": "female", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/izar.svg",
+      "title": { "ar": "الإزار", "so": "Izaarka", "en": "The waist-wrapper (izār)" },
+      "explanation": {
+        "ar": "يُشدُّ الإزار على وسطها يستر ما بين السرة والركبة وأسفل من ذلك.",
+        "so": "Izaarka waxaa lagu xiraa dhexdeeda, wuxuuna qariyaa inta u dhexeysa xudunta iyo jilibka iyo ka hoosba.",
+        "en": "Tie the waist-wrapper around her middle, covering from the navel to the knees and below."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ss_qamis_f", "sourceId": "kafan_f_05", "step": 40, "category": "shrouding", "gender": "female", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/qamis.svg",
+      "title": { "ar": "القميص (الدرع)", "so": "Qamiiska (diraca)", "en": "The shirt (qamīṣ)" },
+      "explanation": {
+        "ar": "يُلبس القميص فيستر بدنها من العنق إلى القدمين.",
+        "so": "Qamiiska ayaa loo gashiyaa, wuxuuna jidhkeeda ka daboolaa qoorta ilaa cagaha.",
+        "en": "Put on the shirt, covering her body from the neck to the feet."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ss_khimar_f", "sourceId": "kafan_f_06", "step": 50, "category": "shrouding", "gender": "female", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/khimar.svg",
+      "title": { "ar": "الخمار ووضع الشعر", "so": "Khimaarka iyo dhigista timaha", "en": "The head-covering and the hair" },
+      "explanation": {
+        "ar": "يُجعل الشعر المضفور ثلاثة قرون خلفها، ثم يُغطَّى رأسها ووجهها بالخمار.",
+        "so": "Timaha saddexda tidcood ah gadaal ayaa loo dhigaa, kadibna madaxeeda iyo wejigeeda waxaa lagu daboolaa khimaarka.",
+        "en": "Place the three plaits behind her, then cover her head and face with the khimār."
+      },
+      "precautions": {
+        "ar": "وضع الضفائر خلفها هو المذكور عند الشافعية، وينتظر التأكيد. والمُحرِمة يُترك وجهها مكشوفًا.",
+        "so": "Dhigista tidcaha gadaasheeda waa waxa Shaaficiyadu sheegeen, wuxuuna sugayaa xaqiijin. Haweeneyda ihraamka ku dhimatay wejigeeda lama daboolo.",
+        "en": "Placing the plaits behind her is the Shafiʿi position and awaits confirmation. For a woman who died in iḥrām, the face is left uncovered."
+      },
+      "references": [
+        { "source": { "ar": "صحيح البخاري", "so": "Saxiix al-Bukhaari", "en": "Ṣaḥīḥ al-Bukhārī" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } }
+      ]
+    },
+    {
+      "id": "ss_wrap", "sourceId": "kafan_m_05", "step": 60, "category": "shrouding", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/wrap.svg",
+      "title": { "ar": "لفُّ اللفائف", "so": "Duubista go'yaasha", "en": "Wrapping the sheets" },
+      "explanation": {
+        "ar": "تُلفُّ اللفائف واحدة واحدة — ثلاث للرجل واثنتان للمرأة: يُثنى طرف اللفافة الذي من جهة يسار الميت على شقه الأيمن، ثم الطرف الأيمن على الأيسر. ويُجمع الفاضل عند الرأس أكثر منه عند الرجلين.",
+        "so": "Go'yaasha mid mid ayaa loo duubaa — saddex ninka, laba haweeneyda. Darafka go'a ee dhinaca bidix ee meydka ayaa la saaraa dhinaca midig, kadibna darafka midig ayaa la saaraa bidixda. Dheeraadka maryaha waxaa badi lagu ururiyaa dhinaca madaxa marka loo eego cagaha.",
+        "en": "Wrap the sheets one at a time — three for a man, two for a woman: fold the edge on the deceased's left over the right side, then the right edge over the left. Gather more of the excess at the head than at the feet."
+      },
+      "precautions": {
+        "ar": "ترتيب الثني (الأيسر على الأيمن ثم الأيمن على الأيسر) ينتظر تأكيد العالم المراجِع (rev_11).",
+        "so": "Habka laabidda (bidix midig ku dul, kadib midig bidix ku dul) wuxuu sugayaa xaqiijinta sheekha (rev_11).",
+        "en": "The folding order (left over right, then right over left) awaits the reviewing scholar's confirmation (rev_11)."
+      },
+      "references": [
+        { "source": { "ar": "مغني المحتاج", "so": "Mughnil Muxtaaj", "en": "Mughnī al-Muḥtāj" } },
+        { "source": { "ar": "تحفة المحتاج", "so": "Tuxfatul Muxtaaj", "en": "Tuḥfat al-Muḥtāj" } }
+      ]
+    },
+    {
+      "id": "ss_tie", "sourceId": "kafan_m_06", "step": 70, "category": "shrouding", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/shrouding/tie.svg",
+      "title": { "ar": "شدُّ الكفن وحلُّه في القبر", "so": "Xiridda kafanka iyo furiddiisa qabriga", "en": "Tying the shroud, untying it in the grave" },
+      "explanation": {
+        "ar": "تُشدُّ اللفائف بأربطة لئلا تنتشر عند الحمل، فإذا وُضع في قبره نُزعت الأربطة.",
+        "so": "Go'yaasha waxaa lagu xiraa xarigyo si aysan u kala bixin marka meydka la qaadayo. Marka la dhigo qabriga, xarigyada waa la furaa.",
+        "en": "Tie the sheets with ties so they do not come open while carrying. When the body is placed in the grave, the ties are undone."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "فإذا وُضع في قبره نُزع الشِّداد", "so": "Xarigyada qabriga ayaa lagu furaa", "en": "The ties are removed in the grave" } }
+      ]
+    },
+    {
+      "id": "ss_ihram", "sourceId": "exc_02", "step": 80, "category": "shrouding", "gender": "both", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "إن مات وهو مُحرِم", "so": "Haddii uu ku dhinto ihraam", "en": "If the person died in iḥrām" },
+      "explanation": {
+        "ar": "يُكفَّن ويُصلَّى عليه، لكن لا يُطيَّب ولا يُحنَّط، ولا يُغطَّى رأس الرجل ولا يُلبس المخيط، ولا يُغطَّى وجه المرأة.",
+        "so": "Waa la kafanaa waana lagu tukadaa, laakiin udgoon iyo xanuud lama mariyo, madaxa ninka lama daboolo, dhar la tolay lama gashado, wejiga haweeneydana lama daboolo.",
+        "en": "The person is shrouded and prayed over, but with no perfume or ḥanūṭ; a man's head is left uncovered and no stitched garment is used; a woman's face is left uncovered."
+      },
+      "references": [
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "ابن عباس", "so": "Ibn Cabbaas", "en": "Ibn ʿAbbās" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    }
+  ]
+}

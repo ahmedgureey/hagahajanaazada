@@ -1,27 +1,31 @@
 {
   "@@locale": "en",
   "@@x-note": "TEMPLATE FILE. UI strings only — never put Qur'an, hadith, supplications or rulings text here; those live in assets/content/.",
-
   "appName": "Hagaha Janaasada",
-  "@appName": { "description": "App brand name shown in headers." },
+  "@appName": {
+    "description": "App brand name shown in headers."
+  },
   "appSubtitle": "Islamic funeral guide",
-  "@appSubtitle": { "description": "Short tagline under the app name." },
+  "@appSubtitle": {
+    "description": "Short tagline under the app name."
+  },
   "madhabLabel": "Shafiʿi school",
-  "@madhabLabel": { "description": "Names the school of jurisprudence the content follows." },
-
+  "@madhabLabel": {
+    "description": "Names the school of jurisprudence the content follows."
+  },
   "welcomeTitle": "Welcome",
   "welcomeBody": "This guide explains, step by step, how to wash, shroud, pray over and supplicate for a deceased Muslim — with dignity and respect.",
   "chooseLanguage": "Choose your language",
   "getStarted": "Get started",
-  "@getStarted": { "description": "Primary button on the first-launch language screen." },
-
+  "@getStarted": {
+    "description": "Primary button on the first-launch language screen."
+  },
   "homeTitle": "The deceased is…",
   "homeIntro": "Choose the gender of the deceased to see the right guidance.",
   "genderMale": "Male",
   "genderFemale": "Female",
   "genderMaleSubtitle": "Guidance for a deceased man",
   "genderFemaleSubtitle": "Guidance for a deceased woman",
-
   "guideTitleMale": "Guide for a man",
   "guideTitleFemale": "Guide for a woman",
   "guideIntro": "Follow the sections in order.",
@@ -31,11 +35,26 @@
   "sectionPrayer": "Janazah prayer",
   "sectionSupplications": "Supplications",
   "stepCount": "{count, plural, =1{1 step} other{{count} steps}}",
-  "@stepCount": { "description": "Number of steps in a guide section.", "placeholders": { "count": { "type": "int" } } },
+  "@stepCount": {
+    "description": "Number of steps in a guide section.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "stepProgress": "Step {current} of {total}",
-  "@stepProgress": { "placeholders": { "current": { "type": "int" }, "total": { "type": "int" } } },
+  "@stepProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "comingNextPhase": "This section will be added in the next development phase.",
-
   "navHome": "Home",
   "navGuide": "Guide",
   "navPrayer": "Prayer",
@@ -44,12 +63,17 @@
   "next": "Next",
   "previous": "Previous",
   "finish": "Finish",
-
   "settingsTitle": "Settings",
   "settingsLanguage": "Language",
   "settingsAbout": "About the app",
   "settingsAboutBody": "Version {version} · Shafiʿi school",
-  "@settingsAboutBody": { "placeholders": { "version": { "type": "String" } } },
+  "@settingsAboutBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "settingsOffline": "Offline access",
   "settingsOfflineBody": "All content is stored on this device. No internet needed.",
   "settingsReferences": "Islamic references",
@@ -57,12 +81,12 @@
   "textSmaller": "Smaller text",
   "textLarger": "Larger text",
   "settingsVerification": "Verification status",
-
   "languageSwitcherLabel": "Change language",
-  "@languageSwitcherLabel": { "description": "Accessibility label for the language switcher control." },
+  "@languageSwitcherLabel": {
+    "description": "Accessibility label for the language switcher control."
+  },
   "textDirectionLtr": "Left to right",
   "textDirectionRtl": "Right to left",
-
   "rulingLabel": "Ruling:",
   "rulingFardKifayah": "Communal obligation",
   "rulingWajib": "Obligatory",
@@ -72,18 +96,18 @@
   "rulingMakruh": "Disliked",
   "rulingHaram": "Forbidden",
   "rulingDisputed": "Disputed",
-
   "verificationDraft": "Draft — awaiting scholar review",
   "verificationApproved": "Approved by a Shafiʿi scholar",
   "verificationNeedsRevision": "Returned for revision",
   "draftBanner": "Religious content is a draft awaiting approval by a Shafiʿi scholar.",
   "contentWithheld": "This content is awaiting scholar approval and is not shown yet.",
-
   "translationLabel": "Meaning",
   "explanationLabel": "Explanation",
   "referencesLabel": "References",
   "translationMissing": "An approved translation in this language is not available yet. The original Arabic is shown.",
-  "@translationMissing": { "description": "Shown when a supplication has no approved translation in the current language. Never replace with machine translation." },
+  "@translationMissing": {
+    "description": "Shown when a supplication has no approved translation in the current language. Never replace with machine translation."
+  },
   "explanationMissing": "This explanation is not yet available in your language.",
   "contentLoadError": "The guide content could not be loaded. Please reinstall the app.",
   "progress": "Progress",
@@ -93,9 +117,24 @@
   "draftGuideBanner": "DRAFT — not yet verified. Do not rely on this guide until a qualified Shafiʿi scholar approves it.",
   "equipmentTitle": "Required equipment",
   "equipmentCount": "{count, plural, =1{1 item} other{{count} items}}",
-  "@equipmentCount": {"placeholders":{"count":{"type":"int"}}},
+  "@equipmentCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "equipmentReady": "{done} of {total} ready",
-  "@equipmentReady": {"placeholders":{"done":{"type":"int"},"total":{"type":"int"}}},
+  "@equipmentReady": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "equipmentRequired": "Required",
   "equipmentRecommended": "Recommended",
   "equipmentPractical": "Practical — hygiene",
@@ -103,11 +142,23 @@
   "checklistReset": "Clear checklist",
   "preparationTitle": "Before washing",
   "preparationCount": "{count, plural, =1{1 topic} other{{count} topics}}",
-  "@preparationCount": {"placeholders":{"count":{"type":"int"}}},
+  "@preparationCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "stepGuideTitle": "Step-by-step washing",
   "startGuide": "Start the guide",
   "resumeGuide": "Resume at step {step}",
-  "@resumeGuide": {"placeholders":{"step":{"type":"int"}}},
+  "@resumeGuide": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
   "restartGuide": "Restart from step 1",
   "restartConfirmTitle": "Restart the guide?",
   "restartConfirmBody": "Your progress in this guide will be cleared.",
@@ -126,8 +177,115 @@
   "guideWithheld": "This guide is awaiting approval by a qualified Shafiʿi scholar and cannot be shown yet.",
   "guideEmpty": "No steps are available for this guide.",
   "contentPartiallyInvalid": "Some content could not be loaded and has been hidden.",
-
-
+  "shroudingTitleMale": "Shrouding a deceased man",
+  "shroudingTitleFemale": "Shrouding a deceased woman",
+  "shroudingIntro": "Prepare the shroud materials, read the preparation, then follow the steps in order.",
+  "materialsTitle": "Shroud materials",
+  "materialsRequiredNote": "Obligatory: at least one garment covering the body — how much it must cover awaits the scholar's decision. The full set of pieces and the accessories are recommended.",
+  "clothPiecesTitle": "Cloth pieces",
+  "clothPiecesCount": "{count, plural, =1{1 recommended piece} other{{count} recommended pieces}}",
+  "@clothPiecesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quantityTimes": "×{count}",
+  "@quantityTimes": {
+    "description": "Number of cloth pieces, e.g. ×3.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "equipmentOptional": "Permitted (optional)",
+  "shroudPrepTitle": "Before shrouding",
+  "shroudStepGuideTitle": "Step-by-step shrouding",
+  "shroudCompletionTitle": "Shrouding guide completed",
+  "shroudCompletionBody": "You have gone through every step. The next stage is the Janazah prayer.",
+  "continueToPrayer": "Continue to the Janazah prayer",
+  "prayerComingSoon": "The Janazah prayer module will be added in the next phase.",
+  "copyText": "Copy",
+  "copied": "Copied",
+  "prayerTitleMale": "Janazah prayer for a man",
+  "prayerTitleFemale": "Janazah prayer for a woman",
+  "prayerIntro": "Learn about the prayer, see how the rows are arranged, then go through the four takbīrs.",
+  "prayerAboutTitle": "About the Janazah prayer",
+  "prayerArrangementTitle": "Positions and rows",
+  "prayerStepGuideTitle": "The four takbīrs",
+  "prayerNotice": "Educational guidance: learn this before the prayer. You do not need to use your phone during the prayer itself.",
+  "prayerCompletionTitle": "You have learned the four takbīrs",
+  "prayerCompletionBody": "You have gone through the whole Janazah prayer.",
+  "returnHome": "Return to Home",
+  "librarySubtitle": "Funeral supplications for a man or a woman",
+  "modeQuick": "Quick reference",
+  "modeSteps": "Step by step",
+  "expandAll": "Expand all",
+  "collapseAll": "Collapse all",
+  "openInSteps": "Open step by step",
+  "backToList": "All steps",
+  "jumpToStep": "Go to a step",
+  "completionSection": "Completion",
+  "showSupplication": "Show supplication",
+  "hideSupplication": "Hide supplication",
+  "genderGuideIntro": "Open any section directly — they do not need to be done in order.",
   "supplicationsPreviewTitle": "Supplications",
-  "arabicOriginalLabel": "Original Arabic text"
+  "arabicOriginalLabel": "Original Arabic text",
+  "updatesTitle": "Content updates",
+  "updatesOfflineReady": "All guidance is stored on this phone and works offline.",
+  "updatesInstalledVersion": "Installed content: version {version}",
+  "@updatesInstalledVersion": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "updatesSourceBundled": "Included with the app",
+  "updatesSourceRemote": "Downloaded update",
+  "updatesLastSuccess": "Last successful check: {date}",
+  "@updatesLastSuccess": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "updatesNever": "Not checked yet",
+  "updatesCheck": "Check for updates",
+  "updatesChecking": "Checking…",
+  "updatesUpToDate": "Content is up to date.",
+  "updatesAvailable": "Update available: version {version}",
+  "@updatesAvailable": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "updatesDownload": "Download update",
+  "updatesDownloading": "Downloading… you can keep using the guide.",
+  "updatesInstalling": "Installing…",
+  "updatesSuccess": "Updated to version {version}. It is used the next time you open a guide.",
+  "@updatesSuccess": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      }
+    }
+  },
+  "updatesOffline": "Could not reach the update server. Your guidance still works offline.",
+  "updatesFailed": "The update could not be installed. Your current content was kept.",
+  "updatesFailedStorage": "Not enough storage for the update. Your current content was kept.",
+  "updatesNotConfigured": "Online updates are not set up in this build. All content is included in the app.",
+  "homeWelcomeTitle": "Welcome to Hagaha Janaasada",
+  "homeWelcomeBody": "Clear, concise religious guidance you can rely on. Open any section directly.",
+  "moduleWashingDesc": "How to wash the deceased correctly",
+  "moduleShroudingDesc": "How to shroud and wrap the deceased",
+  "modulePrayerDesc": "The four takbirs and how to pray",
+  "moduleDuasDesc": "Supplications recited for the deceased",
+  "comingSoonModules": "Coming soon: Last moments · Burial · Condolence",
+  "deceasedGenderLabel": "Gender of the deceased"
 }

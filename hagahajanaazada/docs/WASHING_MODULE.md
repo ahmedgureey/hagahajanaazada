@@ -1,5 +1,7 @@
 # Ghusl al-Mayyit — Washing Module (Phase 4)
 
+> **Note:** the screen layout described below was replaced in the refinement phase by the single hybrid `GuideModuleScreen`. See [REFINEMENT.md](REFINEMENT.md). Content, rules and data files are unchanged.
+
 > **Status: NOT production-ready.** All religious content and illustrations
 > are Phase 1 drafts awaiting approval by a qualified Shafiʿi scholar.
 > `washing.json` has `"productionReady": false` and every item is
@@ -44,6 +46,8 @@ Shared steps are **one content item** (`gender: both`) used by both guides. Ther
 
 ## 2. Architecture
 
+> **Update (Phase 5):** this code has been generalised into `lib/features/guide_module/` so the shrouding module can reuse it. Washing is now `lib/features/washing/washing_module.dart` (`washingModuleUi`) plus `washing.json`; the class names below map to `GuideModuleContent`, `GuideController`, `ChecklistController` and `GuideProgressStore`. See [SHROUDING_MODULE.md](SHROUDING_MODULE.md) §2. Washing completion now leads to shrouding with the same gender.
+
 ```
 lib/features/washing/
 ├── domain/washing_module.dart          EquipmentItem, EquipmentClass, WashingModule,
@@ -61,7 +65,7 @@ lib/features/washing/
     ├── preparation_screen.dart
     ├── washing_step_screen.dart
     ├── washing_completion_screen.dart
-    └── widgets/guide_widgets.dart      IllustrationView, GuideItemBody, StepProgressBar,
+    └── widgets/guide_widgets.dart      EducationalIllustration, GuideItemBody, GuideProgressIndicator,
                                         ContentStateNotice, MissingTextNotice, EquipmentIcons
 assets/content/washing.json             all washing content (religious text lives ONLY here)
 assets/illustrations/washing/*.svg      13 draft illustrations (+ README)

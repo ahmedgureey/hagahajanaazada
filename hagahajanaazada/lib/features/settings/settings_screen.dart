@@ -4,6 +4,7 @@ import '../../core/localization/localization_config.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/directional_icons.dart';
 import '../../core/widgets/language_switcher.dart';
+import 'content_update_section.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -73,6 +74,8 @@ class SettingsScreen extends StatelessWidget {
                 ],
               ),
             ),
+            const SizedBox(height: 16),
+            const ContentUpdateSection(),
           ],
         ),
       ),

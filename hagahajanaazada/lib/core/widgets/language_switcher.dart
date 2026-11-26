@@ -13,12 +13,16 @@ import '../theme/app_theme.dart';
 /// By default a tap saves the choice via [LocaleController.setLanguage].
 /// Pass [onSelected] to override (the first-launch screen previews instead).
 class LanguageSwitcher extends StatelessWidget {
-  const LanguageSwitcher.compact({super.key, this.onSelected}) : _compact = true;
+  const LanguageSwitcher.compact({super.key, this.onSelected, this.onDark = false})
+    : _compact = true;
 
-  const LanguageSwitcher.list({super.key, this.onSelected}) : _compact = false;
+  const LanguageSwitcher.list({super.key, this.onSelected}) : _compact = false, onDark = false;
 
   final bool _compact;
   final ValueChanged<AppLanguage>? onSelected;
+
+  /// Compact variant on the green header: translucent track, white labels.
+  final bool onDark;
 
   @override
   Widget build(BuildContext context) {
@@ -31,24 +35,25 @@ class LanguageSwitcher extends StatelessWidget {
       container: true,
       label: context.l10n.languageSwitcherLabel,
       child: _compact
-          ? _Compact(current: current, onSelect: select)
+          ? _Compact(current: current, onSelect: select, onDark: onDark)
           : _List(current: current, onSelect: select),
     );
   }
 }
 
 class _Compact extends StatelessWidget {
-  const _Compact({required this.current, required this.onSelect});
+  const _Compact({required this.current, required this.onSelect, this.onDark = false});
 
   final AppLanguage current;
   final ValueChanged<AppLanguage> onSelect;
+  final bool onDark;
 
   @override
   Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.all(3),
       decoration: BoxDecoration(
-        color: const Color(0xFFF2F5F4),
+        color: onDark ? Colors.white.withValues(alpha: 0.12) : const Color(0xFFF2F5F4),
         borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
@@ -80,7 +85,9 @@ class _Compact extends StatelessWidget {
                     style: TextStyle(
                       fontSize: 15,
                       fontWeight: FontWeight.w600,
-                      color: language == current ? AppColors.primary : AppColors.muted,
+                      color: language == current
+                          ? AppColors.primary
+                          : (onDark ? Colors.white.withValues(alpha: 0.85) : AppColors.muted),
                     ),
                   ),
                 ),

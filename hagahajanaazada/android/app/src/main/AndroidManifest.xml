@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Only permission: download approved content updates over HTTPS.
+         The guide itself works fully offline. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="hagahajanaazada"
+        android:label="Hagaha Janaasada"
+        android:usesCleartextTraffic="false"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -5,8 +5,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hagahajanaazada/core/localization/app_language.dart';
 import 'package:hagahajanaazada/features/content/domain/content_enums.dart';
 import 'package:hagahajanaazada/features/content/domain/content_localizer.dart';
-import 'package:hagahajanaazada/features/washing/data/washing_repository.dart';
-import 'package:hagahajanaazada/features/washing/domain/washing_module.dart';
+import 'package:hagahajanaazada/features/guide_module/data/guide_module_repository.dart';
+import 'package:hagahajanaazada/features/guide_module/domain/guide_module_content.dart';
 
 import '../../helpers/test_app.dart';
 
@@ -64,8 +64,11 @@ const _femalePrep = [
 
 Map<String, dynamic> _doc() => jsonDecode(bundledWashingJson()) as Map<String, dynamic>;
 
+GuideModuleContent parseWashing(String json) =>
+    GuideModuleParser.parse(json, GuideModuleKind.washing);
+
 void main() {
-  final module = WashingContentParser.parse(bundledWashingJson());
+  final module = parseWashing(bundledWashingJson());
 
   group('bundled washing.json', () {
     test('parses without errors and is not production-ready', () {
@@ -144,7 +147,7 @@ void main() {
       (doc['equipment'] as List).add({
         'id': 'eq_bad',
         'icon': 'x',
-        'classification': 'optional',
+        'classification': 'sometimes',
         'ruling': 'sunnah',
         'verification': 'draft',
         'name': {'en': 'Bad'},
@@ -152,7 +155,7 @@ void main() {
       final items = doc['items'] as List;
       items.add({...(items.first as Map), 'id': 'wrong_cat', 'category': 'supplication'});
       items.add({...(items.first as Map)}); // duplicate id
-      final parsed = WashingContentParser.parse(jsonEncode(doc));
+      final parsed = parseWashing(jsonEncode(doc));
       expect(parsed.errors.map((e) => e.itemId), containsAll(<String>['eq_bad', 'wrong_cat']));
       expect(parsed.equipment.any((e) => e.id == 'eq_bad'), isFalse);
       expect(parsed.items.any((e) => e.id == 'wrong_cat'), isFalse);
@@ -161,11 +164,11 @@ void main() {
 
     test('wrong module or schema version throws', () {
       expect(
-        () => WashingContentParser.parse(jsonEncode({..._doc(), 'module': 'shrouding'})),
+        () => parseWashing(jsonEncode({..._doc(), 'module': 'shrouding'})),
         throwsFormatException,
       );
       expect(
-        () => WashingContentParser.parse(jsonEncode({..._doc(), 'schemaVersion': 2})),
+        () => parseWashing(jsonEncode({..._doc(), 'schemaVersion': 2})),
         throwsFormatException,
       );
     });
@@ -191,7 +194,7 @@ void main() {
         (i) => i['id'] == 'ws_wudu',
       );
       wudu['verification'] = 'needs_revision';
-      final parsed = WashingContentParser.parse(jsonEncode(doc));
+      final parsed = parseWashing(jsonEncode(doc));
       expect(GuideAvailability.of(parsed, DeceasedGender.male, review), isA<GuideWithheld>());
     });
 
@@ -200,7 +203,7 @@ void main() {
       for (final i in (doc['items'] as List).cast<Map<String, dynamic>>()) {
         i['verification'] = 'approved';
       }
-      final parsed = WashingContentParser.parse(jsonEncode(doc));
+      final parsed = parseWashing(jsonEncode(doc));
       final a = GuideAvailability.of(parsed, DeceasedGender.male, production);
       expect((a as GuideAvailable).isDraft, isFalse);
     });
@@ -208,13 +211,15 @@ void main() {
     test('a guide with no steps is reported as empty', () {
       final doc = _doc();
       (doc['items'] as List).removeWhere((i) => (i as Map)['category'] == 'washing');
-      final parsed = WashingContentParser.parse(jsonEncode(doc));
+      final parsed = parseWashing(jsonEncode(doc));
       expect(GuideAvailability.of(parsed, DeceasedGender.male, review), isA<GuideEmpty>());
     });
   });
 
   testWidgets('offline: module loads from the app bundle', (tester) async {
-    final loaded = await tester.runAsync(() => AssetWashingRepository().load());
+    final loaded = await tester.runAsync(
+      () => AssetGuideModuleRepository(GuideModuleKind.washing).load(),
+    );
     expect(loaded!.errors, isEmpty);
     expect(loaded.stepsFor(DeceasedGender.male), hasLength(_maleSteps.length));
   });

@@ -712,6 +712,240 @@ abstract class AppLocalizations {
   /// **'Some content could not be loaded and has been hidden.'**
   String get contentPartiallyInvalid;
 
+  /// No description provided for @shroudingTitleMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrouding a deceased man'**
+  String get shroudingTitleMale;
+
+  /// No description provided for @shroudingTitleFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrouding a deceased woman'**
+  String get shroudingTitleFemale;
+
+  /// No description provided for @shroudingIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Prepare the shroud materials, read the preparation, then follow the steps in order.'**
+  String get shroudingIntro;
+
+  /// No description provided for @materialsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shroud materials'**
+  String get materialsTitle;
+
+  /// No description provided for @materialsRequiredNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Obligatory: at least one garment covering the body — how much it must cover awaits the scholar\'s decision. The full set of pieces and the accessories are recommended.'**
+  String get materialsRequiredNote;
+
+  /// No description provided for @clothPiecesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cloth pieces'**
+  String get clothPiecesTitle;
+
+  /// No description provided for @clothPiecesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 recommended piece} other{{count} recommended pieces}}'**
+  String clothPiecesCount(int count);
+
+  /// Number of cloth pieces, e.g. ×3.
+  ///
+  /// In en, this message translates to:
+  /// **'×{count}'**
+  String quantityTimes(int count);
+
+  /// No description provided for @equipmentOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Permitted (optional)'**
+  String get equipmentOptional;
+
+  /// No description provided for @shroudPrepTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Before shrouding'**
+  String get shroudPrepTitle;
+
+  /// No description provided for @shroudStepGuideTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Step-by-step shrouding'**
+  String get shroudStepGuideTitle;
+
+  /// No description provided for @shroudCompletionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Shrouding guide completed'**
+  String get shroudCompletionTitle;
+
+  /// No description provided for @shroudCompletionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You have gone through every step. The next stage is the Janazah prayer.'**
+  String get shroudCompletionBody;
+
+  /// No description provided for @continueToPrayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to the Janazah prayer'**
+  String get continueToPrayer;
+
+  /// No description provided for @prayerComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'The Janazah prayer module will be added in the next phase.'**
+  String get prayerComingSoon;
+
+  /// No description provided for @copyText.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy'**
+  String get copyText;
+
+  /// No description provided for @copied.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied'**
+  String get copied;
+
+  /// No description provided for @prayerTitleMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Janazah prayer for a man'**
+  String get prayerTitleMale;
+
+  /// No description provided for @prayerTitleFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Janazah prayer for a woman'**
+  String get prayerTitleFemale;
+
+  /// No description provided for @prayerIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn about the prayer, see how the rows are arranged, then go through the four takbīrs.'**
+  String get prayerIntro;
+
+  /// No description provided for @prayerAboutTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About the Janazah prayer'**
+  String get prayerAboutTitle;
+
+  /// No description provided for @prayerArrangementTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Positions and rows'**
+  String get prayerArrangementTitle;
+
+  /// No description provided for @prayerStepGuideTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The four takbīrs'**
+  String get prayerStepGuideTitle;
+
+  /// No description provided for @prayerNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Educational guidance: learn this before the prayer. You do not need to use your phone during the prayer itself.'**
+  String get prayerNotice;
+
+  /// No description provided for @prayerCompletionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You have learned the four takbīrs'**
+  String get prayerCompletionTitle;
+
+  /// No description provided for @prayerCompletionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You have gone through the whole Janazah prayer.'**
+  String get prayerCompletionBody;
+
+  /// No description provided for @returnHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Return to Home'**
+  String get returnHome;
+
+  /// No description provided for @librarySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Funeral supplications for a man or a woman'**
+  String get librarySubtitle;
+
+  /// No description provided for @modeQuick.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick reference'**
+  String get modeQuick;
+
+  /// No description provided for @modeSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Step by step'**
+  String get modeSteps;
+
+  /// No description provided for @expandAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Expand all'**
+  String get expandAll;
+
+  /// No description provided for @collapseAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Collapse all'**
+  String get collapseAll;
+
+  /// No description provided for @openInSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open step by step'**
+  String get openInSteps;
+
+  /// No description provided for @backToList.
+  ///
+  /// In en, this message translates to:
+  /// **'All steps'**
+  String get backToList;
+
+  /// No description provided for @jumpToStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to a step'**
+  String get jumpToStep;
+
+  /// No description provided for @completionSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Completion'**
+  String get completionSection;
+
+  /// No description provided for @showSupplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Show supplication'**
+  String get showSupplication;
+
+  /// No description provided for @hideSupplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide supplication'**
+  String get hideSupplication;
+
+  /// No description provided for @genderGuideIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Open any section directly — they do not need to be done in order.'**
+  String get genderGuideIntro;
+
   /// No description provided for @supplicationsPreviewTitle.
   ///
   /// In en, this message translates to:
@@ -723,6 +957,168 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Original Arabic text'**
   String get arabicOriginalLabel;
+
+  /// No description provided for @updatesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Content updates'**
+  String get updatesTitle;
+
+  /// No description provided for @updatesOfflineReady.
+  ///
+  /// In en, this message translates to:
+  /// **'All guidance is stored on this phone and works offline.'**
+  String get updatesOfflineReady;
+
+  /// No description provided for @updatesInstalledVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'Installed content: version {version}'**
+  String updatesInstalledVersion(int version);
+
+  /// No description provided for @updatesSourceBundled.
+  ///
+  /// In en, this message translates to:
+  /// **'Included with the app'**
+  String get updatesSourceBundled;
+
+  /// No description provided for @updatesSourceRemote.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded update'**
+  String get updatesSourceRemote;
+
+  /// No description provided for @updatesLastSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Last successful check: {date}'**
+  String updatesLastSuccess(String date);
+
+  /// No description provided for @updatesNever.
+  ///
+  /// In en, this message translates to:
+  /// **'Not checked yet'**
+  String get updatesNever;
+
+  /// No description provided for @updatesCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Check for updates'**
+  String get updatesCheck;
+
+  /// No description provided for @updatesChecking.
+  ///
+  /// In en, this message translates to:
+  /// **'Checking…'**
+  String get updatesChecking;
+
+  /// No description provided for @updatesUpToDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Content is up to date.'**
+  String get updatesUpToDate;
+
+  /// No description provided for @updatesAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Update available: version {version}'**
+  String updatesAvailable(int version);
+
+  /// No description provided for @updatesDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Download update'**
+  String get updatesDownload;
+
+  /// No description provided for @updatesDownloading.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading… you can keep using the guide.'**
+  String get updatesDownloading;
+
+  /// No description provided for @updatesInstalling.
+  ///
+  /// In en, this message translates to:
+  /// **'Installing…'**
+  String get updatesInstalling;
+
+  /// No description provided for @updatesSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Updated to version {version}. It is used the next time you open a guide.'**
+  String updatesSuccess(int version);
+
+  /// No description provided for @updatesOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not reach the update server. Your guidance still works offline.'**
+  String get updatesOffline;
+
+  /// No description provided for @updatesFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'The update could not be installed. Your current content was kept.'**
+  String get updatesFailed;
+
+  /// No description provided for @updatesFailedStorage.
+  ///
+  /// In en, this message translates to:
+  /// **'Not enough storage for the update. Your current content was kept.'**
+  String get updatesFailedStorage;
+
+  /// No description provided for @updatesNotConfigured.
+  ///
+  /// In en, this message translates to:
+  /// **'Online updates are not set up in this build. All content is included in the app.'**
+  String get updatesNotConfigured;
+
+  /// No description provided for @homeWelcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome to Hagaha Janaasada'**
+  String get homeWelcomeTitle;
+
+  /// No description provided for @homeWelcomeBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear, concise religious guidance you can rely on. Open any section directly.'**
+  String get homeWelcomeBody;
+
+  /// No description provided for @moduleWashingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'How to wash the deceased correctly'**
+  String get moduleWashingDesc;
+
+  /// No description provided for @moduleShroudingDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'How to shroud and wrap the deceased'**
+  String get moduleShroudingDesc;
+
+  /// No description provided for @modulePrayerDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The four takbirs and how to pray'**
+  String get modulePrayerDesc;
+
+  /// No description provided for @moduleDuasDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplications recited for the deceased'**
+  String get moduleDuasDesc;
+
+  /// No description provided for @comingSoonModules.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon: Last moments · Burial · Condolence'**
+  String get comingSoonModules;
+
+  /// No description provided for @deceasedGenderLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Gender of the deceased'**
+  String get deceasedGenderLabel;
 }
 
 class _AppLocalizationsDelegate

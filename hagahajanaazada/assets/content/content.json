@@ -91,7 +91,7 @@
     },
     {
       "id": "dua_02",
-      "step": 1,
+      "step": 2,
       "category": "supplication",
       "gender": "both",
       "title": {
@@ -136,7 +136,7 @@
     },
     {
       "id": "dua_06",
-      "step": 2,
+      "step": 20,
       "category": "supplication",
       "gender": "male",
       "title": {
@@ -181,7 +181,7 @@
     },
     {
       "id": "dua_07",
-      "step": 2,
+      "step": 20,
       "category": "supplication",
       "gender": "female",
       "title": {
@@ -219,7 +219,7 @@
     },
     {
       "id": "dua_14",
-      "step": 3,
+      "step": 35,
       "category": "supplication",
       "gender": "both",
       "title": {
@@ -254,6 +254,543 @@
       ],
       "illustration": null,
       "verification": "draft"
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_01",
+      "step": 1,
+      "gender": "both",
+      "title": {
+        "ar": "تلقين المحتضر",
+        "so": "Ku hagidda qofka dhimanaya",
+        "en": "Prompting the dying"
+      },
+      "arabicOriginal": "لَا إِلَهَ إِلَّا اللَّهُ",
+      "explanation": {
+        "ar": "يُلقَّن المحتضر الشهادة برفق دون إلحاح.",
+        "so": "Qofka dhimanaya si tartiib ah ayaa loogu xusuusiyaa shahaadada, iyadoon lagu cadaadin.",
+        "en": "Gently remind the dying person of the Shahādah, without pressing."
+      },
+      "translation": {
+        "so": "Ilaah xaq lagu caabudo ma jiro Allaah mooyee.",
+        "en": "There is no god but Allah."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Abū Saʿīd al-Khudrī",
+            "so": "Abuu Saciid al-Khudri",
+            "ar": "أبو سعيد الخدري"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_03_m",
+      "step": 3,
+      "gender": "male",
+      "title": {
+        "ar": "بعد تغميض الميت",
+        "so": "Kadib marka indhaha la isku qabto",
+        "en": "After closing the eyes"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانٍ)، وَارْفَعْ دَرَجَتَهُ فِي الْمَهْدِيِّينَ، وَاخْلُفْهُ فِي عَقِبِهِ فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهُ يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهُ فِي قَبْرِهِ، وَنَوِّرْ لَهُ فِيهِ.",
+      "explanation": {
+        "ar": "دعاء النبي ﷺ لأبي سلمة. يُذكر اسم الميت مكان (فلان).",
+        "so": "Ducadii Nabiga ﷺ ee Abuu Salama. Magaca qofka dhintay ayaa la dhigaa meesha (fulaan).",
+        "en": "The Prophet's ﷺ supplication for Abū Salamah. Say the deceased's name in place of (fulān)."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf (magaca qofka), darajadiisa kor ugu qaad kuwa la hanuuniyay dhexdooda, kana dhig mid u hiliya kuwa uu ka tagay, noona dambi dhaaf annaga iyo isaga, Rabbiga caalamka. U ballaari qabrigiisa, una iftiimi.",
+        "en": "O Allah, forgive (name), raise his rank among the rightly guided, be a successor to him for those he left behind, and forgive us and him, O Lord of the worlds. Make his grave spacious for him and illuminate it for him."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Umm Salamah",
+            "so": "Umm Salama",
+            "ar": "أم سلمة"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_03_f",
+      "step": 3,
+      "gender": "female",
+      "title": {
+        "ar": "بعد تغميض الميتة",
+        "so": "Kadib marka indhaha la isku qabto (haweeney)",
+        "en": "After closing the eyes (woman)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لِـ(فُلَانَةَ)، وَارْفَعْ دَرَجَتَهَا فِي الْمَهْدِيِّينَ، وَاخْلُفْهَا فِي عَقِبِهَا فِي الْغَابِرِينَ، وَاغْفِرْ لَنَا وَلَهَا يَا رَبَّ الْعَالَمِينَ، وَافْسَحْ لَهَا فِي قَبْرِهَا، وَنَوِّرْ لَهَا فِيهِ.",
+      "explanation": {
+        "ar": "بصيغة المؤنث. يُذكر اسم الميتة مكان (فلانة).",
+        "so": "Qaabka dheddigga. Magaceeda ayaa la dhigaa meesha (fulaana).",
+        "en": "Feminine form. Say her name in place of (fulānah)."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf (magaceeda), darajadeeda kor ugu qaad kuwa la hanuuniyay dhexdooda, kana dhig mid u hiliya kuwa ay ka tagtay, noona dambi dhaaf annaga iyo iyada, Rabbiga caalamka. U ballaari qabrigeeda, una iftiimi.",
+        "en": "O Allah, forgive (name), raise her rank among the rightly guided, be a successor to her for those she left behind, and forgive us and her, O Lord of the worlds. Make her grave spacious for her and illuminate it for her."
+      },
+      "precautions": {
+        "ar": "صيغة المؤنث تكييف من الفقهاء، تنتظر التأكيد.",
+        "so": "Qaabka dheddiggu waa la qabsasho fuqahada, wuxuuna sugayaa xaqiijin.",
+        "en": "The feminine form is the jurists' adaptation and awaits confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Umm Salamah (feminine adaptation)",
+            "so": "Umm Salama (qaabka dheddigga)",
+            "ar": "أم سلمة (بصيغة المؤنث)"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_04",
+      "step": 5,
+      "gender": "both",
+      "title": {
+        "ar": "التعزية — اللفظ النبوي",
+        "so": "Tacsida — erayga Nabiga ﷺ",
+        "en": "Condolence — Prophetic wording"
+      },
+      "arabicOriginal": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ.",
+      "explanation": {
+        "ar": "قالها النبي ﷺ في رسالته إلى ابنته. الصيغة هنا لمخاطبة المرأة.",
+        "so": "Nabiga ﷺ ayaa ku yiri farriintii uu u diray gabadhiisa. Qaabkan waxaa lagula hadlaa haweeney.",
+        "en": "Said by the Prophet ﷺ in his message to his daughter. This wording addresses a woman."
+      },
+      "translation": {
+        "so": "Allaah ayaa iska leh wuxuu qaatay, isaga ayaana iska leh wuxuu bixiyay, wax walbana wakhti go'an ayay agtiisa ku leeyihiin. Ee samir oo ajarka Allaah ka rajee.",
+        "en": "To Allah belongs what He took and to Him belongs what He gave, and everything with Him has an appointed term. So be patient and hope for reward."
+      },
+      "precautions": {
+        "ar": "لمخاطبة الرجل: «فَاصْبِرْ وَاحْتَسِبْ» — ينتظر التأكيد.",
+        "so": "Marka nin lala hadlayo: «fasbir wachtasib» — wuxuu sugayaa xaqiijin.",
+        "en": "To a man: «fa-ṣbir wa-ḥtasib» — awaits confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "al-Bukhārī & Muslim",
+            "so": "Bukhaari iyo Muslim",
+            "ar": "البخاري ومسلم"
+          },
+          "detail": {
+            "en": "Usāmah ibn Zayd",
+            "so": "Usaama ibn Zayd",
+            "ar": "أسامة بن زيد"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "mustahabb",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_05",
+      "step": 6,
+      "gender": "both",
+      "title": {
+        "ar": "التعزية — لفظ الفقهاء",
+        "so": "Tacsida — erayga fuqahada",
+        "en": "Condolence — jurists' wording"
+      },
+      "arabicOriginal": "أَعْظَمَ اللَّهُ أَجْرَكَ، وَأَحْسَنَ عَزَاءَكَ، وَغَفَرَ لِمَيِّتِكَ.",
+      "explanation": {
+        "ar": "يُعزَّى به المسلم بالمسلم، وهو لفظ الفقهاء وليس حديثًا.",
+        "so": "Muslimka waxaa lagu tacsiyeeyaa marka muslim kale dhinto. Waa erayga fuqahada, ma aha xadiis.",
+        "en": "Said to a Muslim bereaved of a Muslim. These are the jurists' words, not a hadith."
+      },
+      "translation": {
+        "so": "Allaah ajarkaaga ha weyneeyo, samir wanaagsan ha ku siiyo, meydkaagana ha u dambi dhaafo.",
+        "en": "May Allah magnify your reward, grant you beautiful consolation, and forgive your deceased."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Adhkār (al-Nawawī)",
+            "so": "Al-Adhkaar (Imaam Nawawi)",
+            "ar": "الأذكار للنووي"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_08_m",
+      "step": 21,
+      "gender": "male",
+      "title": {
+        "ar": "دعاء عام في صلاة الجنازة",
+        "so": "Duco guud oo salaadda janaasada",
+        "en": "General supplication in the funeral prayer"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ. اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ، وَلَا تُضِلَّنَا بَعْدَهُ.",
+      "explanation": {
+        "ar": "يجوز قوله مع دعاء التكبيرة الثالثة، قبله.",
+        "so": "Waa la oran karaa ducada takbiirta saddexaad ka hor.",
+        "en": "May be said together with the third-takbīr supplication, before it."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf kuwayaga nool iyo kuwayaga dhintay, kuwa joogga iyo kuwa maqan, yaraha iyo waaweynaha, ragga iyo haweenka. Allow kii aad naga noolaysid ku noolee Islaamka, kii aad naga oofsatana ku oofso iimaanka. Allow ha naga reebin ajarkiisa, hana na lumin kadib.",
+        "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep him alive upon Islam, and whoever of us You take, take him upon faith. O Allah, do not deprive us of his reward, and do not let us go astray after him."
+      },
+      "precautions": {
+        "ar": "درجة الحديث ولفظه ينتظران التأكيد.",
+        "so": "Heerka xadiiska iyo erayadiisa waxay sugayaan xaqiijin.",
+        "en": "The hadith grade and wording await confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd, al-Tirmidhī, Ibn Mājah",
+            "so": "Sunan Abii Daawuud, Tirmidi, Ibn Maajah",
+            "ar": "سنن أبي داود والترمذي وابن ماجه"
+          },
+          "detail": {
+            "en": "Abū Hurayrah",
+            "so": "Abuu Hurayra",
+            "ar": "أبو هريرة"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Adhkār (al-Nawawī)",
+            "so": "Al-Adhkaar (Imaam Nawawi)",
+            "ar": "الأذكار للنووي"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_08_f",
+      "step": 21,
+      "gender": "female",
+      "title": {
+        "ar": "دعاء عام في صلاة الجنازة (امرأة)",
+        "so": "Duco guud oo salaadda janaasada (haweeney)",
+        "en": "General supplication in the funeral prayer (woman)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا. اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ. اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهَا، وَلَا تُضِلَّنَا بَعْدَهَا.",
+      "explanation": {
+        "ar": "يجوز قوله مع دعاء التكبيرة الثالثة. الضميران الأخيران بصيغة المؤنث.",
+        "so": "Waa la oran karaa ducada takbiirta saddexaad ka hor. Labada magac-u-yaal ee u dambeeya waa qaabka dheddigga.",
+        "en": "May be said with the third-takbīr supplication. The last two pronouns are feminine."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf kuwayaga nool iyo kuwayaga dhintay, kuwa joogga iyo kuwa maqan, yaraha iyo waaweynaha, ragga iyo haweenka. Allow kii aad naga noolaysid ku noolee Islaamka, kii aad naga oofsatana ku oofso iimaanka. Allow ha naga reebin ajarkeeda, hana na lumin kadib.",
+        "en": "O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever of us You keep alive, keep alive upon Islam, and whoever of us You take, take upon faith. O Allah, do not deprive us of her reward, and do not let us go astray after her."
+      },
+      "precautions": {
+        "ar": "صيغة المؤنث وفق ملاحظة المرحلة الأولى («أَجْرَهَا … بَعْدَهَا»)، تنتظر التأكيد.",
+        "so": "Qaabka dheddigga waxaa lagu sameeyay sida ku xusan Wajiga 1aad («ajrahaa … bacdahaa»), wuxuuna sugayaa xaqiijin.",
+        "en": "Feminine form as noted in Phase 1 («ajrahā … baʿdahā»); awaits confirmation."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd, al-Tirmidhī, Ibn Mājah",
+            "so": "Sunan Abii Daawuud, Tirmidi, Ibn Maajah",
+            "ar": "سنن أبي داود والترمذي وابن ماجه"
+          },
+          "detail": {
+            "en": "Abū Hurayrah",
+            "so": "Abuu Hurayra",
+            "ar": "أبو هريرة"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "mustahabb",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_09_m",
+      "step": 22,
+      "gender": "male",
+      "title": {
+        "ar": "الدعاء للطفل المتوفى",
+        "so": "Ducada ilmaha yar ee dhintay (wiil)",
+        "en": "For a deceased child (boy)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اجْعَلْهُ فَرَطًا لِأَبَوَيْهِ، وَسَلَفًا، وَذُخْرًا، وَعِظَةً، وَاعْتِبَارًا، وَشَفِيعًا، وَثَقِّلْ بِهِ مَوَازِينَهُمَا، وَأَفْرِغِ الصَّبْرَ عَلَى قُلُوبِهِمَا.",
+      "explanation": {
+        "ar": "يُقال في صلاة الجنازة على الطفل مع الدعاء أو بدله.",
+        "so": "Waxaa lagu yiraahdaa salaadda janaasada ee ilmaha yar, ducada kale la jir ama beddelkeed.",
+        "en": "Said in the funeral prayer for a child, with or in place of the adult supplication."
+      },
+      "translation": {
+        "so": "Allow ka dhig ilmahan mid labadiisa waalid uga horreeya (u diyaariya khayr), kayd iyo hanti ay ajar ka helaan, waano iyo cibro, iyo shafeece. Miisaankooda ku cuslee, qalbiyadoodana samir ku shub.",
+        "en": "O Allah, make him a forerunner for his parents, a precursor, a treasure, an admonition, a lesson, and an intercessor. Make their scales heavy through him, and pour patience upon their hearts."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        },
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd",
+            "so": "Sunan Abii Daawuud",
+            "ar": "سنن أبي داود"
+          },
+          "detail": {
+            "en": "al-Mughīrah ibn Shuʿbah",
+            "so": "al-Mughiira ibn Shucba",
+            "ar": "المغيرة بن شعبة"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "mustahabb",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_09_f",
+      "step": 22,
+      "gender": "female",
+      "title": {
+        "ar": "الدعاء للطفلة المتوفاة",
+        "so": "Ducada ilmaha yar ee dhintay (gabadh)",
+        "en": "For a deceased child (girl)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اجْعَلْهَا فَرَطًا لِأَبَوَيْهَا، وَسَلَفًا، وَذُخْرًا، وَعِظَةً، وَاعْتِبَارًا، وَشَفِيعًا، وَثَقِّلْ بِهَا مَوَازِينَهُمَا، وَأَفْرِغِ الصَّبْرَ عَلَى قُلُوبِهِمَا.",
+      "explanation": {
+        "ar": "بصيغة المؤنث للطفلة.",
+        "so": "Qaabka dheddigga ee gabadha yar.",
+        "en": "Feminine form, for a girl."
+      },
+      "translation": {
+        "so": "Allow ka dhig gabadhan mid labadeeda waalid uga horreysa (u diyaarisa khayr), kayd iyo hanti ay ajar ka helaan, waano iyo cibro, iyo shafeeco. Miisaankooda ku cuslee, qalbiyadoodana samir ku shub.",
+        "en": "O Allah, make her a forerunner for her parents, a precursor, a treasure, an admonition, a lesson, and an intercessor. Make their scales heavy through her, and pour patience upon their hearts."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_11",
+      "step": 30,
+      "gender": "both",
+      "title": {
+        "ar": "عند إدخال الميت القبر",
+        "so": "Marka meydka qabriga la dhigayo",
+        "en": "When placing the body in the grave"
+      },
+      "arabicOriginal": "بِسْمِ اللَّهِ، وَعَلَى مِلَّةِ رَسُولِ اللَّهِ.",
+      "explanation": {
+        "ar": "يقوله من يُنزل الميت في قبره.",
+        "so": "Waxaa yiraahda qofka meydka qabriga dhigaya.",
+        "en": "Said by whoever lowers the body into the grave."
+      },
+      "translation": {
+        "so": "Magaca Allaah, iyo diinta Rasuulka Allaah ﷺ.",
+        "en": "In the name of Allah, and upon the religion of the Messenger of Allah."
+      },
+      "precautions": {
+        "ar": "درجة الحديث تنتظر التأكيد؛ وفي رواية «وعلى سنة رسول الله».",
+        "so": "Heerka xadiiska wuxuu sugayaa xaqiijin; riwaayad kale: «wa calaa sunnati Rasuulillaah».",
+        "en": "Hadith grade awaits confirmation; another narration says «and upon the Sunnah of the Messenger of Allah»."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd & al-Tirmidhī",
+            "so": "Sunan Abii Daawuud iyo Tirmidi",
+            "ar": "سنن أبي داود والترمذي"
+          },
+          "detail": {
+            "en": "Ibn ʿUmar",
+            "so": "Ibn Cumar",
+            "ar": "ابن عمر"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_13_m",
+      "step": 31,
+      "gender": "male",
+      "title": {
+        "ar": "بعد الدفن: سؤال التثبيت",
+        "so": "Aasidda kadib: weydiisashada sugnaanta",
+        "en": "After burial: asking for steadfastness"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لَهُ، اللَّهُمَّ ثَبِّتْهُ.",
+      "explanation": {
+        "ar": "قال النبي ﷺ: «استغفروا لأخيكم وسلوا له التثبيت فإنه الآن يُسأل». هذا لفظ مقترح للدعاء.",
+        "so": "Nabiga ﷺ wuxuu yiri: «U dambi dhaaf weydiiya walaalkiin, una weydiiya sugnaan, maxaa yeelay hadda ayaa la weydiinayaa.» Kani waa eray la soo jeediyay.",
+        "en": "The Prophet ﷺ said: “Seek forgiveness for your brother and ask for him to be made steadfast, for he is now being questioned.” This is a suggested wording."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf. Allow ku sugi.",
+        "en": "O Allah, forgive him. O Allah, make him steadfast."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd",
+            "so": "Sunan Abii Daawuud",
+            "ar": "سنن أبي داود"
+          },
+          "detail": {
+            "en": "ʿUthmān ibn ʿAffān",
+            "so": "Cuthmaan ibn Caffaan",
+            "ar": "عثمان بن عفان"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "sunnah",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_13_f",
+      "step": 31,
+      "gender": "female",
+      "title": {
+        "ar": "بعد الدفن: سؤال التثبيت (امرأة)",
+        "so": "Aasidda kadib: weydiisashada sugnaanta (haweeney)",
+        "en": "After burial: asking for steadfastness (woman)"
+      },
+      "arabicOriginal": "اللَّهُمَّ اغْفِرْ لَهَا، اللَّهُمَّ ثَبِّتْهَا.",
+      "explanation": {
+        "ar": "بصيغة المؤنث. لفظ مقترح للدعاء.",
+        "so": "Qaabka dheddigga. Kani waa eray la soo jeediyay.",
+        "en": "Feminine form. A suggested wording."
+      },
+      "translation": {
+        "so": "Allow u dambi dhaaf. Allow ku sugi.",
+        "en": "O Allah, forgive her. O Allah, make her steadfast."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Sunan Abī Dāwūd",
+            "so": "Sunan Abii Daawuud",
+            "ar": "سنن أبي داود"
+          },
+          "detail": {
+            "en": "ʿUthmān ibn ʿAffān",
+            "so": "Cuthmaan ibn Caffaan",
+            "ar": "عثمان بن عفان"
+          }
+        }
+      ]
+    },
+    {
+      "category": "supplication",
+      "ruling": "mustahabb",
+      "illustration": null,
+      "verification": "draft",
+      "id": "dua_15",
+      "step": 40,
+      "gender": "both",
+      "title": {
+        "ar": "دعاء قرآني للأموات",
+        "so": "Duco Qur'aan ah oo loogu duceeyo kuwii dhintay",
+        "en": "Qur'anic supplication for the departed"
+      },
+      "arabicOriginal": "﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ﴾",
+      "explanation": {
+        "ar": "من سورة الحشر.",
+        "so": "Waxay ka mid tahay Suuradda Al-Xashr.",
+        "en": "From Sūrat al-Ḥashr."
+      },
+      "translation": {
+        "so": "Rabbiyow, noo dambi dhaaf annaga iyo walaalaheen nooga hormaray iimaanka, hana yeelin qalbiyadeenna xaasidnimo loo qabo kuwa rumeeyay. Rabbiyow, adigu waxaad tahay Mid roon oo naxariis badan.",
+        "en": "Our Lord, forgive us and our brothers who preceded us in faith, and put no rancour in our hearts toward those who believe. Our Lord, You are Kind and Merciful."
+      },
+      "precautions": {
+        "ar": "يُستبدل النص القرآني بنص من مصحف موثَّق قبل النشر (rev_02).",
+        "so": "Qoraalka Qur'aanka waa in laga keenaa mus-haf la hubiyay ka hor daabacaadda (rev_02).",
+        "en": "Replace the Qur'anic text with text from a verified mushaf before publishing (rev_02)."
+      },
+      "references": [
+        {
+          "source": {
+            "en": "Qur'an, al-Ḥashr 59:10",
+            "so": "Qur'aanka, Al-Xashr 59:10",
+            "ar": "القرآن الكريم، الحشر ١٠"
+          }
+        }
+      ]
     }
   ]
 }

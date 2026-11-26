@@ -22,6 +22,9 @@ class LocalizedText {
 
   /// Languages that have text.
   Iterable<AppLanguage> get availableLanguages => AppLanguage.values.where(has);
+
+  /// All stored values exactly as written (for the local database).
+  Map<String, String> get values => Map.unmodifiable(_values);
 }
 
 /// A source reference such as "Ṣaḥīḥ Muslim" or "Minhāj al-Ṭālibīn".

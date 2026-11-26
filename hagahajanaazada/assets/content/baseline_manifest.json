@@ -1,0 +1,205 @@
+{
+  "format": "hagaha-baseline",
+  "version": 1,
+  "checksum": "799d64f5a43d8f5e08e0f2969e06138c295160d3bd8e5bdc2f4b56931ae04316",
+  "files": {
+    "content": {
+      "path": "assets/content/content.json",
+      "sha256": "aeeafb241b555f9332b44a3da1b1c1003b26be5244fcba248a2f7996ad3c648f"
+    },
+    "washing": {
+      "path": "assets/content/washing.json",
+      "sha256": "23efb6260b339f4efa981b1dc8413a6e4ddc2fe183d9fdb0b173332afebe4e15"
+    },
+    "shrouding": {
+      "path": "assets/content/shrouding.json",
+      "sha256": "21d541cde2a036adeb8d54ad21cee8ec9862c814020ec2f3127be1a5f8ffdfd9"
+    },
+    "prayer": {
+      "path": "assets/content/prayer.json",
+      "sha256": "0b7574045caf4cd62b601208d7b8fbdf552bee623516b3403ad6afc350c2da11"
+    }
+  },
+  "media": [
+    {
+      "id": "assets/illustrations/prayer/position_female.svg",
+      "path": "assets/illustrations/prayer/position_female.svg",
+      "sha256": "2f23524cdc38bda5630f4a338c1137113e6f1059b0427cbaf0a7ae25af461911",
+      "size": 1886
+    },
+    {
+      "id": "assets/illustrations/prayer/position_male.svg",
+      "path": "assets/illustrations/prayer/position_male.svg",
+      "sha256": "a19dad0eb444f21956d1cadcb1e65182f88d0bad633ad1048528c88022e75198",
+      "size": 1925
+    },
+    {
+      "id": "assets/illustrations/prayer/qiblah.svg",
+      "path": "assets/illustrations/prayer/qiblah.svg",
+      "sha256": "24dcea232bfb96cfe52669b0da8bb40dc54fa470b334f3de33b8a41562822805",
+      "size": 1048
+    },
+    {
+      "id": "assets/illustrations/prayer/rows.svg",
+      "path": "assets/illustrations/prayer/rows.svg",
+      "sha256": "9849240bd187b40db5d084141e50cb5b1a92e0a6ff8ba1326da271caa4ba1dba",
+      "size": 2302
+    },
+    {
+      "id": "assets/illustrations/prayer/takbir.svg",
+      "path": "assets/illustrations/prayer/takbir.svg",
+      "sha256": "6c80d0c6c382134405de0a10976cc79b0b19963125b3f47d2db0acccfb511c6c",
+      "size": 646
+    },
+    {
+      "id": "assets/illustrations/prayer/tasleem.svg",
+      "path": "assets/illustrations/prayer/tasleem.svg",
+      "sha256": "a92891073a2d65f261668a6a69725da0e290bfe8c3c3cf1dc204a3a106d5f2b6",
+      "size": 920
+    },
+    {
+      "id": "assets/illustrations/shrouding/body_on_sheets.svg",
+      "path": "assets/illustrations/shrouding/body_on_sheets.svg",
+      "sha256": "51f886ade5b82fe5970ab377059acf1b6932b2a2d2054fb8c09a74279ed3e6e8",
+      "size": 648
+    },
+    {
+      "id": "assets/illustrations/shrouding/five_pieces.svg",
+      "path": "assets/illustrations/shrouding/five_pieces.svg",
+      "sha256": "b8d54d9055b9d13e3bd818da5d816b9cf2466a39c6d5c7caca4728f2c364a5dd",
+      "size": 887
+    },
+    {
+      "id": "assets/illustrations/shrouding/incense.svg",
+      "path": "assets/illustrations/shrouding/incense.svg",
+      "sha256": "0e13c71ef70e153c20f310e13549342ddb01d579a99b41b41066140567a14046",
+      "size": 437
+    },
+    {
+      "id": "assets/illustrations/shrouding/izar.svg",
+      "path": "assets/illustrations/shrouding/izar.svg",
+      "sha256": "3bf70283ed7d7eb01c7b5c57225fafaff5f249f7335c0b28bdd2e0fd60dfdfef",
+      "size": 471
+    },
+    {
+      "id": "assets/illustrations/shrouding/khimar.svg",
+      "path": "assets/illustrations/shrouding/khimar.svg",
+      "sha256": "02f0d93ec477bea1141608fbfbaddc2d837cec47c7d5fc12d6f2a2ead107b7bc",
+      "size": 493
+    },
+    {
+      "id": "assets/illustrations/shrouding/qamis.svg",
+      "path": "assets/illustrations/shrouding/qamis.svg",
+      "sha256": "9022182cebe59157fc89087a97bc86e4e15332532bb5f86fca4e762bf8259f7b",
+      "size": 368
+    },
+    {
+      "id": "assets/illustrations/shrouding/sheets_three.svg",
+      "path": "assets/illustrations/shrouding/sheets_three.svg",
+      "sha256": "901688032ae8a14abebb027391ca545f25473f258b853d2611cb6b42d58c3d97",
+      "size": 1222
+    },
+    {
+      "id": "assets/illustrations/shrouding/sheets_two_shirt.svg",
+      "path": "assets/illustrations/shrouding/sheets_two_shirt.svg",
+      "sha256": "d6d18ceb88fe4f6505d837c0c9068b32517b9260ae7b39567906d2957925204d",
+      "size": 733
+    },
+    {
+      "id": "assets/illustrations/shrouding/shroud_kit.svg",
+      "path": "assets/illustrations/shrouding/shroud_kit.svg",
+      "sha256": "42f1dc9f5fe91bb779ee58b8737592a1c23f8c2867feef12093c4eaa1831b81b",
+      "size": 792
+    },
+    {
+      "id": "assets/illustrations/shrouding/tie.svg",
+      "path": "assets/illustrations/shrouding/tie.svg",
+      "sha256": "91d2c9b4c5f8ac22d4f8f9d88a10c0d36927e205b10b9723048963897a8ab8dc",
+      "size": 509
+    },
+    {
+      "id": "assets/illustrations/shrouding/wrap.svg",
+      "path": "assets/illustrations/shrouding/wrap.svg",
+      "sha256": "28ca0004a319e6dd2f2c290ca63a4bba16c3b7deb65e03c23ab5ad18e635c169",
+      "size": 1070
+    },
+    {
+      "id": "assets/illustrations/washing/braids.svg",
+      "path": "assets/illustrations/washing/braids.svg",
+      "sha256": "672d8fffb132da9d1f854a062cd21617391c16bd28180a2094380e196f6fc79a",
+      "size": 554
+    },
+    {
+      "id": "assets/illustrations/washing/covered_body.svg",
+      "path": "assets/illustrations/washing/covered_body.svg",
+      "sha256": "6ed79e1d0e675e3e6c735c6aa8f0d8af37e4cf901b0b2bb4ebb39dbee5437b29",
+      "size": 624
+    },
+    {
+      "id": "assets/illustrations/washing/gloved_hand.svg",
+      "path": "assets/illustrations/washing/gloved_hand.svg",
+      "sha256": "67713c7cde35b3afc4b0dbaeb3ff5abb77e9b2681080c9e20ceaa00334f3ee5c",
+      "size": 602
+    },
+    {
+      "id": "assets/illustrations/washing/head_sidr.svg",
+      "path": "assets/illustrations/washing/head_sidr.svg",
+      "sha256": "aa639171cebb9b20cca70569c659d5b367d30d69507e34c0abe34c9a80401e5b",
+      "size": 648
+    },
+    {
+      "id": "assets/illustrations/washing/kit.svg",
+      "path": "assets/illustrations/washing/kit.svg",
+      "sha256": "4072890706c9cdf6e891336adc08a0087bdd00ac9d7099bdc7c0ea8b8d230506",
+      "size": 725
+    },
+    {
+      "id": "assets/illustrations/washing/ppe.svg",
+      "path": "assets/illustrations/washing/ppe.svg",
+      "sha256": "d9b9b13d4b6c3cf801ae64fdf6b8e40cb8fcfd906fb0bb9b84f5edda86634619",
+      "size": 646
+    },
+    {
+      "id": "assets/illustrations/washing/privacy.svg",
+      "path": "assets/illustrations/washing/privacy.svg",
+      "sha256": "d6ac5eccddfc3e7b27021d506877710e9c9298ff35ec077bc5e03adb434d7a39",
+      "size": 680
+    },
+    {
+      "id": "assets/illustrations/washing/rinse.svg",
+      "path": "assets/illustrations/washing/rinse.svg",
+      "sha256": "d89a80c6ce718359ee12d9c3c191230a3c3b453eeaccc8ed8020fb5276916793",
+      "size": 560
+    },
+    {
+      "id": "assets/illustrations/washing/sides.svg",
+      "path": "assets/illustrations/washing/sides.svg",
+      "sha256": "f9ebb03c970f61b5e685c1d8664cdcf7e9c3b53212c582d8e6d0b546ac62f85b",
+      "size": 801
+    },
+    {
+      "id": "assets/illustrations/washing/three_washes.svg",
+      "path": "assets/illustrations/washing/three_washes.svg",
+      "sha256": "3962bcfbe0696ab46eebb6e9ed8db8ee70633fcfdd3b4b4aa5a54d063005a52c",
+      "size": 1010
+    },
+    {
+      "id": "assets/illustrations/washing/towel.svg",
+      "path": "assets/illustrations/washing/towel.svg",
+      "sha256": "3264f066bca3a3825febdb304d6df5d11640d7a9893d073614fa9a6986c3949e",
+      "size": 579
+    },
+    {
+      "id": "assets/illustrations/washing/turn_side.svg",
+      "path": "assets/illustrations/washing/turn_side.svg",
+      "sha256": "ee2f07a5e667da959b44bfd0d58e5cb416970db1bf5a7a365b4bcd870cc92d11",
+      "size": 590
+    },
+    {
+      "id": "assets/illustrations/washing/wudu.svg",
+      "path": "assets/illustrations/washing/wudu.svg",
+      "sha256": "ee14f383beb081bc48f7c9481e1d85d07970e38cf0ef933dec2ea37914722dae",
+      "size": 606
+    }
+  ]
+}

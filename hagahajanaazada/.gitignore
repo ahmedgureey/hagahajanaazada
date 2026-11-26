@@ -46,3 +46,11 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+supabase/.temp/
+supabase/.branches/
