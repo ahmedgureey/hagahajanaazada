@@ -229,6 +229,147 @@ class AppLocalizationsAr extends AppLocalizations {
       'تعذَّر تحميل محتوى الدليل. يُرجى إعادة تثبيت التطبيق.';
 
   @override
+  String get progress => 'التقدم';
+
+  @override
+  String get washingTitleMale => 'غسل الميت (الرجل)';
+
+  @override
+  String get washingTitleFemale => 'غسل الميتة (المرأة)';
+
+  @override
+  String get washingIntro =>
+      'جهِّز الأدوات، واقرأ التهيئة، ثم اتبع الخطوات بالترتيب.';
+
+  @override
+  String get draftGuideBanner =>
+      'مسودة — لم تُعتمد بعد. لا تعتمد على هذا الدليل حتى يعتمده عالم شافعي مؤهَّل.';
+
+  @override
+  String get equipmentTitle => 'الأدوات اللازمة';
+
+  @override
+  String equipmentCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count أداة',
+      many: '$count أداة',
+      few: '$count أدوات',
+      two: 'أداتان',
+      one: 'أداة واحدة',
+      zero: 'لا أدوات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String equipmentReady(int done, int total) {
+    return '$done من $total جاهزة';
+  }
+
+  @override
+  String get equipmentRequired => 'لازم';
+
+  @override
+  String get equipmentRecommended => 'مستحب';
+
+  @override
+  String get equipmentPractical => 'عملي — للنظافة والوقاية';
+
+  @override
+  String get equipmentRequiredNote =>
+      'اللازم فقط: الماء الطهور وستر العورة، وما سوى ذلك مستحب أو عملي.';
+
+  @override
+  String get checklistReset => 'مسح القائمة';
+
+  @override
+  String get preparationTitle => 'قبل الغسل';
+
+  @override
+  String preparationCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count موضوع',
+      many: '$count موضوعًا',
+      few: '$count موضوعات',
+      two: 'موضوعان',
+      one: 'موضوع واحد',
+      zero: 'لا موضوعات',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get stepGuideTitle => 'الغسل خطوةً بخطوة';
+
+  @override
+  String get startGuide => 'ابدأ الدليل';
+
+  @override
+  String resumeGuide(int step) {
+    return 'تابع من الخطوة $step';
+  }
+
+  @override
+  String get restartGuide => 'ابدأ من الخطوة الأولى';
+
+  @override
+  String get restartConfirmTitle => 'إعادة بدء الدليل؟';
+
+  @override
+  String get restartConfirmBody => 'سيُمسح تقدُّمك في هذا الدليل.';
+
+  @override
+  String get restartAction => 'إعادة البدء';
+
+  @override
+  String get cancel => 'إلغاء';
+
+  @override
+  String get guideCompletedBadge => 'مكتمل';
+
+  @override
+  String get backToOverview => 'العودة إلى صفحة الدليل';
+
+  @override
+  String get precautionsLabel => 'تنبيهات مهمة';
+
+  @override
+  String get illustrationPlaceholder => 'الرسم التوضيحي غير متوفر بعد';
+
+  @override
+  String get illustrationDraft => 'رسم توضيحي · بانتظار المراجعة';
+
+  @override
+  String get completionTitle => 'اكتمل دليل الغسل';
+
+  @override
+  String get completionBody =>
+      'لقد مررت بجميع الخطوات. المرحلة التالية هي التكفين.';
+
+  @override
+  String get continueToShrouding => 'الانتقال إلى التكفين';
+
+  @override
+  String get shroudingComingSoon => 'سيُضاف قسم التكفين في المرحلة التالية.';
+
+  @override
+  String get reviewAgain => 'مراجعة الدليل مرة أخرى';
+
+  @override
+  String get guideWithheld =>
+      'هذا الدليل بانتظار اعتماد عالم شافعي مؤهَّل، ولا يمكن عرضه بعد.';
+
+  @override
+  String get guideEmpty => 'لا توجد خطوات لهذا الدليل.';
+
+  @override
+  String get contentPartiallyInvalid => 'تعذَّر تحميل بعض المحتوى فأُخفي.';
+
+  @override
   String get supplicationsPreviewTitle => 'الأدعية';
 
   @override

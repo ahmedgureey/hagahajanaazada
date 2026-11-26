@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "module": "washing",
+  "productionReady": false,
+  "_note": "Ghusl al-mayyit module. Source: Phase 1 research document (content/02_equipment.md, 03_washing_male.md, 04_washing_female.md, 09_exceptions_and_differences.md). Each item's sourceId points to its Phase 1 step. ALL items are DRAFT until a qualified Shafiʿi scholar approves them; productionReady stays false until then. 'step' is a sort key: shared and gender-specific steps interleave; the number shown to users is the position in the guide. Order follows Phase 1 (Minhāj al-Ṭālibīn) — change it only on the scholar's instruction.",
+
+  "equipment": [
+    {
+      "id": "eq_water", "sourceId": "equip_01", "icon": "water", "classification": "required", "ruling": "wajib", "verification": "draft",
+      "name": { "ar": "ماء طهور", "so": "Biyo daahir ah", "en": "Pure water" },
+      "description": {
+        "ar": "هو الشيء الوحيد اللازم لصحة الغسل. والماء البارد أولى إلا لحاجة كبرد أو وسخ.",
+        "so": "Waa waxa kaliya ee maydhistu ku ansaxdo. Biyaha qabow ayaa fiican, marka laga reebo baahi sida qabow ama wasakh badan.",
+        "en": "The only thing strictly required for a valid washing. Cold water is preferred unless warm water is needed (cold weather, heavy dirt)."
+      }
+    },
+    {
+      "id": "eq_cover", "sourceId": "equip_07", "icon": "cover", "classification": "required", "ruling": "wajib", "verification": "draft",
+      "name": { "ar": "ساتر العورة وملاءة", "so": "Maro cawrada lagu qariyo iyo go'", "en": "Awrah cover and full sheet" },
+      "description": {
+        "ar": "يجب ستر العورة طوال الغسل، ويُغطّى سائر البدن بملاءة.",
+        "so": "Cawrada waa in la qariyo inta maydhistu socoto oo dhan, jidhka intiisa kalena go' ayaa lagu daboolaa.",
+        "en": "The awrah must stay covered for the whole washing; a sheet covers the rest of the body."
+      }
+    },
+    {
+      "id": "eq_sidr", "sourceId": "equip_02", "icon": "sidr", "classification": "recommended", "ruling": "sunnah", "verification": "draft",
+      "name": { "ar": "سدر أو خطمي (أو صابون)", "so": "Sidir ama khidmi (ama saabuun)", "en": "Sidr or khiṭmī (or soap)" },
+      "description": {
+        "ar": "للتنظيف، ولا سيما الرأس واللحية.",
+        "so": "Nadiifinta, gaar ahaan madaxa iyo gadhka.",
+        "en": "For cleaning, especially the head and beard."
+      }
+    },
+    {
+      "id": "eq_camphor", "sourceId": "equip_03", "icon": "camphor", "classification": "recommended", "ruling": "sunnah", "verification": "draft",
+      "name": { "ar": "كافور", "so": "Kaafuur", "en": "Camphor" },
+      "description": {
+        "ar": "يُجعل قليل منه في الغسلة الأخيرة. ولا يُستعمل للمُحرِم.",
+        "so": "Wax yar ayaa lagu daraa maydhista u dambeysa. Looma isticmaalo qofka ihraamka ku dhintay.",
+        "en": "A little is added to the final wash. Not used for someone who died in iḥrām."
+      }
+    },
+    {
+      "id": "eq_board", "sourceId": "equip_04", "icon": "board", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "لوح مرتفع للغسل", "so": "Loox sare oo lagu maydho", "en": "Raised washing board" },
+      "description": {
+        "ar": "مائل قليلًا نحو الرجلين لينحدر الماء بعيدًا عن الرأس.",
+        "so": "Wuxuu u janjeeraa xagga cagaha si biyuhu madaxa uga fogaadaan.",
+        "en": "Slightly inclined toward the feet so water drains away from the head."
+      }
+    },
+    {
+      "id": "eq_room", "sourceId": "equip_05", "icon": "room", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "مكان خالٍ مستور", "so": "Meel qarsoon", "en": "Private room or screen" },
+      "description": {
+        "ar": "لا يحضر إلا الغاسل ومن يعينه.",
+        "so": "Cid kale ma joogto marka laga reebo qofka maydhaya iyo kuwa caawinaya.",
+        "en": "Only the washer and helpers should be present."
+      }
+    },
+    {
+      "id": "eq_cloths", "sourceId": "equip_06", "icon": "gloves", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "خرقتان (أو قفازان)", "so": "Laba maro (ama gacmo-gashi)", "en": "Two cloths (or gloves)" },
+      "description": {
+        "ar": "واحدة للسوأتين، وأخرى نظيفة لسائر البدن.",
+        "so": "Mid labada xubnood ee qarsoon, mid kale oo nadiif ahna jidhka intiisa kale.",
+        "en": "One for the private parts, a second clean one for the rest of the body."
+      }
+    },
+    {
+      "id": "eq_shirt", "sourceId": "equip_09", "icon": "shirt", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "قميص رقيق للغسل", "so": "Qamiis khafiif ah oo lagu maydho", "en": "Thin washing shirt" },
+      "description": {
+        "ar": "الأفضل عند الشافعية أن يُغسَّل الميت في قميص زيادةً في الستر.",
+        "so": "Madhabka Shaaficiga waxaa ugu fiican in meydka lagu maydho qamiis si qarin dheeraad ah loogu helo.",
+        "en": "The Shafiʿi preference is to wash the deceased under a shirt, for extra privacy."
+      }
+    },
+    {
+      "id": "eq_comb", "sourceId": "equip_10", "icon": "comb", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "مشط واسع الأسنان", "so": "Shanlo ilko ballaaran leh", "en": "Wide-toothed comb" },
+      "description": {
+        "ar": "لتسريح الشعر برفق، ويُردُّ المتساقط منه إلى الكفن.",
+        "so": "Si tartiib ah timaha loogu shanleeyo; timaha soo dhaca waxaa lagu celiyaa kafanka.",
+        "en": "For gently combing the hair; any hair that falls is put back in the shroud."
+      }
+    },
+    {
+      "id": "eq_towels", "sourceId": "equip_12", "icon": "towel", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "مناشف", "so": "Shukumaan", "en": "Towels" },
+      "description": {
+        "ar": "للتنشيف بعد الغسل لئلا يبتلَّ الكفن.",
+        "so": "Qallajinta maydhista kadib si kafanku uusan u qoyin.",
+        "en": "For drying after washing so the shroud does not get wet."
+      }
+    },
+    {
+      "id": "eq_cotton", "sourceId": "equip_13", "icon": "cotton", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "قطن", "so": "Cudbi", "en": "Cotton wool" },
+      "description": {
+        "ar": "لسدِّ موضع الخارج إن خيف استمراره.",
+        "so": "In meesha wax ka soo baxayaan lagu xiro haddii laga baqo inay sii socdaan.",
+        "en": "To plug an opening if continued discharge is feared."
+      }
+    },
+    {
+      "id": "eq_incense", "sourceId": "equip_15", "icon": "incense", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "بخور", "so": "Uunsi", "en": "Incense" },
+      "description": {
+        "ar": "يجوز تبخير المكان أثناء الغسل.",
+        "so": "Meesha waa la uunsin karaa inta maydhistu socoto.",
+        "en": "May be burned in the room during the washing."
+      }
+    },
+    {
+      "id": "eq_ties", "sourceId": "equip_08", "icon": "ties", "classification": "recommended", "ruling": "mustahabb", "verification": "draft",
+      "name": { "ar": "عصائب وأربطة", "so": "Xarigyo / maro dhuudhuuban", "en": "Cloth strips and ties" },
+      "description": {
+        "ar": "لشدِّ اللحيين ولربط الكفن.",
+        "so": "Xiridda daanka iyo xiridda kafanka.",
+        "en": "For tying the jaw and, later, the shroud."
+      }
+    },
+    {
+      "id": "eq_jugs", "sourceId": "equip_11", "icon": "jug", "classification": "practical", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "أوانٍ وأباريق", "so": "Weelal iyo kildhiyo", "en": "Jugs and buckets" },
+      "description": {
+        "ar": "لصبِّ الماء؛ ويحسن تخصيص إناء للماء القراح وآخر للسدر وثالث للكافور.",
+        "so": "Biyaha lagu shubo; waxaa fiican weel biyo saafi ah, mid sidir iyo mid kaafuur.",
+        "en": "For pouring water; three are helpful — plain water, sidr, camphor."
+      }
+    },
+    {
+      "id": "eq_scissors", "sourceId": "equip_17", "icon": "scissors", "classification": "practical", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "مقص", "so": "Maqas", "en": "Scissors" },
+      "description": {
+        "ar": "لقصِّ القماش أو نزع الثياب عند الحاجة.",
+        "so": "Jarista marada ama ka bixinta dharka marka loo baahdo.",
+        "en": "For cutting cloth or removing clothing if needed."
+      }
+    },
+    {
+      "id": "eq_ppe", "sourceId": "equip_18", "icon": "mask", "classification": "practical", "ruling": "mubah", "verification": "draft",
+      "name": { "ar": "كمامة ومريلة وكيس نفايات", "so": "Af-xire, garan ilaalin iyo bac qashin", "en": "Mask, apron and waste bag" },
+      "description": {
+        "ar": "وسائل وقاية ونظافة للغاسل.",
+        "so": "Qalab ilaalin iyo nadaafad u ah qofka maydhaya.",
+        "en": "Protection and hygiene for the washer."
+      }
+    }
+  ],
+
+  "items": [
+    {
+      "id": "wp_area", "sourceId": "equip_step_01", "step": 10, "category": "washing_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/kit.svg",
+      "title": { "ar": "تهيئة مكان الغسل", "so": "Diyaarinta meesha maydhista", "en": "Preparing the washing area" },
+      "explanation": {
+        "ar": "يُهيَّأ مكان خالٍ مستور لا يدخله إلا الغاسل ومن يعينه، ويُجهَّز الماء والسدر والكافور والخرق قبل إحضار الميت، ويوضع الكفن مبسوطًا في مكان نظيف قريب.",
+        "so": "Diyaari meel qarsoon oo aan la soo gelin cid aan ahayn qofka maydhaya iyo kuwa caawinaya. Biyaha, sidirka, kaafuurka iyo marooyinka diyaari ka hor inta aan meydka la keenin. Kafanka ku fidi meel nadiif ah oo dhow.",
+        "en": "Prepare a private, screened place that only the washer and helpers enter. Have the water, sidr, camphor and cloths ready before bringing the body, and lay the shroud out in a clean place nearby."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+    {
+      "id": "wp_who_m", "sourceId": "wash_m_01", "step": 20, "category": "washing_preparation", "gender": "male", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "من يغسِّل الرجل", "so": "Yaa maydha ninka", "en": "Who may wash a man" },
+      "explanation": {
+        "ar": "يغسِّل الرجلَ الرجالُ، وأولاهم أقاربه الذكور على ترتيب الأولى بالصلاة عليه، ويجوز لزوجته أن تغسِّله. ويُستحب أن يكون الغاسل أمينًا عارفًا بأحكام الغسل.",
+        "so": "Ninka waxaa maydha rag. Kuwa ugu mudan waa qaraabadiisa ragga ah, sida ay ugu kala horreeyaan tukashada janaasadiisa. Xaaskiisa waa u bannaan tahay inay maydho. Waxaa la jecel yahay in qofka maydhayaa noqdo qof aamin ah oo yaqaan axkaamta maydhista.",
+        "en": "Men wash a man; priority goes to his male relatives in the same order as for leading his funeral prayer. His wife may also wash him. The washer should be trustworthy and know the rulings."
+      },
+      "precautions": {
+        "ar": "إن رأى الغاسل خيرًا ذكره، وإن رأى غيره وجب عليه ستره. وترتيب الأولوية التفصيلي ينتظر تأكيد العالم المراجِع (rev_06).",
+        "so": "Haddii qofka maydhayaa arko wax wanaagsan wuu sheegi karaa; haddii uu arko wax xun waa waajib inuu qariyo. Liiska faahfaahsan ee mudnaanta wuxuu sugayaa xaqiijinta sheekha (rev_06).",
+        "en": "If the washer sees something good he may mention it; anything bad must be concealed. The detailed priority list awaits the reviewing scholar's confirmation (rev_06)."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } },
+        { "source": { "ar": "روضة الطالبين", "so": "Rawdatul Daalibiin", "en": "Rawḍat al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "wp_who_f", "sourceId": "wash_f_01", "step": 20, "category": "washing_preparation", "gender": "female", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "من يغسِّل المرأة", "so": "Yaa maydha haweeneyda", "en": "Who may wash a woman" },
+      "explanation": {
+        "ar": "تغسِّل المرأةَ النساءُ، وأولاهن قريباتها، ثم غيرهن. ويجوز لزوجها أن يغسِّلها، ويلفُّ على يده خرقة ولا يمسُّ بلا حائل. ولا يغسِّلها رجل أجنبي.",
+        "so": "Haweeneyda waxaa maydha haween; kuwa ugu mudan waa haweenka qaraabadeeda ah, kadibna haween kale. Ninkeeda waa u bannaan yahay inuu maydho; wuxuu gacanta ku duubaa maro, mana taabto maro la'aan. Nin aan maxram ahayn ma maydhi karo.",
+        "en": "Women wash a woman — first her female relatives, then other women. Her husband may wash her, with a cloth on his hand and no direct touch. A non-mahram man may not wash her."
+      },
+      "precautions": {
+        "ar": "ترتيب الأولوية بين القريبات والزوج ينتظر تأكيد العالم المراجِع (rev_06).",
+        "so": "Mudnaanta u dhexeysa haweenka qaraabada ah iyo ninkeeda waxay sugaysaa xaqiijinta sheekha (rev_06).",
+        "en": "The priority between female relatives and the husband awaits the reviewing scholar's confirmation (rev_06)."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "wp_privacy_m", "sourceId": "wash_m_02", "step": 30, "category": "washing_preparation", "gender": "male", "ruling": "wajib", "verification": "draft",
+      "illustration": "assets/illustrations/washing/privacy.svg",
+      "title": { "ar": "الخلوة وستر العورة", "so": "Meel qarsoon iyo qarinta cawrada", "en": "Privacy and covering the awrah" },
+      "explanation": {
+        "ar": "يُغسَّل في خلوة، والأفضل أن يُغسَّل في قميص رقيق يُدخل الغاسل يده من كمِّه، فإن لم يكن قميص سُتر ما بين سرته وركبته.",
+        "so": "Waxaa lagu maydhaa meel qarsoon. Waxaa ugu fiican in lagu maydho qamiis khafiif ah oo qofka maydhayaa gacanta ka geliyo gacan-gashiga. Haddii qamiis la waayo, waxaa la qariyaa inta u dhexeysa xudunta iyo jilibka.",
+        "en": "Wash in a private place. The Shafiʿi preference is to wash him inside a thin shirt, the washer reaching in through the sleeve; otherwise cover from navel to knee."
+      },
+      "precautions": {
+        "ar": "يحرم النظر إلى العورة ومسُّها بلا حائل، ويُكره النظر إلى سائر البدن إلا لحاجة.",
+        "so": "Waa xaaraan in cawrada la eego ama la taabto maro la'aan. Waa makruuh in jidhka intiisa kale la eego baahi la'aan.",
+        "en": "Looking at or touching the awrah without a barrier is forbidden; looking at the rest of the body without need is disliked."
+      },
+      "references": [
+        { "source": { "ar": "سنن أبي داود", "so": "Sunan Abii Daawuud", "en": "Sunan Abī Dāwūd" }, "detail": { "ar": "عائشة", "so": "Caa'isha", "en": "ʿĀʾishah" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "wp_privacy_f", "sourceId": "wash_f_02", "step": 30, "category": "washing_preparation", "gender": "female", "ruling": "wajib", "verification": "draft",
+      "illustration": "assets/illustrations/washing/privacy.svg",
+      "title": { "ar": "الخلوة وستر العورة", "so": "Meel qarsoon iyo qarinta cawrada", "en": "Privacy and covering the awrah" },
+      "explanation": {
+        "ar": "عورة المرأة عند النساء ما بين السرة والركبة فيجب سترها، ويُستحب المبالغة في الستر وتغسيلها في قميص أو تحت ساتر. ولا يحضر إلا الغاسلة ومن تعينها.",
+        "so": "Cawrada haweeneyda marka ay haween kale la joogto waa inta u dhexeysa xudunta iyo jilibka, waana waajib in la qariyo. Waxaa la jecel yahay in si buuxda loo qariyo oo lagu maydho qamiis ama daah hoostiis. Cid kale ma joogto marka laga reebo haweeneyda maydhaysa iyo kuwa caawinaya.",
+        "en": "Between women the awrah is from navel to knee and must be covered; fuller covering — washing under a shirt or sheet — is recommended. Only the washer and her helpers are present."
+      },
+      "precautions": {
+        "ar": "يحرم النظر إلى العورة ومسُّها بلا حائل.",
+        "so": "Waa xaaraan in cawrada la eego ama la taabto maro la'aan.",
+        "en": "Looking at or touching the awrah without a barrier is forbidden."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } },
+        { "source": { "ar": "روضة الطالبين", "so": "Rawdatul Daalibiin", "en": "Rawḍat al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "wp_deceased", "sourceId": "prep_07", "step": 40, "category": "washing_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/covered_body.svg",
+      "title": { "ar": "تهيئة الميت", "so": "Diyaarinta meydka", "en": "Preparing the deceased" },
+      "explanation": {
+        "ar": "تُنزع ثيابه برفق مع ستر عورته، ويوضع على لوح مرتفع في الخلوة، ويبقى بدنه مستورًا بملاءة.",
+        "so": "Dharka si tartiib ah ayaa looga bixiyaa iyadoo cawrada la qarinayo. Waxaa la saaraa loox sare oo meel qarsoon ku yaal, jidhkuna wuxuu ku daboolnaanayaa go'.",
+        "en": "Gently remove the clothes while keeping the awrah covered, place the body on the raised board in the private room, and keep it covered with a sheet."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "wp_jewellery_f", "sourceId": "wash_f_03", "step": 45, "category": "washing_preparation", "gender": "female", "ruling": "mustahabb", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "نزع الحلي ونقض الشعر", "so": "Ka bixinta dahabka iyo furfurista timaha", "en": "Removing jewellery and undoing the hair" },
+      "explanation": {
+        "ar": "يُنزع عنها الحلي والخواتم ونحوها برفق، ويُنقض شعرها المضفور ليصل الماء إليه.",
+        "so": "Dahabka, faraantiyada iyo wixii la mid ah si tartiib ah ayaa looga bixiyaa. Timaha tidcan waa la furfuraa si biyuhu u gaaraan.",
+        "en": "Gently remove jewellery, rings and similar items. Undo braided hair so water reaches it."
+      },
+      "precautions": {
+        "ar": "الحلي من حق الورثة. وحكم الخاتم الذي لا يُنزع إلا بأذى ينتظر تأكيد العالم المراجِع.",
+        "so": "Dahabku waa xaqa dhaxlayaasha. Xukunka faraantiga aan laga bixin karin dhaawac la'aan wuxuu sugayaa xaqiijinta sheekha.",
+        "en": "Jewellery belongs to the heirs. The ruling on a ring that cannot be removed without injury awaits the reviewing scholar's confirmation."
+      },
+      "references": [
+        { "source": { "ar": "صحيح البخاري", "so": "Saxiix al-Bukhaari", "en": "Ṣaḥīḥ al-Bukhārī" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+    {
+      "id": "wp_hygiene", "sourceId": "exc_14", "step": 50, "category": "washing_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/ppe.svg",
+      "title": { "ar": "نظافة الغاسل ووسائل الوقاية", "so": "Nadaafadda qofka maydhaya iyo qalabka ilaalinta", "en": "Washer's hygiene and protective equipment" },
+      "explanation": {
+        "ar": "يحسن أن يكون الغاسل على طهارة، وأن يلبس القفازات والكمامة والمريلة، وأن يقلِّل الكلام ويذكر الله سرًّا، ويغسل يديه بعد الفراغ.",
+        "so": "Waxaa fiican in qofka maydhayaa uu daahir yahay, uu xirto gacmo-gashi, af-xire iyo garan ilaalin, uu yareeyo hadalka oo si hoose Allaah u xuso, kadibna uu gacmaha dhaqo marka uu dhammeeyo.",
+        "en": "The washer should ideally be in a state of purity, wear gloves, mask and apron, keep talk to a minimum and remember Allah quietly, and wash the hands afterwards."
+      },
+      "precautions": {
+        "ar": "لا يُصوَّر الميت ولا يُفشى ما رُئي منه، ويُعامل جسده برفق.",
+        "so": "Meydka sawir lagama qaado, lamana faafiyo wixii laga arkay. Jidhkiisa si tartiib ah ayaa loola dhaqmaa.",
+        "en": "Never photograph or film the deceased, never disclose what was seen, and handle the body gently."
+      },
+      "references": [
+        { "source": { "ar": "سنن أبي داود", "so": "Sunan Abii Daawuud", "en": "Sunan Abī Dāwūd" }, "detail": { "ar": "كسر عظم الميت ككسره حيًّا", "so": "Jebinta lafta meydka", "en": "Breaking the bone of the deceased" } }
+      ]
+    },
+    {
+      "id": "wp_intention", "sourceId": "wash_m_02", "step": 60, "category": "washing_preparation", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "النية", "so": "Niyadda", "en": "Intention" },
+      "explanation": {
+        "ar": "ينوي الغاسل غسل هذا الميت استحبابًا، ولا تُشترط نية الغاسل لصحة الغسل على الأصح.",
+        "so": "Qofka maydhayaa wuxuu niyeystaa maydhista meydkan — waa la jecel yahay. Sida qowlka ugu saxsan, niyadda qofka maydhaya shardi uma aha ansaxnimada maydhista.",
+        "en": "The washer intends to wash this deceased — recommended. Per the soundest view, the washer's intention is not a condition for the washing to be valid."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "ولا تجب نية الغاسل في الأصح", "so": "Niyadda maydhaha waajib ma aha", "en": "The washer's intention is not required" } }
+      ]
+    },
+
+    {
+      "id": "ws_abdomen", "sourceId": "wash_m_03", "step": 10, "category": "washing", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/covered_body.svg",
+      "title": { "ar": "إمرار اليد على البطن", "so": "Caloosha oo gacan loo mariyo", "en": "Gently pressing the abdomen" },
+      "explanation": {
+        "ar": "يُجلسه الغاسل مائلًا إلى ورائه، ويسند ظهره إلى ركبته اليمنى، ويُمرُّ يسراه على بطنه إمرارًا بليغًا برفق ليخرج ما فيه، مع صبِّ الماء.",
+        "so": "Qofka maydhayaa wuxuu meydka u fadhiisiyaa si yar oo dib u janjeedha, dhabarkiisana wuxuu ku tiirshaa jilibkiisa midig. Gacantiisa bidix ayuu si adag oo tartiib ah ugu mariyaa caloosha si wixii ku jira u soo baxaan, iyadoo biyo la shubayo.",
+        "en": "Raise the body to a reclining sitting position, its back resting against your right knee, and pass your left hand firmly but gently over the abdomen to expel any waste, while water is poured."
+      },
+      "precautions": {
+        "ar": "يُترفَّق بالميت، ولا سيما بعد العمليات أو التشريح.",
+        "so": "Meydka si naxariis leh ula dhaqan, gaar ahaan qalliin ama baaritaan meydka kadib.",
+        "en": "Be especially gentle after surgery or an autopsy."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_istinja", "sourceId": "wash_m_04", "step": 20, "category": "washing", "gender": "both", "ruling": "wajib", "verification": "draft",
+      "illustration": "assets/illustrations/washing/gloved_hand.svg",
+      "title": { "ar": "تنظيف السوأتين", "so": "Nadiifinta labada xubnood ee qarsoon", "en": "Cleaning the private parts" },
+      "explanation": {
+        "ar": "يُضجعه على قفاه، ويلفُّ على يده اليسرى خرقة، ويغسل بها سوأتيه وما حولهما من نجاسة تحت الستر، ثم يلقي الخرقة ويغسل يده.",
+        "so": "Meydka dhabarka ku jiifi. Gacanta bidix maro ama gacmo-gashi ku xiro, labada xubnood ee qarsoon iyo najaasta ku xeeran ka nadiifi iyadoo daboolku saaran yahay, kadib marada tuur oo gacanta dhaq.",
+        "en": "Lay the body on its back. With a cloth or glove on the left hand, clean both private parts and any impurity around them under the cover, then discard the cloth and wash your hand."
+      },
+      "precautions": {
+        "ar": "إزالة النجاسة واجبة. ويحرم مسُّ العورة بلا حائل.",
+        "so": "Ka saarista najaasta waa waajib. Waa xaaraan in cawrada la taabto maro la'aan.",
+        "en": "Removing impurity is obligatory. Touching the awrah without a barrier is forbidden."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_teeth_nose", "sourceId": "wash_m_05", "step": 30, "category": "washing", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/gloved_hand.svg",
+      "title": { "ar": "تنظيف الأسنان والمنخرين", "so": "Nadiifinta ilkaha iyo sanka", "en": "Cleaning the teeth and nostrils" },
+      "explanation": {
+        "ar": "يلفُّ خرقة أخرى نظيفة على يده، ويُدخل إصبعه فمه ويُمرُّها على أسنانه، ويزيل ما في منخريه من أذى، برفق وبشيء من الماء.",
+        "so": "Maro kale oo nadiif ah gacanta ku duub. Farta afka geli oo ilkaha ku mari, sankana ka nadiifi wixii wasakh ah, si tartiib ah iyo biyo yar.",
+        "en": "Wrap a second, clean cloth around the hand; insert a finger into the mouth and wipe over the teeth, and gently clear the nostrils, with a little water."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_wudu", "sourceId": "wash_m_06", "step": 40, "category": "washing", "gender": "both", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/wudu.svg",
+      "title": { "ar": "توضئة الميت", "so": "Weysaynta meydka", "en": "Giving the deceased wuḍūʾ" },
+      "explanation": {
+        "ar": "يُوضِّئه كوضوء الحي: الوجه، ثم اليدين إلى المرفقين اليمنى ثم اليسرى، ثم مسح الرأس، ثم الرجلين إلى الكعبين.",
+        "so": "U weysee sida qofka nool: wejiga, kadib gacmaha ilaa xusulka (midig kadib bidix), kadib madax-marinta, kadibna cagaha ilaa canqowga.",
+        "en": "Perform wuḍūʾ as for a living person: face, arms to the elbows (right then left), wipe the head, feet to the ankles."
+      },
+      "precautions": {
+        "ar": "يُمال رأسه في المضمضة والاستنشاق لئلا يصل الماء إلى باطنه.",
+        "so": "Marka afka iyo sanka biyo la marinayo, madaxa u janjeeri si biyuhu aysan gudaha ugu gelin.",
+        "en": "Tilt the head when rinsing mouth and nose so water does not enter the body."
+      },
+      "references": [
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ws_head_m", "sourceId": "wash_m_07", "step": 50, "category": "washing", "gender": "male", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/head_sidr.svg",
+      "title": { "ar": "غسل الرأس واللحية بالسدر", "so": "Madaxa iyo gadhka oo lagu dhaqo sidir", "en": "Washing the head and beard with sidr" },
+      "explanation": {
+        "ar": "يغسل رأسه ثم لحيته بسدر أو خطمي، ويسرِّحهما بمشط واسع الأسنان برفق.",
+        "so": "Madaxa ka hor, kadibna gadhka ku dhaq sidir ama khidmi, si tartiib ahna ugu shanlee shanlo ilko ballaaran leh.",
+        "en": "Wash the head, then the beard, with sidr or khiṭmī, and comb them gently with a wide-toothed comb."
+      },
+      "precautions": {
+        "ar": "ما سقط من الشعر يُردُّ ويُجعل في الكفن.",
+        "so": "Timaha soo dhaca waa la ururiyaa oo kafanka ayaa lagu daraa.",
+        "en": "Any hair that falls out is collected and placed in the shroud."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_head_f", "sourceId": "wash_f_04", "step": 50, "category": "washing", "gender": "female", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/head_sidr.svg",
+      "title": { "ar": "غسل الرأس والشعر بالسدر", "so": "Madaxa iyo timaha oo lagu dhaqo sidir", "en": "Washing the head and hair with sidr" },
+      "explanation": {
+        "ar": "يُغسل رأسها وشعرها المنقوض بسدر أو خطمي، ويُسرَّح الشعر بمشط واسع الأسنان برفق.",
+        "so": "Madaxeeda iyo timaheeda la furfuray ku dhaq sidir ama khidmi, timahana si tartiib ah ugu shanlee shanlo ilko ballaaran leh.",
+        "en": "Wash her head and the undone hair with sidr or khiṭmī, and comb the hair gently with a wide-toothed comb."
+      },
+      "precautions": {
+        "ar": "ما سقط من الشعر يُردُّ ويُجعل في الكفن.",
+        "so": "Timaha soo dhaca waa la ururiyaa oo kafanka ayaa lagu daraa.",
+        "en": "Any hair that falls out is collected and placed in the shroud."
+      },
+      "references": [
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ws_front", "sourceId": "wash_m_08", "step": 60, "category": "washing", "gender": "both", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/sides.svg",
+      "title": { "ar": "غسل الشق الأيمن ثم الأيسر من الأمام", "so": "Dhinaca midig kadib bidix — xagga hore", "en": "Washing the front — right side, then left" },
+      "explanation": {
+        "ar": "يغسل شقه الأيمن المقبل من صفحة عنقه إلى قدمه، ثم شقه الأيسر المقبل كذلك.",
+        "so": "Dhaq dhinaca midig ee hore laga bilaabo qoorta dhinaceeda ilaa cagta, kadibna dhinaca bidix ee hore sidoo kale.",
+        "en": "Wash the front of the right side from the side of the neck down to the foot, then the front of the left side in the same way."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } },
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "ابدأن بميامنها", "so": "Ka bilaaba dhinaceeda midig", "en": "Begin with her right side" } }
+      ]
+    },
+    {
+      "id": "ws_back", "sourceId": "wash_m_09", "step": 70, "category": "washing", "gender": "both", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/turn_side.svg",
+      "title": { "ar": "تحريفه على جنبيه وغسل الظهر", "so": "Dhinac u rogidda iyo dhaqidda dhabarka", "en": "Turning on each side and washing the back" },
+      "explanation": {
+        "ar": "يحرِّفه إلى شقه الأيسر فيغسل شقه الأيمن مما يلي القفا والظهر إلى القدم، ثم يحرِّفه إلى شقه الأيمن فيغسل الأيسر كذلك.",
+        "so": "U rog dhinaciisa bidix oo dhaq dhinaca midig ee gadaal: qoorta gadaasheeda iyo dhabarka ilaa cagta. Kadib u rog dhinaciisa midig oo dhaq dhinaca bidix ee gadaal sidoo kale.",
+        "en": "Turn the body onto its left side and wash the back of the right side — nape, back, down to the foot. Then turn it onto its right side and wash the back of the left side likewise."
+      },
+      "precautions": {
+        "ar": "لا يُكبُّ الميت على وجهه.",
+        "so": "Meydka wejiga lagu ma jiifiyo.",
+        "en": "Never lay the body face-down."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_rinse", "sourceId": "wash_m_10", "step": 80, "category": "washing", "gender": "both", "ruling": "wajib", "verification": "draft",
+      "illustration": "assets/illustrations/washing/rinse.svg",
+      "title": { "ar": "صبُّ الماء القراح", "so": "Biyo saafi ah oo lagu shubo", "en": "Rinsing with plain water" },
+      "explanation": {
+        "ar": "يُصبُّ عليه ماء قراح خالص من قرنه إلى قدمه لإزالة أثر السدر، فهذه غسلة واحدة.",
+        "so": "Biyo saafi ah oo aan waxba lagu darin ka shub madaxa ilaa cagaha si looga saaro raadka sidirka. Tani waa hal maydhis.",
+        "en": "Pour plain, unmixed water over the body from head to foot to remove the traces of sidr. This completes one washing."
+      },
+      "precautions": {
+        "ar": "الماء المتغيِّر بالسدر لا يُعدُّ هو الغسل المطهِّر؛ والواجب وصول الماء إلى جميع البدن مرة. (طريقة العدِّ تنتظر تأكيد العالم المراجِع — rev_07.)",
+        "so": "Biyaha sidirku beddelay looma tirinayo maydhista daahirisa; waajibku waa in biyuhu jidhka oo dhan gaaraan hal mar. (Habka tirintu wuxuu sugayaa xaqiijinta sheekha — rev_07.)",
+        "en": "Water changed by sidr does not count as the purifying wash; what is obligatory is that water reaches the whole body once. (The counting method awaits the scholar's confirmation — rev_07.)"
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } },
+        { "source": { "ar": "تحفة المحتاج", "so": "Tuxfatul Muxtaaj", "en": "Tuḥfat al-Muḥtāj" } }
+      ]
+    },
+    {
+      "id": "ws_repeat", "sourceId": "wash_m_11", "step": 90, "category": "washing", "gender": "both", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/three_washes.svg",
+      "title": { "ar": "التثليث والكافور في الأخيرة", "so": "Saddex jeer, kaafuurna maydhista u dambeysa", "en": "Three times, camphor in the last" },
+      "explanation": {
+        "ar": "يُسنُّ أن يُغسَّل ثلاثًا، فإن لم يحصل الإنقاء زِيد حتى يحصل، ويُسنُّ الإيتار. ويُجعل في الغسلة الأخيرة قليل من الكافور.",
+        "so": "Waxaa sunno ah in saddex jeer la maydho. Haddii uusan nadiifoobin, waa lagu kordhiyaa ilaa uu nadiifoobo, waxaana sunno ah in lagu dhammeeyo tiro kali ah. Maydhista u dambeysa kaafuur yar ayaa lagu daraa.",
+        "en": "Wash three times; if not clean, add more until clean, finishing on an odd number. Add a little camphor to the final wash."
+      },
+      "precautions": {
+        "ar": "لا يُكثر الكافور حتى يغيِّر الماء تغييرًا فاحشًا. (هل يُجعل في كل غسلة أم في الأخيرة: ينتظر قرار العالم — rev_08.)",
+        "so": "Kaafuurka ha badin ilaa uu biyaha aad u beddelo. (In lagu daro maydhis kasta ama tan u dambeysa oo kaliya: wuxuu sugayaa go'aanka sheekha — rev_08.)",
+        "en": "Do not use so much camphor that it heavily alters the water. (Whether a little goes in every wash or only the last awaits the scholar's decision — rev_08.)"
+      },
+      "references": [
+        { "source": { "ar": "البخاري ومسلم", "so": "Bukhaari iyo Muslim", "en": "al-Bukhārī & Muslim" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } },
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ws_braids_f", "sourceId": "wash_f_05", "step": 100, "category": "washing", "gender": "female", "ruling": "sunnah", "verification": "draft",
+      "illustration": "assets/illustrations/washing/braids.svg",
+      "title": { "ar": "ضفر شعرها ثلاثة قرون", "so": "Timaheeda oo saddex tidcood laga dhigo", "en": "Braiding the hair into three plaits" },
+      "explanation": {
+        "ar": "بعد الغسل يُسرَّح شعرها برفق، ويُضفر ثلاثة قرون: قرنيها وناصيتها، وتُلقى خلفها.",
+        "so": "Maydhista kadib, timaheeda si tartiib ah u shanlee, kana dhig saddex tidcood — labada dhinac iyo foodda — kadibna gadaasheeda dhig.",
+        "en": "After washing, comb her hair gently and braid it into three plaits — the two sides and the front — and lay them behind her."
+      },
+      "references": [
+        { "source": { "ar": "صحيح البخاري", "so": "Saxiix al-Bukhaari", "en": "Ṣaḥīḥ al-Bukhārī" }, "detail": { "ar": "أم عطية", "so": "Umm Cadiyya", "en": "Umm ʿAṭiyyah" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+    {
+      "id": "ws_dry", "sourceId": "wash_m_12", "step": 110, "category": "washing", "gender": "both", "ruling": "mustahabb", "verification": "draft",
+      "illustration": "assets/illustrations/washing/towel.svg",
+      "title": { "ar": "التنشيف، وحكم الخارج بعد الغسل", "so": "Qallajinta, iyo haddii wax soo baxaan kadib", "en": "Drying, and impurity after the wash" },
+      "explanation": {
+        "ar": "يُنشَّف تنشيفًا بليغًا لئلا يبتلَّ كفنه. ولو خرج منه نجس بعد الغسل وجب إزالته فقط على الأصح، ولا تجب إعادة الغسل ولا الوضوء.",
+        "so": "Si fiican ugu qalaji shukumaan si kafanku uusan u qoyin. Haddii maydhista kadib najaas soo baxdo, waxaa waajib ah oo kaliya in la nadiifiyo (qowlka ugu saxsan); dib u maydhis iyo dib u weysayn waajib ma aha.",
+        "en": "Dry the body thoroughly so the shroud does not get wet. If impurity emerges after the wash, only removing it is obligatory (soundest view); repeating the wash or wuḍūʾ is not required."
+      },
+      "precautions": {
+        "ar": "إن خيف استمرار الخروج سُدَّ الموضع بقطن.",
+        "so": "Haddii laga baqo inay sii socoto, meesha cudbi ku xir.",
+        "en": "If continued discharge is feared, plug the area with cotton."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "كتاب الجنائز", "so": "Kitaabul Janaa'iz", "en": "Kitāb al-Janāʾiz" } }
+      ]
+    },
+    {
+      "id": "ws_menses_f", "sourceId": "wash_f_06", "step": 115, "category": "washing", "gender": "female", "ruling": "wajib", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "الحائض والنفساء", "so": "Haweeney caado ama nifaas ku jirtay", "en": "If she died menstruating or after childbirth" },
+      "explanation": {
+        "ar": "من ماتت حائضًا أو نفساء غُسِّلت غسلًا واحدًا كغيرها، ولا يُزاد عليه، لأن ذلك الغسل سقط بالموت.",
+        "so": "Haweeneyda dhimatay iyadoo caadada ku jirta ama nifaas qabta, hal maydhis oo kaliya ayaa loo sameeyaa sida meydka kale, laguma kordhiyo.",
+        "en": "A woman who died during menstruation or post-natal bleeding receives a single washing like any other deceased; nothing is added."
+      },
+      "precautions": {
+        "ar": "يُحتاط بالقطن والخرق لمنع خروج الدم.",
+        "so": "Cudbi iyo maro isticmaal si dhiiggu uusan u soo bixin.",
+        "en": "Use cotton and cloth to prevent blood from leaking."
+      },
+      "references": [
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } },
+        { "source": { "ar": "روضة الطالبين", "so": "Rawdatul Daalibiin", "en": "Rawḍat al-Ṭālibīn" } }
+      ]
+    },
+    {
+      "id": "ws_minimum", "sourceId": "wash_m_13", "step": 120, "category": "washing", "gender": "both", "ruling": "wajib", "verification": "draft",
+      "illustration": "assets/illustrations/washing/rinse.svg",
+      "title": { "ar": "أقل الغسل المجزئ", "so": "Ugu yaraan maydhista ansaxda ah", "en": "The minimum valid washing" },
+      "explanation": {
+        "ar": "أقل الغسل: تعميم البدن بالماء مرة واحدة بعد إزالة النجاسة. وما سوى ذلك من الخطوات سنة أو مستحب.",
+        "so": "Ugu yaraan maydhistu waa: in najaasta la nadiifiyo, kadibna biyo la gaarsiiyo jidhka oo dhan hal mar. Tallaabooyinka kale waa sunno ama la jecel yahay.",
+        "en": "The minimum: remove impurities, then make water reach the whole body once. Every other step is Sunnah or recommended."
+      },
+      "precautions": {
+        "ar": "هذا للضرورة وقلة الوقت أو الماء؛ والأكمل اتباع الخطوات كلها.",
+        "so": "Tani waa xaalad degdeg ah ama biyo iyo wakhti yar; ta ugu dhammaystiran waa in tallaabooyinka oo dhan la raaco.",
+        "en": "This is for emergencies or scarce time or water; the complete method follows all the steps."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "وأقل الغسل تعميم بدنه بعد إزالة النجس", "so": "Ugu yaraan maydhistu", "en": "The minimum washing" } }
+      ]
+    },
+    {
+      "id": "ws_nails", "sourceId": "wash_m_14", "step": 130, "category": "washing", "gender": "both", "ruling": "disputed", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "أخذ الظفر والشعر من الميت", "so": "Ka qaadista ciddiyaha iyo timaha meydka", "en": "Trimming nails and removing hair" },
+      "explanation": {
+        "ar": "اختُلف في أخذ ظفر الميت وشعر إبطه وعانته وشاربه: فقيل لا يُكره، وصحَّح النووي الكراهة. ولا يُختن الأقلف.",
+        "so": "Culimada Shaaficigu way isku khilaafeen ka qaadista ciddiyaha, timaha kilkilaha, timaha cawrada iyo shaarubaha meydka. Qowl wuxuu leeyahay ma aha makruuh; Imaam Nawawi wuxuu saxay inay makruuh tahay. Qofka aan gudnayn lama gudo.",
+        "en": "There is disagreement on trimming the deceased's nails and removing armpit hair, pubic hair or moustache. One view: not disliked; Imam al-Nawawī judged it disliked. An uncircumcised deceased is not circumcised."
+      },
+      "precautions": {
+        "ar": "مسألة خلافية تنتظر قرار العالم المراجِع (rev_09).",
+        "so": "Arrin khilaaf leh oo sugaysa go'aanka sheekha (rev_09).",
+        "en": "A disputed matter awaiting the reviewing scholar's decision (rev_09)."
+      },
+      "references": [
+        { "source": { "ar": "منهاج الطالبين", "so": "Minhaaj al-Daalibiin", "en": "Minhāj al-Ṭālibīn" }, "detail": { "ar": "قلت: الأظهر كراهته", "so": "Nawawi: makruuh", "en": "al-Nawawī: disliked" } },
+        { "source": { "ar": "المجموع", "so": "Al-Majmuuc", "en": "al-Majmūʿ" } }
+      ]
+    },
+    {
+      "id": "ws_washer_ghusl", "sourceId": "wash_m_15", "step": 140, "category": "washing", "gender": "both", "ruling": "sunnah", "verification": "draft",
+      "illustration": null,
+      "title": { "ar": "اغتسال الغاسل", "so": "Qofka maydhay oo qubeysta", "en": "The washer bathes afterwards" },
+      "explanation": {
+        "ar": "يُسنُّ لمن غسَّل ميتًا أن يغتسل، ولمن حمله أن يتوضأ، وليس ذلك واجبًا.",
+        "so": "Qofka meyd maydhay waxaa sunno u ah inuu qubeysto, qofka meydka qaadayna inuu weyseysto. Waajib ma aha.",
+        "en": "It is Sunnah for whoever washed a deceased to take a ritual bath, and for whoever carried it to make wuḍūʾ. It is not obligatory."
+      },
+      "references": [
+        { "source": { "ar": "سنن أبي داود والترمذي", "so": "Sunan Abii Daawuud iyo Tirmidi", "en": "Sunan Abī Dāwūd & al-Tirmidhī" }, "detail": { "ar": "أبو هريرة", "so": "Abuu Hurayra", "en": "Abū Hurayrah" } }
+      ]
+    }
+  ]
+}

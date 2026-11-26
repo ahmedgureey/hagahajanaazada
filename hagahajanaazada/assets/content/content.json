@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "_note": "Religious content bundled for offline use. Source: Phase 1 research document (content/*.md). ALL items are DRAFT until approved by a qualified Shafiʿi scholar. Never edit arabicOriginal except to apply a scholar's correction. This is a sample of the Phase 1 items; the full washing/shrouding/prayer modules are added in a later phase.",
+  "_note": "Religious content bundled for offline use. Source: Phase 1 research document (content/*.md). ALL items are DRAFT until approved by a qualified Shafiʿi scholar. Never edit arabicOriginal except to apply a scholar's correction. Washing content lives in washing.json; shrouding and prayer modules are added in later phases.",
   "items": [
     {
       "id": "prep_04",
@@ -20,8 +20,30 @@
       },
       "ruling": "sunnah",
       "references": [
-        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Umm Salamah", "so": "Umm Salama", "ar": "أم سلمة" } },
-        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } }
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Umm Salamah",
+            "so": "Umm Salama",
+            "ar": "أم سلمة"
+          }
+        },
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          },
+          "detail": {
+            "en": "Kitāb al-Janāʾiz",
+            "so": "Kitaabul Janaa'iz",
+            "ar": "كتاب الجنائز"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"
@@ -44,55 +66,25 @@
       },
       "ruling": "mustahabb",
       "references": [
-        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } },
-        { "source": { "en": "al-Majmūʿ", "so": "Al-Majmuuc", "ar": "المجموع" } }
-      ],
-      "illustration": null,
-      "verification": "draft"
-    },
-    {
-      "id": "wash_m_06",
-      "step": 6,
-      "category": "washing",
-      "gender": "male",
-      "title": {
-        "ar": "توضئة الميت",
-        "so": "Weysaynta meydka",
-        "en": "Giving the deceased wuḍūʾ"
-      },
-      "arabicOriginal": null,
-      "explanation": {
-        "ar": "يُوضِّئه كوضوء الحي، ويُميل رأسه في المضمضة والاستنشاق لئلا يصل الماء إلى باطنه.",
-        "so": "Waxaa loo weyseeyaa sida qofka nool: wejiga, gacmaha ilaa xusulka, madax-marinta, kadibna cagaha ilaa canqowga. Marka afka iyo sanka biyo la marinayo, madaxa waa la janjeeriyaa si biyuhu aysan gudaha ugu gelin.",
-        "en": "Perform wuḍūʾ for him as for a living person: face, arms to the elbows, wipe the head, feet to the ankles. When rinsing mouth and nose, tilt the head so water does not enter the body."
-      },
-      "ruling": "sunnah",
-      "references": [
-        { "source": { "en": "al-Bukhārī & Muslim", "so": "Bukhaari iyo Muslim", "ar": "البخاري ومسلم" }, "detail": { "en": "Umm ʿAṭiyyah", "so": "Umm Cadiyya", "ar": "أم عطية" } },
-        { "source": { "en": "Minhāj al-Ṭālibīn", "so": "Minhaaj al-Daalibiin", "ar": "منهاج الطالبين" }, "detail": { "en": "Kitāb al-Janāʾiz", "so": "Kitaabul Janaa'iz", "ar": "كتاب الجنائز" } }
-      ],
-      "illustration": null,
-      "verification": "draft"
-    },
-    {
-      "id": "wash_f_05",
-      "step": 5,
-      "category": "washing",
-      "gender": "female",
-      "title": {
-        "ar": "ضفر شعرها ثلاثة قرون",
-        "so": "Timaheeda oo saddex tidcood laga dhigo",
-        "en": "Braiding the hair into three plaits"
-      },
-      "arabicOriginal": null,
-      "explanation": {
-        "ar": "بعد الغسل يُسرَّح شعرها برفق، ويُضفر ثلاثة قرون، وتُلقى خلفها.",
-        "so": "Maydhista kadib, timaheeda si tartiib ah ayaa loo shanleeyaa, waxaana laga dhigaa saddex tidcood, kadibna gadaasheeda ayaa la dhigaa.",
-        "en": "After washing, comb her hair gently, braid it into three plaits and lay them behind her."
-      },
-      "ruling": "sunnah",
-      "references": [
-        { "source": { "en": "Ṣaḥīḥ al-Bukhārī", "so": "Saxiix al-Bukhaari", "ar": "صحيح البخاري" }, "detail": { "en": "Umm ʿAṭiyyah", "so": "Umm Cadiyya", "ar": "أم عطية" } }
+        {
+          "source": {
+            "en": "Minhāj al-Ṭālibīn",
+            "so": "Minhaaj al-Daalibiin",
+            "ar": "منهاج الطالبين"
+          },
+          "detail": {
+            "en": "Kitāb al-Janāʾiz",
+            "so": "Kitaabul Janaa'iz",
+            "ar": "كتاب الجنائز"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Majmūʿ",
+            "so": "Al-Majmuuc",
+            "ar": "المجموع"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"
@@ -119,8 +111,25 @@
       },
       "ruling": "sunnah",
       "references": [
-        { "source": { "en": "Qur'an, al-Baqarah 2:155–157", "so": "Qur'aanka, Al-Baqara 2:155–157", "ar": "القرآن الكريم، البقرة ١٥٥–١٥٧" } },
-        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Umm Salamah", "so": "Umm Salama", "ar": "أم سلمة" } }
+        {
+          "source": {
+            "en": "Qur'an, al-Baqarah 2:155–157",
+            "so": "Qur'aanka, Al-Baqara 2:155–157",
+            "ar": "القرآن الكريم، البقرة ١٥٥–١٥٧"
+          }
+        },
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Umm Salamah",
+            "so": "Umm Salama",
+            "ar": "أم سلمة"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"
@@ -147,8 +156,25 @@
       },
       "ruling": "sunnah",
       "references": [
-        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "ʿAwf ibn Mālik", "so": "Cawf ibn Maalik", "ar": "عوف بن مالك" } },
-        { "source": { "en": "al-Adhkār (al-Nawawī)", "so": "Al-Adhkaar (Imaam Nawawi)", "ar": "الأذكار للنووي" } }
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "ʿAwf ibn Mālik",
+            "so": "Cawf ibn Maalik",
+            "ar": "عوف بن مالك"
+          }
+        },
+        {
+          "source": {
+            "en": "al-Adhkār (al-Nawawī)",
+            "so": "Al-Adhkaar (Imaam Nawawi)",
+            "ar": "الأذكار للنووي"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"
@@ -175,7 +201,18 @@
       },
       "ruling": "sunnah",
       "references": [
-        { "source": { "en": "Ṣaḥīḥ Muslim (feminine adaptation)", "so": "Saxiix Muslim (qaabka dheddigga)", "ar": "صحيح مسلم (بصيغة المؤنث)" }, "detail": { "en": "ʿAwf ibn Mālik", "so": "Cawf ibn Maalik", "ar": "عوف بن مالك" } }
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim (feminine adaptation)",
+            "so": "Saxiix Muslim (qaabka dheddigga)",
+            "ar": "صحيح مسلم (بصيغة المؤنث)"
+          },
+          "detail": {
+            "en": "ʿAwf ibn Mālik",
+            "so": "Cawf ibn Maalik",
+            "ar": "عوف بن مالك"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"
@@ -202,7 +239,18 @@
       },
       "ruling": "sunnah",
       "references": [
-        { "source": { "en": "Ṣaḥīḥ Muslim", "so": "Saxiix Muslim", "ar": "صحيح مسلم" }, "detail": { "en": "Buraydah", "so": "Burayda", "ar": "بريدة" } }
+        {
+          "source": {
+            "en": "Ṣaḥīḥ Muslim",
+            "so": "Saxiix Muslim",
+            "ar": "صحيح مسلم"
+          },
+          "detail": {
+            "en": "Buraydah",
+            "so": "Burayda",
+            "ar": "بريدة"
+          }
+        }
       ],
       "illustration": null,
       "verification": "draft"

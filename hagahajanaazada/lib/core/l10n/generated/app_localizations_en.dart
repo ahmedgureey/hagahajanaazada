@@ -230,6 +230,142 @@ class AppLocalizationsEn extends AppLocalizations {
       'The guide content could not be loaded. Please reinstall the app.';
 
   @override
+  String get progress => 'Progress';
+
+  @override
+  String get washingTitleMale => 'Washing a deceased man';
+
+  @override
+  String get washingTitleFemale => 'Washing a deceased woman';
+
+  @override
+  String get washingIntro =>
+      'Prepare the equipment, read the preparation, then follow the steps in order.';
+
+  @override
+  String get draftGuideBanner =>
+      'DRAFT — not yet verified. Do not rely on this guide until a qualified Shafiʿi scholar approves it.';
+
+  @override
+  String get equipmentTitle => 'Required equipment';
+
+  @override
+  String equipmentCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items',
+      one: '1 item',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String equipmentReady(int done, int total) {
+    return '$done of $total ready';
+  }
+
+  @override
+  String get equipmentRequired => 'Required';
+
+  @override
+  String get equipmentRecommended => 'Recommended';
+
+  @override
+  String get equipmentPractical => 'Practical — hygiene';
+
+  @override
+  String get equipmentRequiredNote =>
+      'Only pure water and covering the awrah are strictly required. Everything else is recommended or practical.';
+
+  @override
+  String get checklistReset => 'Clear checklist';
+
+  @override
+  String get preparationTitle => 'Before washing';
+
+  @override
+  String preparationCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count topics',
+      one: '1 topic',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get stepGuideTitle => 'Step-by-step washing';
+
+  @override
+  String get startGuide => 'Start the guide';
+
+  @override
+  String resumeGuide(int step) {
+    return 'Resume at step $step';
+  }
+
+  @override
+  String get restartGuide => 'Restart from step 1';
+
+  @override
+  String get restartConfirmTitle => 'Restart the guide?';
+
+  @override
+  String get restartConfirmBody =>
+      'Your progress in this guide will be cleared.';
+
+  @override
+  String get restartAction => 'Restart';
+
+  @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get guideCompletedBadge => 'Completed';
+
+  @override
+  String get backToOverview => 'Back to overview';
+
+  @override
+  String get precautionsLabel => 'Important precautions';
+
+  @override
+  String get illustrationPlaceholder => 'Illustration not available yet';
+
+  @override
+  String get illustrationDraft => 'Illustration · awaiting review';
+
+  @override
+  String get completionTitle => 'Washing guide completed';
+
+  @override
+  String get completionBody =>
+      'You have gone through every step. The next stage is shrouding.';
+
+  @override
+  String get continueToShrouding => 'Continue to shrouding';
+
+  @override
+  String get shroudingComingSoon =>
+      'The shrouding module will be added in the next phase.';
+
+  @override
+  String get reviewAgain => 'Review the guide again';
+
+  @override
+  String get guideWithheld =>
+      'This guide is awaiting approval by a qualified Shafiʿi scholar and cannot be shown yet.';
+
+  @override
+  String get guideEmpty => 'No steps are available for this guide.';
+
+  @override
+  String get contentPartiallyInvalid =>
+      'Some content could not be loaded and has been hidden.';
+
+  @override
   String get supplicationsPreviewTitle => 'Supplications';
 
   @override

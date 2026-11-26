@@ -496,6 +496,222 @@ abstract class AppLocalizations {
   /// **'The guide content could not be loaded. Please reinstall the app.'**
   String get contentLoadError;
 
+  /// No description provided for @progress.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress'**
+  String get progress;
+
+  /// No description provided for @washingTitleMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing a deceased man'**
+  String get washingTitleMale;
+
+  /// No description provided for @washingTitleFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing a deceased woman'**
+  String get washingTitleFemale;
+
+  /// No description provided for @washingIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'Prepare the equipment, read the preparation, then follow the steps in order.'**
+  String get washingIntro;
+
+  /// No description provided for @draftGuideBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'DRAFT — not yet verified. Do not rely on this guide until a qualified Shafiʿi scholar approves it.'**
+  String get draftGuideBanner;
+
+  /// No description provided for @equipmentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Required equipment'**
+  String get equipmentTitle;
+
+  /// No description provided for @equipmentCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 item} other{{count} items}}'**
+  String equipmentCount(int count);
+
+  /// No description provided for @equipmentReady.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} ready'**
+  String equipmentReady(int done, int total);
+
+  /// No description provided for @equipmentRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Required'**
+  String get equipmentRequired;
+
+  /// No description provided for @equipmentRecommended.
+  ///
+  /// In en, this message translates to:
+  /// **'Recommended'**
+  String get equipmentRecommended;
+
+  /// No description provided for @equipmentPractical.
+  ///
+  /// In en, this message translates to:
+  /// **'Practical — hygiene'**
+  String get equipmentPractical;
+
+  /// No description provided for @equipmentRequiredNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Only pure water and covering the awrah are strictly required. Everything else is recommended or practical.'**
+  String get equipmentRequiredNote;
+
+  /// No description provided for @checklistReset.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear checklist'**
+  String get checklistReset;
+
+  /// No description provided for @preparationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Before washing'**
+  String get preparationTitle;
+
+  /// No description provided for @preparationCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 topic} other{{count} topics}}'**
+  String preparationCount(int count);
+
+  /// No description provided for @stepGuideTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Step-by-step washing'**
+  String get stepGuideTitle;
+
+  /// No description provided for @startGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Start the guide'**
+  String get startGuide;
+
+  /// No description provided for @resumeGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume at step {step}'**
+  String resumeGuide(int step);
+
+  /// No description provided for @restartGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart from step 1'**
+  String get restartGuide;
+
+  /// No description provided for @restartConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart the guide?'**
+  String get restartConfirmTitle;
+
+  /// No description provided for @restartConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your progress in this guide will be cleared.'**
+  String get restartConfirmBody;
+
+  /// No description provided for @restartAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart'**
+  String get restartAction;
+
+  /// No description provided for @cancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get cancel;
+
+  /// No description provided for @guideCompletedBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get guideCompletedBadge;
+
+  /// No description provided for @backToOverview.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to overview'**
+  String get backToOverview;
+
+  /// No description provided for @precautionsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Important precautions'**
+  String get precautionsLabel;
+
+  /// No description provided for @illustrationPlaceholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Illustration not available yet'**
+  String get illustrationPlaceholder;
+
+  /// No description provided for @illustrationDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Illustration · awaiting review'**
+  String get illustrationDraft;
+
+  /// No description provided for @completionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing guide completed'**
+  String get completionTitle;
+
+  /// No description provided for @completionBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You have gone through every step. The next stage is shrouding.'**
+  String get completionBody;
+
+  /// No description provided for @continueToShrouding.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to shrouding'**
+  String get continueToShrouding;
+
+  /// No description provided for @shroudingComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'The shrouding module will be added in the next phase.'**
+  String get shroudingComingSoon;
+
+  /// No description provided for @reviewAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Review the guide again'**
+  String get reviewAgain;
+
+  /// No description provided for @guideWithheld.
+  ///
+  /// In en, this message translates to:
+  /// **'This guide is awaiting approval by a qualified Shafiʿi scholar and cannot be shown yet.'**
+  String get guideWithheld;
+
+  /// No description provided for @guideEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No steps are available for this guide.'**
+  String get guideEmpty;
+
+  /// No description provided for @contentPartiallyInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Some content could not be loaded and has been hidden.'**
+  String get contentPartiallyInvalid;
+
   /// No description provided for @supplicationsPreviewTitle.
   ///
   /// In en, this message translates to:

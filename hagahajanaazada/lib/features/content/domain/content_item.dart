@@ -62,12 +62,16 @@ class ContentItem {
     this.translation = LocalizedText.empty,
     this.references = const [],
     this.illustrationAsset,
+    this.precautions = LocalizedText.empty,
+    this.sourceId,
   });
 
   /// Stable ID matching the Phase 1 document (e.g. `wash_m_06`, `dua_06`).
   final String id;
 
-  /// Order within its category, starting at 1.
+  /// Sort key within its category (ascending). Guides may use gaps
+  /// (10, 20, 30…) so gender-specific steps can be slotted between shared
+  /// ones; the step number shown to users is the position in the guide.
   final int step;
   final ContentCategory category;
   final ContentGender gender;
@@ -81,6 +85,13 @@ class ContentItem {
   /// Path under `assets/illustrations/`, or `null` when not drawn yet.
   final String? illustrationAsset;
   final VerificationStatus verification;
+
+  /// Important precautions for this step, per language (may be empty).
+  final LocalizedText precautions;
+
+  /// The Phase 1 research-document ID this item was taken from
+  /// (e.g. `wash_m_06`), for scholar review traceability.
+  final String? sourceId;
 
   bool get hasSacredText => arabicOriginal != null && arabicOriginal!.trim().isNotEmpty;
 }

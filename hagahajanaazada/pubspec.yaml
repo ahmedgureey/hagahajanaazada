@@ -38,6 +38,7 @@ dependencies:
     sdk: flutter
   intl: any
   shared_preferences: ^2.5.6
+  flutter_svg: ^2.5.1
 
 dev_dependencies:
   flutter_test:
@@ -62,6 +63,8 @@ flutter:
   assets:
     # Bundled religious content (offline). Never fetched from the network.
     - assets/content/
+    # Educational illustrations (draft, awaiting scholar review).
+    - assets/illustrations/washing/
     # Font licences (OFL requires them to accompany the fonts); registered
     # with LicenseRegistry in lib/main.dart.
     - assets/fonts/OFL-Amiri.txt

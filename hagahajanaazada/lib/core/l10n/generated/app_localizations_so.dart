@@ -230,6 +230,141 @@ class AppLocalizationsSo extends AppLocalizations {
       'Waxa ku jira hagaha lama soo rari karin. Fadlan dib u rakib app-ka.';
 
   @override
+  String get progress => 'Horumarka';
+
+  @override
+  String get washingTitleMale => 'Maydhista ninka dhintay';
+
+  @override
+  String get washingTitleFemale => 'Maydhista haweeneyda dhimatay';
+
+  @override
+  String get washingIntro =>
+      'Diyaari qalabka, akhri diyaarinta, kadibna tallaabooyinka u raac siday u kala horreeyaan.';
+
+  @override
+  String get draftGuideBanner =>
+      'QABYO — weli lama hubin. Ha ku tiirsanaan hagahan ilaa sheekh Shaafici ah oo aqoon leh uu ansixiyo.';
+
+  @override
+  String get equipmentTitle => 'Qalabka loo baahan yahay';
+
+  @override
+  String equipmentCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count shay',
+      one: '1 shay',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String equipmentReady(int done, int total) {
+    return '$done ka mid ah $total waa diyaar';
+  }
+
+  @override
+  String get equipmentRequired => 'Waajib';
+
+  @override
+  String get equipmentRecommended => 'La jecel yahay';
+
+  @override
+  String get equipmentPractical => 'Nadaafad iyo ilaalin';
+
+  @override
+  String get equipmentRequiredNote =>
+      'Waxa kaliya ee waajibka ah waa biyo daahir ah iyo qarinta cawrada. Inta kale waa la jecel yahay ama waa nadaafad.';
+
+  @override
+  String get checklistReset => 'Tirtir liiska';
+
+  @override
+  String get preparationTitle => 'Ka hor maydhista';
+
+  @override
+  String preparationCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mawduuc',
+      one: '1 mawduuc',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get stepGuideTitle => 'Maydhista tallaabo tallaabo';
+
+  @override
+  String get startGuide => 'Bilow hagaha';
+
+  @override
+  String resumeGuide(int step) {
+    return 'Ka sii wad tallaabada $step';
+  }
+
+  @override
+  String get restartGuide => 'Dib uga bilow tallaabada 1';
+
+  @override
+  String get restartConfirmTitle => 'Hagaha dib ma u bilaabaysaa?';
+
+  @override
+  String get restartConfirmBody => 'Horumarkaaga hagahan waa la tirtirayaa.';
+
+  @override
+  String get restartAction => 'Dib u bilow';
+
+  @override
+  String get cancel => 'Ka noqo';
+
+  @override
+  String get guideCompletedBadge => 'La dhammeeyay';
+
+  @override
+  String get backToOverview => 'Ku noqo bogga hagaha';
+
+  @override
+  String get precautionsLabel => 'Digniino muhiim ah';
+
+  @override
+  String get illustrationPlaceholder => 'Sawirku weli lama hayo';
+
+  @override
+  String get illustrationDraft => 'Sawir · wuxuu sugayaa dib u eegis';
+
+  @override
+  String get completionTitle => 'Hagaha maydhista waa la dhammeeyay';
+
+  @override
+  String get completionBody =>
+      'Waad soo martay tallaabo kasta. Marxaladda xigta waa kafanta.';
+
+  @override
+  String get continueToShrouding => 'U gudub kafanta';
+
+  @override
+  String get shroudingComingSoon =>
+      'Qaybta kafanta waxaa lagu dari doonaa wajiga xiga.';
+
+  @override
+  String get reviewAgain => 'Dib u eeg hagaha';
+
+  @override
+  String get guideWithheld =>
+      'Hagahan wuxuu sugayaa ansixinta sheekh Shaafici ah oo aqoon leh, weli lama soo bandhigi karo.';
+
+  @override
+  String get guideEmpty => 'Hagahan tallaabooyin looma hayo.';
+
+  @override
+  String get contentPartiallyInvalid =>
+      'Qaar ka mid ah waxa ku jira lama soo rari karin, waana la qariyay.';
+
+  @override
   String get supplicationsPreviewTitle => 'Ducooyinka';
 
   @override

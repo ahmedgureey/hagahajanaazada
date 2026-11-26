@@ -86,7 +86,14 @@ abstract final class ContentParser {
     if (rawItems is! List) {
       throw const FormatException('"items" must be a list.');
     }
+    final (items, errors) = parseItems(rawItems);
+    return ContentLibrary(schemaVersion: version as int, items: items, errors: errors);
+  }
 
+  /// Parses a list of raw item objects. Invalid items are skipped and
+  /// reported; duplicate IDs are rejected. Reused by feature modules
+  /// (e.g. washing) that keep their content in their own JSON file.
+  static (List<ContentItem>, List<ContentParseError>) parseItems(List<dynamic> rawItems) {
     final items = <ContentItem>[];
     final errors = <ContentParseError>[];
     final seenIds = <String>{};
@@ -112,7 +119,7 @@ abstract final class ContentParser {
     if (errors.isNotEmpty) {
       debugPrint('Content: ${errors.length} invalid item(s) skipped: $errors');
     }
-    return ContentLibrary(schemaVersion: version as int, items: items, errors: errors);
+    return (items, errors);
   }
 
   static ContentItem _parseItem(Map<String, dynamic> json) {
@@ -144,6 +151,8 @@ abstract final class ContentParser {
       ruling: _enum(json, 'ruling', Ruling.tryParse),
       references: _references(json['references']),
       illustrationAsset: json['illustration'] as String?,
+      precautions: _localized(json['precautions']),
+      sourceId: json['sourceId'] as String?,
       verification: _enum(json, 'verification', VerificationStatus.tryParse),
     );
   }
@@ -163,6 +172,9 @@ abstract final class ContentParser {
     }
     return value;
   }
+
+  /// Parses a per-language text object (`{"so": …, "ar": …, "en": …}`).
+  static LocalizedText localized(Object? raw) => _localized(raw);
 
   static LocalizedText _localized(Object? raw) {
     if (raw == null) return LocalizedText.empty;

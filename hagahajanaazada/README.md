@@ -4,6 +4,7 @@ Offline Flutter app giving step-by-step Islamic funeral guidance (Shafiʿi schoo
 
 * Religious content source: `../content/` (Phase 1 research, awaiting scholar approval)
 * Multilingual architecture, content model and tests: [docs/LOCALIZATION.md](docs/LOCALIZATION.md)
+* Washing module (ghusl al-mayyit): [docs/WASHING_MODULE.md](docs/WASHING_MODULE.md) — draft, not production-ready
 
 ```
 flutter pub get

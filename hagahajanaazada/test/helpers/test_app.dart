@@ -9,9 +9,26 @@ import 'package:hagahajanaazada/core/localization/locale_controller.dart';
 import 'package:hagahajanaazada/core/localization/localization_config.dart';
 import 'package:hagahajanaazada/features/content/data/content_repository.dart';
 import 'package:hagahajanaazada/features/content/domain/content_localizer.dart';
+import 'package:hagahajanaazada/features/washing/data/washing_progress_store.dart';
+import 'package:hagahajanaazada/features/washing/data/washing_repository.dart';
+import 'package:hagahajanaazada/features/washing/domain/washing_module.dart';
 
 /// The real bundled content file, read from disk.
 String bundledContentJson() => File('assets/content/content.json').readAsStringSync();
+
+/// The real bundled washing module file, read from disk.
+String bundledWashingJson() => File('assets/content/washing.json').readAsStringSync();
+
+class FakeWashingRepository implements WashingRepository {
+  FakeWashingRepository(this.json);
+
+  factory FakeWashingRepository.bundled() => FakeWashingRepository(bundledWashingJson());
+
+  final String json;
+
+  @override
+  Future<WashingModule> load() async => WashingContentParser.parse(json);
+}
 
 class FakeContentRepository implements ContentRepository {
   FakeContentRepository(this.json);
@@ -30,6 +47,8 @@ Future<LocaleController> pumpHagaha(
   WidgetTester tester, {
   LanguagePreferenceStore? store,
   ContentRepository? repository,
+  WashingRepository? washingRepository,
+  WashingProgressStore? washingStore,
   ContentVisibilityPolicy policy = const ContentVisibilityPolicy(allowDrafts: true),
   Size size = const Size(390, 844),
   double textScale = 1.0,
@@ -46,6 +65,8 @@ Future<LocaleController> pumpHagaha(
     HagahaApp(
       localeController: controller,
       contentRepository: repository ?? FakeContentRepository.bundled(),
+      washingRepository: washingRepository ?? FakeWashingRepository.bundled(),
+      washingStore: washingStore ?? InMemoryWashingStore(),
       contentPolicy: policy,
     ),
   );

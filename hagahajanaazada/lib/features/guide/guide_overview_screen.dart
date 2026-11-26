@@ -5,9 +5,11 @@ import '../../core/theme/app_theme.dart';
 import '../../core/widgets/directional_icons.dart';
 import '../content/domain/content_enums.dart';
 import '../supplications/supplications_screen.dart';
+import '../washing/presentation/washing_overview_screen.dart';
 
-/// Lists the five guide sections. Only Supplications is wired up in this
-/// phase; the washing, shrouding and prayer modules come next.
+/// Lists the five guide sections. Preparation & equipment and Washing open
+/// the washing module; Supplications is wired up; shrouding and prayer come
+/// in later phases.
 class GuideOverviewScreen extends StatelessWidget {
   const GuideOverviewScreen({super.key, required this.gender});
 
@@ -17,9 +19,13 @@ class GuideOverviewScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final textTheme = Theme.of(context).textTheme;
+    void openWashing() =>
+        Navigator.of(context)
+            .push(MaterialPageRoute<void>(builder: (_) => WashingOverviewScreen(gender: gender)));
+    // Count 0 = no step count shown (the module screen shows live counts).
     final sections = <(String, IconData, int, VoidCallback?)>[
-      (l10n.sectionPreparation, Icons.checklist_rtl, 3, null),
-      (l10n.sectionWashing, Icons.water_drop_outlined, 5, null),
+      (l10n.sectionPreparation, Icons.checklist_rtl, 0, openWashing),
+      (l10n.sectionWashing, Icons.water_drop_outlined, 0, openWashing),
       (l10n.sectionShrouding, Icons.layers_outlined, 3, null),
       (l10n.sectionPrayer, Icons.mosque_outlined, 4, null),
       (

@@ -6,6 +6,7 @@ library;
 enum ContentCategory {
   preparation('preparation'),
   equipment('equipment'),
+  washingPreparation('washing_preparation'),
   washing('washing'),
   shrouding('shrouding'),
   prayer('prayer'),
