@@ -1,0 +1,4 @@
+# Bundled content and illustrations are verified byte-for-byte against
+# assets/content/baseline_manifest.json (sha-256). Never convert their line
+# endings, or the checksums break on checkout.
+assets/** -text
