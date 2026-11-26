@@ -132,17 +132,8 @@ class _ArabicSupplicationCardState extends State<ArabicSupplicationCard> {
         const SizedBox(height: 6),
         Row(
           children: [
-            if (showDetails)
-              Expanded(
-                child: Text(
-                  item.verification.label(l10n),
-                  style: textTheme.bodySmall?.copyWith(
-                    color: item.verification.isApproved ? AppColors.primary : AppColors.draftFg,
-                  ),
-                ),
-              )
-            else
-              const Spacer(),
+            // Draft status is shown once, above the list — not on every card.
+            const Spacer(),
             if (item.hasSacredText)
               TextButton.icon(
                 key: ValueKey('copy-${item.id}'),

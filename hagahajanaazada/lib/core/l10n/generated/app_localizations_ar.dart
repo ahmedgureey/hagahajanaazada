@@ -582,11 +582,10 @@ class AppLocalizationsAr extends AppLocalizations {
       'التحديثات عبر الإنترنت غير مفعّلة في هذا الإصدار. كل المحتوى مضمَّن في التطبيق.';
 
   @override
-  String get homeWelcomeTitle => 'مرحبًا بك في دليل الجنازة';
+  String get homeWelcomeTitle => 'مرحبًا بك';
 
   @override
-  String get homeWelcomeBody =>
-      'إرشاد شرعي موجز وواضح يمكن الاعتماد عليه. افتح أي قسم مباشرة.';
+  String get homeWelcomeBody => 'إرشاد شرعي واضح على المذهب الشافعي.';
 
   @override
   String get moduleWashingDesc => 'كيفية غسل الميت غسلًا شرعيًا';
@@ -605,4 +604,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get deceasedGenderLabel => 'جنس المتوفى';
+
+  @override
+  String get textSizeLabel => 'حجم الخط';
 }

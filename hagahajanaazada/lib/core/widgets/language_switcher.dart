@@ -107,7 +107,6 @@ class _List extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = context.l10n;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -142,23 +141,10 @@ class _List extends StatelessWidget {
                           color: language == current ? AppColors.primary : const Color(0xFFA9B7B1),
                         ),
                         const SizedBox(width: 14),
-                        // Name and direction stack vertically so both wrap
-                        // at large text sizes instead of overflowing.
-                        // The name keeps the row's direction for alignment;
-                        // the bidi algorithm still shapes Arabic correctly.
                         Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                language.nativeName,
-                                style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
-                              ),
-                              Text(
-                                language.isRtl ? l10n.textDirectionRtl : l10n.textDirectionLtr,
-                                style: Theme.of(context).textTheme.bodySmall,
-                              ),
-                            ],
+                          child: Text(
+                            language.nativeName,
+                            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w600),
                           ),
                         ),
                       ],

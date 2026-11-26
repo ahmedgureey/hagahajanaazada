@@ -277,7 +277,7 @@ class GuideStepCard extends StatelessWidget {
                     height: 150,
                   ),
                   const SizedBox(height: 12),
-                  GuideItemBody(item: item, language: language),
+                  GuideItemBody(item: item, language: language, showRuling: false),
                   if (onOpenStepByStep != null) ...[
                     const SizedBox(height: 8),
                     Align(

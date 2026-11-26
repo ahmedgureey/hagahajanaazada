@@ -11,8 +11,7 @@ import '../prayer/prayer_module.dart';
 final GuideModuleUi shroudingModuleUi = GuideModuleUi(
   banner: ModuleArt.shroudingBanner,
   kind: GuideModuleKind.shrouding,
-  title: (l10n, g) =>
-      g == DeceasedGender.male ? l10n.shroudingTitleMale : l10n.shroudingTitleFemale,
+  title: (l10n, _) => l10n.sectionShrouding,
   intro: (l10n) => l10n.shroudingIntro,
   materialsTitle: (l10n) => l10n.materialsTitle,
   materialsNote: (l10n) => l10n.materialsRequiredNote,

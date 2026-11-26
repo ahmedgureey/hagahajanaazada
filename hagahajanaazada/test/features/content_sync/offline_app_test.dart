@@ -73,7 +73,7 @@ void main() {
       await _tap(tester, _key('gender-$gender'));
       expect(_key('quick-reference-list'), findsOneWidget);
       expect(find.textContaining('Step'), findsWidgets);
-      await _tap(tester, _key('mode-steps'));
+      await _tap(tester, _key('guide-primary'));
       expect(_key('step-title'), findsOneWidget);
       await _tap(tester, _key('step-next'));
       expect(
@@ -109,7 +109,7 @@ void main() {
     await _tap(tester, _key('open-settings'));
     await tester.scrollUntilVisible(_key('content-updates'), 200);
     await _tap(tester, _key('updates-check'));
-    expect(find.text('Cusboonaysiin ayaa diyaar ah: nooca 2'), findsOneWidget);
+    expect(find.text('Nooca 2 waa diyaar.'), findsOneWidget);
 
     await _tap(tester, _key('updates-download'));
     expect(_key('updates-status-${SyncPhase.success.name}'), findsOneWidget);

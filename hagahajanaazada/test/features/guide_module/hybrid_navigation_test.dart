@@ -78,7 +78,7 @@ void main() {
       expect(find.byType(LanguageSelectionScreen), findsNothing);
       expect(_key('module-washing'), findsOneWidget);
       expect(_key('home-welcome'), findsOneWidget);
-      expect(_key('open-library'), findsOneWidget);
+      expect(_key('module-duas'), findsOneWidget);
     });
   });
 
@@ -92,7 +92,7 @@ void main() {
 
       await _tap(tester, _key('module-prayer'));
       await _tap(tester, _key('gender-female'));
-      expect(_text(tester, 'module-title'), 'Janazah prayer for a woman');
+      expect(_text(tester, 'module-title'), 'Janazah prayer');
     });
   });
 
@@ -163,20 +163,6 @@ void main() {
       expect(_key('step-card-ws_wudu-body'), findsNothing);
     });
 
-    testWidgets('expand all and collapse all', (tester) async {
-      await _pump(tester);
-      await _openWashing(tester);
-      await _tap(tester, _key('expand-all'));
-      expect(_key('step-card-ws_abdomen-body'), findsOneWidget);
-      await _reveal(tester, _key('step-card-ws_washer_ghusl-body'));
-      expect(_key('step-card-ws_washer_ghusl-body'), findsOneWidget);
-
-      await _tap(tester, _key('collapse-all'));
-      await _reveal(tester, _key('step-card-ws_washer_ghusl'));
-      expect(_key('step-card-ws_washer_ghusl-body'), findsNothing);
-      expect(_key('step-card-ws_abdomen-body'), findsNothing);
-    });
-
     testWidgets('"open step by step" starts at that step', (tester) async {
       await _pump(tester);
       await _openWashing(tester);
@@ -191,7 +177,7 @@ void main() {
     testWidgets('switching modes keeps the current position', (tester) async {
       await _pump(tester);
       await _openWashing(tester);
-      await _tap(tester, _key('mode-steps'));
+      await _tap(tester, _key('guide-primary'));
       expect(_text(tester, 'step-counter'), 'Step 1 of 13');
       await _tap(tester, _key('step-next'));
       await _tap(tester, _key('step-next'));
@@ -203,12 +189,12 @@ void main() {
       expect(_key('step-card-ws_teeth_nose-body'), findsOneWidget);
 
       // And back: still on step 3.
-      await _reveal(tester, _key('mode-steps'));
-      await _tap(tester, _key('mode-steps'));
+      await _reveal(tester, _key('guide-primary'));
+      await _tap(tester, _key('guide-primary'));
       expect(_text(tester, 'step-counter'), 'Step 3 of 13');
       expect(_text(tester, 'step-title'), _title('ws_teeth_nose'));
 
-      await _tap(tester, _key('step-list'));
+      await _tap(tester, _key('mode-quick'));
       expect(_key('step-card-ws_teeth_nose-body'), findsOneWidget);
     });
 
@@ -248,7 +234,7 @@ void main() {
   group('library', () {
     testWidgets('long supplications start collapsed; short ones are open', (tester) async {
       await _pump(tester);
-      await _tap(tester, _key('open-library'));
+      await _tap(tester, _key('module-duas'));
       // Short: no toggle, text shown.
       expect(_key('dua-expand-dua_01'), findsNothing);
       expect(
@@ -273,7 +259,7 @@ void main() {
       await _pump(tester, language: AppLanguage.arabic);
       await _openWashing(tester);
       expect(directionAt(tester, _key('quick-reference-list')), TextDirection.rtl);
-      await _tap(tester, _key('mode-steps'));
+      await _tap(tester, _key('guide-primary'));
       expect(directionAt(tester, _key('step-title')), TextDirection.rtl);
       expect(tester.takeException(), isNull);
     });

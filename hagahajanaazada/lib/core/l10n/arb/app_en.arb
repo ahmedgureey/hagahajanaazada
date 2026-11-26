@@ -280,12 +280,13 @@
   "updatesFailed": "The update could not be installed. Your current content was kept.",
   "updatesFailedStorage": "Not enough storage for the update. Your current content was kept.",
   "updatesNotConfigured": "Online updates are not set up in this build. All content is included in the app.",
-  "homeWelcomeTitle": "Welcome to Hagaha Janaasada",
-  "homeWelcomeBody": "Clear, concise religious guidance you can rely on. Open any section directly.",
+  "homeWelcomeTitle": "Welcome",
+  "homeWelcomeBody": "Clear religious guidance, Shafiʿi school.",
   "moduleWashingDesc": "How to wash the deceased correctly",
   "moduleShroudingDesc": "How to shroud and wrap the deceased",
   "modulePrayerDesc": "The four takbirs and how to pray",
   "moduleDuasDesc": "Supplications recited for the deceased",
   "comingSoonModules": "Coming soon: Last moments · Burial · Condolence",
-  "deceasedGenderLabel": "Gender of the deceased"
+  "deceasedGenderLabel": "Gender of the deceased",
+  "textSizeLabel": "Text size"
 }

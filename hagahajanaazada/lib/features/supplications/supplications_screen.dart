@@ -5,7 +5,6 @@ import '../../core/localization/localization_config.dart';
 import '../../core/preferences/user_preferences.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/directional_icons.dart';
-import '../../core/widgets/status_badges.dart';
 import '../content/content_scope.dart';
 import '../content/data/content_repository.dart';
 import '../content/domain/content_enums.dart';
@@ -81,7 +80,7 @@ class _SupplicationsScreenState extends State<SupplicationsScreen> {
             );
             return ListView.separated(
               padding: const EdgeInsets.fromLTRB(24, 8, 24, 24),
-              itemCount: items.length + 2,
+              itemCount: items.length + 1,
               separatorBuilder: (_, _) => const SizedBox(height: 14),
               itemBuilder: (context, index) {
                 if (index == 0) {
@@ -89,11 +88,6 @@ class _SupplicationsScreenState extends State<SupplicationsScreen> {
                     gender: gender,
                     onChanged: (g) => setState(() => _gender = g),
                   );
-                }
-                if (index == items.length + 1) {
-                  return items.any((i) => !i.verification.isApproved)
-                      ? const DraftNotice()
-                      : const SizedBox.shrink();
                 }
                 final item = items[index - 1];
                 if (!policy.canShow(item)) {

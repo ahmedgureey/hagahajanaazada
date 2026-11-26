@@ -162,12 +162,13 @@
   "updatesFailed": "تعذّر تثبيت التحديث. تم الإبقاء على المحتوى الحالي.",
   "updatesFailedStorage": "لا توجد مساحة تخزين كافية للتحديث. تم الإبقاء على المحتوى الحالي.",
   "updatesNotConfigured": "التحديثات عبر الإنترنت غير مفعّلة في هذا الإصدار. كل المحتوى مضمَّن في التطبيق.",
-  "homeWelcomeTitle": "مرحبًا بك في دليل الجنازة",
-  "homeWelcomeBody": "إرشاد شرعي موجز وواضح يمكن الاعتماد عليه. افتح أي قسم مباشرة.",
+  "homeWelcomeTitle": "مرحبًا بك",
+  "homeWelcomeBody": "إرشاد شرعي واضح على المذهب الشافعي.",
   "moduleWashingDesc": "كيفية غسل الميت غسلًا شرعيًا",
   "moduleShroudingDesc": "كيفية تكفين الميت ولفّه",
   "modulePrayerDesc": "التكبيرات الأربع وكيفية الصلاة",
   "moduleDuasDesc": "الأدعية التي تُقرأ للميت",
   "comingSoonModules": "قريبًا: الاحتضار · الدفن · التعزية",
-  "deceasedGenderLabel": "جنس المتوفى"
+  "deceasedGenderLabel": "جنس المتوفى",
+  "textSizeLabel": "حجم الخط"
 }

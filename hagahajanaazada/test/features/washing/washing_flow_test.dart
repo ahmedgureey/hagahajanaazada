@@ -32,7 +32,7 @@ Future<void> _reveal(WidgetTester tester, Finder finder) async {
 /// Returns from step mode to Quick Reference and scrolls to the top, where
 /// the progress card is (the list itself opens at the current step).
 Future<void> _backToList(WidgetTester tester) async {
-  await _tap(tester, _key('step-list'));
+  await _tap(tester, _key('mode-quick'));
   await tester.drag(_key('quick-reference-list'), const Offset(0, 20000));
   await tester.pumpAndSettle();
 }
@@ -105,15 +105,15 @@ void main() {
     testWidgets('male and female open their own guides', (tester) async {
       await _pump(tester);
       await _openModule(tester, DeceasedGender.male);
-      expect(find.text('Washing a deceased man'), findsOneWidget);
-      expect(_key('module-draft-banner'), findsOneWidget);
+      expect(_text(tester, 'module-title'), 'Washing');
+      expect(_key('module-draft-banner'), findsNothing);
       await _openSteps(tester);
       expect(_text(tester, 'step-counter'), 'Step 1 of 13');
 
       await tester.pumpWidget(const SizedBox());
       await _pump(tester);
       await _openModule(tester, DeceasedGender.female);
-      expect(find.text('Washing a deceased woman'), findsOneWidget);
+      expect(_text(tester, 'module-title'), 'Washing');
       await _openSteps(tester);
       expect(_text(tester, 'step-counter'), 'Step 1 of 15');
     });
@@ -121,9 +121,9 @@ void main() {
     testWidgets('every module opens directly from Home', (tester) async {
       await _pump(tester);
       for (final (key, title) in [
-        ('module-washing', 'Washing a deceased man'),
-        ('module-shrouding', 'Shrouding a deceased man'),
-        ('module-prayer', 'Janazah prayer for a man'),
+        ('module-washing', 'Washing'),
+        ('module-shrouding', 'Shrouding'),
+        ('module-prayer', 'Janazah prayer'),
       ]) {
         await _tap(tester, _key(key));
         expect(_text(tester, 'module-title'), title, reason: key);
@@ -284,10 +284,7 @@ void main() {
         expect(store.progress[(GuideModuleKind.washing, g)]!.completed, isTrue);
 
         await _tap(tester, _key('continue-next-module'));
-        expect(
-          _text(tester, 'module-title'),
-          g == DeceasedGender.male ? 'Shrouding a deceased man' : 'Shrouding a deceased woman',
-        );
+        expect(_text(tester, 'module-title'), g == DeceasedGender.male ? 'Shrouding' : 'Shrouding');
       }
     });
 
@@ -305,7 +302,6 @@ void main() {
       await _tap(tester, _key('completion-overview'));
       await tester.drag(_key('quick-reference-list'), const Offset(0, 20000));
       await tester.pumpAndSettle();
-      expect(_key('guide-completed-badge'), findsOneWidget);
       expect(find.text('Review the guide again'), findsOneWidget);
     });
   });
@@ -314,7 +310,7 @@ void main() {
     testWidgets('step titles come from content in Somali and Arabic', (tester) async {
       await _pump(tester, language: AppLanguage.somali);
       await _openModule(tester, DeceasedGender.male);
-      expect(find.text('Maydhista ninka dhintay'), findsOneWidget);
+      expect(find.text('Mayd Dhaqidda'), findsOneWidget);
       await _openSteps(tester);
       expect(_text(tester, 'step-title'), _title('ws_abdomen', AppLanguage.somali));
 
@@ -356,7 +352,8 @@ void main() {
       await _settleAssets(tester);
       expect(_key('illustration-placeholder'), findsNothing, reason: 'the real asset should load');
       expect(_key('illustration-svg'), findsOneWidget);
-      expect(_key('illustration-draft'), findsOneWidget);
+      // Draft status is shown once by the module banner, not on each image.
+      expect(_key('illustration-draft'), findsNothing);
       await _tap(tester, _key('step-next'));
       await _settleAssets(tester);
       expect(_key('illustration-placeholder'), findsOneWidget);
@@ -410,7 +407,6 @@ void main() {
           await _openModule(tester, DeceasedGender.female);
           await _tap(tester, _key('section-materials'));
           await _tap(tester, _key('section-preparation'));
-          await _tap(tester, _key('expand-all'));
           await tester.drag(find.byType(ListView).first, const Offset(0, -30000));
           await tester.pumpAndSettle();
           await tester.drag(find.byType(ListView).first, const Offset(0, 60000));

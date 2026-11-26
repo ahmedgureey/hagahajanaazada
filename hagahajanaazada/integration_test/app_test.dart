@@ -43,11 +43,11 @@ void main() {
         await _tap(tester, _key(module));
         await _tap(tester, _key('gender-$gender'));
         expect(_key('quick-reference-list'), findsOneWidget, reason: '$gender $module');
-        await _tap(tester, _key('mode-steps'));
+        await _tap(tester, _key('guide-primary'));
         expect(_key('step-title'), findsOneWidget);
         await _tap(tester, _key('step-next'));
         await _tap(tester, _key('step-prev'));
-        await _tap(tester, _key('step-list'));
+        await _tap(tester, _key('mode-quick'));
         await _tap(tester, find.byType(DirectionalBackButton));
       }
       await _tap(tester, _key('module-duas'));

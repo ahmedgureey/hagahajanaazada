@@ -113,28 +113,6 @@ class _EducationalIllustrationState extends State<EducationalIllustration> {
                     ),
                   ),
                 ),
-              if (svg != null && widget.isDraft)
-                PositionedDirectional(
-                  top: 10,
-                  start: 10,
-                  child: Container(
-                    key: const ValueKey('illustration-draft'),
-                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                    decoration: BoxDecoration(
-                      color: Colors.white,
-                      borderRadius: BorderRadius.circular(999),
-                      border: Border.all(color: AppColors.line),
-                    ),
-                    child: Text(
-                      l10n.illustrationDraft,
-                      style: const TextStyle(
-                        fontSize: 11,
-                        fontWeight: FontWeight.w600,
-                        color: AppColors.muted,
-                      ),
-                    ),
-                  ),
-                ),
             ],
           );
         },
@@ -148,10 +126,18 @@ class _EducationalIllustrationState extends State<EducationalIllustration> {
 /// guide modes. All text comes from content; a missing language shows a
 /// notice, never another language.
 class GuideItemBody extends StatelessWidget {
-  const GuideItemBody({super.key, required this.item, required this.language});
+  const GuideItemBody({
+    super.key,
+    required this.item,
+    required this.language,
+    this.showRuling = true,
+  });
 
   final ContentItem item;
   final AppLanguage language;
+
+  /// Off inside a step card, whose header already shows the ruling.
+  final bool showRuling;
 
   @override
   Widget build(BuildContext context) {
@@ -163,15 +149,16 @@ class GuideItemBody extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: [
-            Text(l10n.rulingLabel, style: textTheme.bodySmall),
-            IslamicRulingIndicator(item.ruling),
-          ],
-        ),
+        if (showRuling)
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Text(l10n.rulingLabel, style: textTheme.bodySmall),
+              IslamicRulingIndicator(item.ruling),
+            ],
+          ),
         // Recitation / supplication of this step (prayer), Arabic first.
         if (item.hasSacredText) ...[
           const SizedBox(height: 12),

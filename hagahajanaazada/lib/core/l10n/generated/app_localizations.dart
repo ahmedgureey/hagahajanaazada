@@ -1075,13 +1075,13 @@ abstract class AppLocalizations {
   /// No description provided for @homeWelcomeTitle.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Hagaha Janaasada'**
+  /// **'Welcome'**
   String get homeWelcomeTitle;
 
   /// No description provided for @homeWelcomeBody.
   ///
   /// In en, this message translates to:
-  /// **'Clear, concise religious guidance you can rely on. Open any section directly.'**
+  /// **'Clear religious guidance, Shafiʿi school.'**
   String get homeWelcomeBody;
 
   /// No description provided for @moduleWashingDesc.
@@ -1119,6 +1119,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Gender of the deceased'**
   String get deceasedGenderLabel;
+
+  /// No description provided for @textSizeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Text size'**
+  String get textSizeLabel;
 }
 
 class _AppLocalizationsDelegate

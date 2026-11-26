@@ -12,7 +12,7 @@ import '../shrouding/shrouding_module.dart';
 final GuideModuleUi washingModuleUi = GuideModuleUi(
   banner: ModuleArt.washingBanner,
   kind: GuideModuleKind.washing,
-  title: (l10n, g) => g == DeceasedGender.male ? l10n.washingTitleMale : l10n.washingTitleFemale,
+  title: (l10n, _) => l10n.sectionWashing,
   intro: (l10n) => l10n.washingIntro,
   materialsTitle: (l10n) => l10n.equipmentTitle,
   materialsNote: (l10n) => l10n.equipmentRequiredNote,

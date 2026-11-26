@@ -37,7 +37,7 @@ Future<void> _reveal(WidgetTester tester, Finder finder) async {
 /// Returns from step mode to Quick Reference and scrolls to the top, where
 /// the progress card is (the list itself opens at the current step).
 Future<void> _backToList(WidgetTester tester) async {
-  await _tap(tester, _key('step-list'));
+  await _tap(tester, _key('mode-quick'));
   await tester.drag(_key('quick-reference-list'), const Offset(0, 20000));
   await tester.pumpAndSettle();
 }
@@ -89,7 +89,7 @@ void main() {
     ) async {
       await _pump(tester);
       await _openModule(tester, DeceasedGender.male);
-      expect(_text(tester, 'module-title'), 'Janazah prayer for a man');
+      expect(_text(tester, 'module-title'), 'Janazah prayer');
       expect(_key('section-materials'), findsNothing);
       expect(_key('section-preparation'), findsOneWidget);
       expect(_key('section-arrangement'), findsOneWidget);
@@ -285,7 +285,7 @@ void main() {
       expect(userStore.lastGender, DeceasedGender.female);
       await _tap(tester, find.byType(DirectionalBackButton));
 
-      await _tap(tester, _key('open-library'));
+      await _tap(tester, _key('module-duas'));
       await _reveal(tester, _key('dua-dua_07'));
       expect(_key('dua-dua_07'), findsOneWidget);
       expect(_key('dua-dua_06'), findsNothing);
@@ -302,7 +302,7 @@ void main() {
       tester,
     ) async {
       await _pump(tester);
-      await _tap(tester, _key('open-library'));
+      await _tap(tester, _key('module-duas'));
       await _reveal(tester, _key('dua-dua_01'));
       expect(_key('dua-title-dua_01'), findsOneWidget);
       expect(_key('dua-explanation-dua_01'), findsOneWidget);
@@ -345,7 +345,6 @@ void main() {
           await _openModule(tester, DeceasedGender.female);
           await _tap(tester, _key('section-preparation'));
           await _tap(tester, _key('section-arrangement'));
-          await _tap(tester, _key('expand-all'));
           await tester.drag(find.byType(ListView).first, const Offset(0, -30000));
           await tester.pumpAndSettle();
           await tester.drag(find.byType(ListView).first, const Offset(0, 60000));
@@ -375,7 +374,7 @@ void main() {
     expect(_text(tester, 'step-title'), _title('pt_takbir1', AppLanguage.english));
     await tester.pumpWidget(const SizedBox());
     await _pump(tester);
-    await _tap(tester, _key('open-library'));
+    await _tap(tester, _key('module-duas'));
     await _reveal(tester, _key('dua-dua_02'));
     expect(_key('dua-dua_02'), findsOneWidget);
   });

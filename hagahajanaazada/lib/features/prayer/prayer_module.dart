@@ -14,7 +14,7 @@ import '../guide_module/presentation/guide_module_screen.dart';
 final GuideModuleUi prayerModuleUi = GuideModuleUi(
   banner: ModuleArt.prayerBanner,
   kind: GuideModuleKind.prayer,
-  title: (l10n, g) => g == DeceasedGender.male ? l10n.prayerTitleMale : l10n.prayerTitleFemale,
+  title: (l10n, _) => l10n.sectionPrayer,
   intro: (l10n) => l10n.prayerIntro,
   // The prayer needs no materials; the materials card is hidden when empty.
   materialsTitle: (l10n) => l10n.prayerAboutTitle,

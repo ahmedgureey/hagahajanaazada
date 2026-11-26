@@ -52,6 +52,7 @@ class _ContentUpdateSectionState extends State<ContentUpdateSection> {
     return DecoratedBox(
       key: const ValueKey('content-updates'),
       decoration: BoxDecoration(
+        color: Colors.white,
         border: Border.all(color: AppColors.line),
         borderRadius: BorderRadius.circular(16),
       ),
@@ -65,14 +66,6 @@ class _ContentUpdateSectionState extends State<ContentUpdateSection> {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
-                  children: [
-                    const Icon(Icons.sync, color: AppColors.primary),
-                    const SizedBox(width: 12),
-                    Expanded(child: Text(l10n.updatesTitle, style: textTheme.titleMedium)),
-                  ],
-                ),
-                const SizedBox(height: 8),
                 line(l10n.updatesOfflineReady, key: const ValueKey('updates-offline-ready')),
                 if (active != null) ...[
                   line(
@@ -133,7 +126,8 @@ class _ContentUpdateSectionState extends State<ContentUpdateSection> {
   Widget _status(BuildContext context, SyncState state) {
     final l10n = context.l10n;
     final (String? text, Color color) = switch (state.phase) {
-      SyncPhase.notConfigured => (l10n.updatesNotConfigured, AppColors.muted),
+      // No backend in this build: say nothing (not information users need).
+      SyncPhase.notConfigured => (null, AppColors.muted),
       SyncPhase.idle => (null, AppColors.muted),
       SyncPhase.checking => (l10n.updatesChecking, AppColors.muted),
       SyncPhase.upToDate => (l10n.updatesUpToDate, AppColors.primary),

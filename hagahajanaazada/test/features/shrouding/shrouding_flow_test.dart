@@ -31,7 +31,7 @@ Future<void> _reveal(WidgetTester tester, Finder finder) async {
 /// Returns from step mode to Quick Reference and scrolls to the top, where
 /// the progress card is (the list itself opens at the current step).
 Future<void> _backToList(WidgetTester tester) async {
-  await _tap(tester, _key('step-list'));
+  await _tap(tester, _key('mode-quick'));
   await tester.drag(_key('quick-reference-list'), const Offset(0, 20000));
   await tester.pumpAndSettle();
 }
@@ -98,8 +98,8 @@ void main() {
     testWidgets('male and female each open their own shrouding guide', (tester) async {
       await _pump(tester);
       await _openModule(tester, DeceasedGender.male);
-      expect(_text(tester, 'module-title'), 'Shrouding a deceased man');
-      expect(_key('module-draft-banner'), findsOneWidget);
+      expect(_text(tester, 'module-title'), 'Shrouding');
+      expect(_key('module-draft-banner'), findsNothing);
       await _openSteps(tester);
       expect(_text(tester, 'step-counter'), 'Step 1 of 5');
       expect(_text(tester, 'step-gender'), 'Male');
@@ -107,7 +107,7 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await _pump(tester);
       await _openModule(tester, DeceasedGender.female);
-      expect(_text(tester, 'module-title'), 'Shrouding a deceased woman');
+      expect(_text(tester, 'module-title'), 'Shrouding');
       await _openSteps(tester);
       expect(_text(tester, 'step-counter'), 'Step 1 of 8');
       expect(_text(tester, 'step-gender'), 'Female');
@@ -226,7 +226,7 @@ void main() {
         await _tap(tester, _key('continue-next-module'));
         expect(
           _text(tester, 'module-title'),
-          g == DeceasedGender.male ? 'Janazah prayer for a man' : 'Janazah prayer for a woman',
+          g == DeceasedGender.male ? 'Janazah prayer' : 'Janazah prayer',
         );
       }
     });
@@ -236,7 +236,7 @@ void main() {
     testWidgets('Somali and Arabic titles come from content', (tester) async {
       await _pump(tester, language: AppLanguage.somali);
       await _openModule(tester, DeceasedGender.male);
-      expect(_text(tester, 'module-title'), 'Kafanta ninka dhintay');
+      expect(_text(tester, 'module-title'), 'Kafanta');
       await _openSteps(tester);
       expect(_text(tester, 'step-title'), _title('ss_lay_m', AppLanguage.somali));
 
@@ -305,7 +305,6 @@ void main() {
           await _openModule(tester, DeceasedGender.female);
           await _tap(tester, _key('section-materials'));
           await _tap(tester, _key('section-preparation'));
-          await _tap(tester, _key('expand-all'));
           await tester.drag(find.byType(ListView).first, const Offset(0, -30000));
           await tester.pumpAndSettle();
           await tester.drag(find.byType(ListView).first, const Offset(0, 60000));

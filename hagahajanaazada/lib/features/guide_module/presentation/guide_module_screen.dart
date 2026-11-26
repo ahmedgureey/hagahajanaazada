@@ -7,8 +7,6 @@ import '../../../core/preferences/user_preferences.dart';
 import '../../../core/theme/app_theme.dart';
 import '../../../core/widgets/directional_icons.dart';
 import '../../../core/widgets/guide_cards.dart';
-import '../../../core/widgets/module_art.dart';
-import '../../../core/widgets/status_badges.dart';
 import '../../content/content_scope.dart';
 import '../../content/domain/content_enums.dart';
 import '../../content/domain/content_item.dart';
@@ -154,7 +152,7 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
           child: Text(widget.ui.title(l10n, _gender), key: const ValueKey('module-title')),
         ),
         actions: [
-          if (widget.ui.showTextSizeControls) ...[
+          if (widget.ui.showTextSizeControls && _mode == GuideMode.stepByStep) ...[
             IconButton(
               key: const ValueKey('text-smaller'),
               tooltip: l10n.textSmaller,
@@ -201,7 +199,7 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
                         ui: widget.ui,
                         controller: guide,
                         isDraft: loaded.isDraft,
-                        header: _modeSwitcher(guide),
+                        header: _BackToListButton(onPressed: () => _toQuick(guide)),
                         onBackToList: () => _toQuick(guide),
                         onFinished: () => setState(() => _showCompletion = true),
                       ),
@@ -214,19 +212,10 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
     );
   }
 
-  Widget _modeSwitcher(GuideController? guide) => GuideModeSwitcher(
-    mode: _mode,
-    onChanged: (m) {
-      if (guide == null) return;
-      m == GuideMode.stepByStep ? _toSteps(guide) : _toQuick(guide);
-    },
-  );
-
   // ---- Quick reference ----
 
   Widget _quickReference(BuildContext context, _Loaded loaded) {
     final l10n = context.l10n;
-    final textTheme = Theme.of(context).textTheme;
     final language = LocaleScope.of(context).language;
     final policy = ContentScope.of(context).policy;
     final ui = widget.ui;
@@ -234,8 +223,6 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
     final guide = loaded.guide;
     final prep = module.preparationFor(_gender);
     final arrangement = module.arrangementFor(_gender);
-    final shown = [...prep, ...arrangement, ...?guide?.steps].where(policy.canShow);
-    final withPrecautions = shown.where((i) => i.precautions.has(language)).toList();
 
     Widget itemCards(List<ContentItem> items, String prefix) => Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -263,27 +250,9 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
       key: const ValueKey('quick-reference-list'),
       padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
       children: [
-        if (ui.banner != null) ...[
-          Container(
-            height: 140,
-            alignment: Alignment.bottomCenter,
-            decoration: BoxDecoration(
-              color: AppColors.primaryTint,
-              borderRadius: BorderRadius.circular(20),
-            ),
-            clipBehavior: Clip.antiAlias,
-            child: ModuleArtView(ui.banner!, height: 132),
-          ),
-          const SizedBox(height: 14),
-        ],
         GenderSegmentedControl(gender: _gender, onChanged: _switchGender),
         const SizedBox(height: 14),
-        Text(ui.intro(l10n), style: textTheme.bodyLarge?.copyWith(color: AppColors.muted)),
-        const SizedBox(height: 12),
-        if (loaded.isDraft)
-          DraftNotice(key: const ValueKey('module-draft-banner'), text: l10n.draftGuideBanner),
         if (module.errors.isNotEmpty) ...[
-          const SizedBox(height: 10),
           ContentStateNotice(
             key: const ValueKey('module-invalid-content'),
             text: l10n.contentPartiallyInvalid,
@@ -292,8 +261,6 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
         ],
         const SizedBox(height: 12),
         if (guide != null) ...[
-          _modeSwitcher(guide),
-          const SizedBox(height: 12),
           _ProgressCard(
             ui: ui,
             controller: guide,
@@ -369,24 +336,6 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
               expanded: _openSections.contains('steps'),
               onToggle: () => _toggleSection('steps'),
               children: [
-                Wrap(
-                  alignment: WrapAlignment.end,
-                  children: [
-                    TextButton(
-                      key: const ValueKey('expand-all'),
-                      onPressed: () => setState(
-                        () => _openCards.addAll(guide.steps.map((s) => 'step-card-${s.id}')),
-                      ),
-                      child: Text(l10n.expandAll),
-                    ),
-                    TextButton(
-                      key: const ValueKey('collapse-all'),
-                      onPressed: () =>
-                          setState(() => _openCards.removeWhere((k) => k.startsWith('step-card-'))),
-                      child: Text(l10n.collapseAll),
-                    ),
-                  ],
-                ),
                 for (var i = 0; i < guide.steps.length; i++)
                   KeyedSubtree(
                     key: _cardKeys.putIfAbsent('step-card-${guide.steps[i].id}', GlobalKey.new),
@@ -405,47 +354,6 @@ class _GuideModuleScreenState extends State<GuideModuleScreen> {
             ),
           ),
         ],
-        if (withPrecautions.isNotEmpty) ...[
-          const SizedBox(height: 12),
-          ExpandableGuideSection(
-            sectionKey: 'precautions',
-            title: l10n.precautionsLabel,
-            subtitle: l10n.preparationCount(withPrecautions.length),
-            icon: Icons.warning_amber_rounded,
-            expanded: _openSections.contains('precautions'),
-            onToggle: () => _toggleSection('precautions'),
-            children: [
-              for (final item in withPrecautions)
-                Padding(
-                  padding: const EdgeInsets.only(top: 10),
-                  child: PrecautionNotice(
-                    key: ValueKey('precaution-${item.id}'),
-                    title: item.title.of(language) ?? l10n.precautionsLabel,
-                    text: item.precautions.of(language)!,
-                  ),
-                ),
-            ],
-          ),
-        ],
-        const SizedBox(height: 12),
-        ExpandableGuideSection(
-          sectionKey: 'completion',
-          title: l10n.completionSection,
-          icon: Icons.flag_outlined,
-          expanded: _openSections.contains('completion'),
-          onToggle: () => _toggleSection('completion'),
-          children: [
-            const SizedBox(height: 4),
-            Text(ui.completionBody(l10n), style: textTheme.bodyMedium),
-            const SizedBox(height: 12),
-            _NextModuleButton(
-              ui: ui,
-              gender: _gender,
-              buttonKey: 'quick-next-module',
-              noticeKey: 'quick-next-module-coming-soon',
-            ),
-          ],
-        ),
       ],
     );
   }
@@ -515,67 +423,35 @@ class _ProgressCard extends StatelessWidget {
             : c.canResume
             ? l10n.resumeGuide(c.stepNumber)
             : l10n.startGuide;
-        return Container(
+        // Plain block, no card: progress (when started), one main button,
+        // and a quiet restart link.
+        return Column(
           key: const ValueKey('guide-card'),
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: AppColors.primaryTint,
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(color: const Color(0xFFDCE7E2)),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              if (c.completed || c.canResume)
-                Row(
-                  children: [
-                    Expanded(
-                      child: c.canResume
-                          ? Text(
-                              l10n.stepProgress(c.stepNumber, c.total),
-                              key: const ValueKey('guide-progress-text'),
-                              style: textTheme.bodySmall,
-                            )
-                          : const SizedBox.shrink(),
-                    ),
-                    if (c.completed)
-                      Container(
-                        key: const ValueKey('guide-completed-badge'),
-                        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                        decoration: BoxDecoration(
-                          color: AppColors.primary,
-                          borderRadius: BorderRadius.circular(999),
-                        ),
-                        child: Text(
-                          l10n.guideCompletedBadge,
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                      ),
-                  ],
-                ),
-              if (c.canResume) ...[
-                const SizedBox(height: 8),
-                GuideProgressIndicator(current: c.index, total: c.total, label: l10n.progress),
-              ],
-              if (c.completed || c.canResume) const SizedBox(height: 10),
-              FilledButton(
-                key: const ValueKey('guide-primary'),
-                onPressed: onOpen,
-                child: Text(label),
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (c.canResume) ...[
+              Text(
+                l10n.stepProgress(c.stepNumber, c.total),
+                key: const ValueKey('guide-progress-text'),
+                style: textTheme.bodySmall,
               ),
-              if (c.canResume || c.completed)
-                TextButton(
-                  key: const ValueKey('guide-restart'),
-                  style: TextButton.styleFrom(minimumSize: const Size.fromHeight(48)),
-                  onPressed: () => _confirmRestart(context),
-                  child: Text(l10n.restartGuide),
-                ),
+              const SizedBox(height: 8),
+              GuideProgressIndicator(current: c.index, total: c.total, label: l10n.progress),
+              const SizedBox(height: 12),
             ],
-          ),
+            FilledButton(
+              key: const ValueKey('guide-primary'),
+              onPressed: onOpen,
+              child: Text(label),
+            ),
+            if (c.canResume || c.completed)
+              TextButton(
+                key: const ValueKey('guide-restart'),
+                style: TextButton.styleFrom(minimumSize: const Size.fromHeight(48)),
+                onPressed: () => _confirmRestart(context),
+                child: Text(l10n.restartGuide),
+              ),
+          ],
         );
       },
     );
@@ -663,13 +539,6 @@ class _StepByStepView extends StatelessWidget {
                     crossAxisAlignment: WrapCrossAlignment.center,
                     spacing: 8,
                     children: [
-                      TextButton.icon(
-                        key: const ValueKey('step-list'),
-                        style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
-                        onPressed: onBackToList,
-                        icon: const Icon(Icons.view_agenda_outlined, size: 18),
-                        label: Text(l10n.backToList),
-                      ),
                       Text(
                         c.gender == DeceasedGender.male ? l10n.genderMale : l10n.genderFemale,
                         key: const ValueKey('step-gender'),
@@ -748,10 +617,6 @@ class _StepByStepView extends StatelessWidget {
                 ),
                 const SizedBox(height: 14),
                 GuideItemBody(item: step, language: language),
-                if (isDraft) ...[
-                  const SizedBox(height: 16),
-                  DraftNotice(text: l10n.draftGuideBanner),
-                ],
               ],
             ),
           ),
@@ -818,7 +683,6 @@ class _CompletionView extends StatelessWidget {
           textAlign: TextAlign.center,
           style: textTheme.bodyLarge?.copyWith(color: AppColors.muted),
         ),
-        if (isDraft) ...[const SizedBox(height: 20), DraftNotice(text: l10n.draftGuideBanner)],
         const SizedBox(height: 28),
         _NextModuleButton(
           ui: ui,
@@ -890,4 +754,23 @@ class _NextModuleButton extends StatelessWidget {
       ],
     );
   }
+}
+
+/// Leaves step-by-step and returns to the list at the same step.
+class _BackToListButton extends StatelessWidget {
+  const _BackToListButton({required this.onPressed});
+
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) => Align(
+    alignment: AlignmentDirectional.centerStart,
+    child: TextButton.icon(
+      key: const ValueKey('mode-quick'),
+      style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+      onPressed: onPressed,
+      icon: const Icon(Icons.format_list_bulleted, size: 20),
+      label: Text(context.l10n.backToList),
+    ),
+  );
 }

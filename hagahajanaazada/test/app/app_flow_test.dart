@@ -56,7 +56,7 @@ void main() {
 
       await _tap(tester, _key('get-started'));
       expect(find.byType(HomeScreen), findsOneWidget);
-      expect(find.text('مرحبًا بك في دليل الجنازة'), findsOneWidget);
+      expect(find.text('إرشاد شرعي واضح على المذهب الشافعي.'), findsOneWidget);
       expect(store.saved, AppLanguage.arabic);
     });
 
@@ -70,22 +70,26 @@ void main() {
       await tester.pumpWidget(const SizedBox());
       await pumpHagaha(tester, store: store);
       expect(find.byType(LanguageSelectionScreen), findsNothing);
-      expect(find.text('Welcome to Hagaha Janaasada'), findsOneWidget);
+      expect(find.text('Clear religious guidance, Shafiʿi school.'), findsOneWidget);
     });
   });
 
   group('changing language later', () {
-    testWidgets('Home switcher cycles all three languages instantly', (tester) async {
+    testWidgets('Settings switches all three languages instantly', (tester) async {
       final store = InMemoryLanguageStore(AppLanguage.somali);
       await pumpHagaha(tester, store: store);
-      expect(find.text('Ku soo dhowow Hagaha Janaasada'), findsOneWidget);
+      expect(find.text('Hagitaan diini ah oo cad, sida madhabka Shaafici.'), findsOneWidget);
 
-      await _tap(tester, _key('lang-compact-ar'));
-      expect(find.text('مرحبًا بك في دليل الجنازة'), findsOneWidget);
+      await _tap(tester, _key('open-settings'));
+      await _tap(tester, _key('lang-list-ar'));
+      await _tap(tester, find.byType(DirectionalBackButton));
+      expect(find.text('إرشاد شرعي واضح على المذهب الشافعي.'), findsOneWidget);
       expect(_appDirection(tester), TextDirection.rtl);
 
-      await _tap(tester, _key('lang-compact-en'));
-      expect(find.text('Welcome to Hagaha Janaasada'), findsOneWidget);
+      await _tap(tester, _key('open-settings'));
+      await _tap(tester, _key('lang-list-en'));
+      await _tap(tester, find.byType(DirectionalBackButton));
+      expect(find.text('Clear religious guidance, Shafiʿi school.'), findsOneWidget);
       expect(_appDirection(tester), TextDirection.ltr);
       expect(store.saved, AppLanguage.english);
     });
@@ -99,7 +103,7 @@ void main() {
       expect(find.text('Dejinta'), findsWidgets);
 
       await _tap(tester, find.byType(DirectionalBackButton));
-      expect(find.text('Ku soo dhowow Hagaha Janaasada'), findsOneWidget);
+      expect(find.text('Hagitaan diini ah oo cad, sida madhabka Shaafici.'), findsOneWidget);
       expect(store.saved, AppLanguage.somali);
     });
   });
@@ -109,7 +113,7 @@ void main() {
       await pumpHagaha(tester, store: InMemoryLanguageStore(AppLanguage.arabic));
       await _tap(tester, _key('module-washing'));
       await _tap(tester, _key('gender-female'));
-      expect(find.text('غسل الميتة (المرأة)'), findsOneWidget);
+      expect(find.text('الغُسل'), findsOneWidget);
 
       final back = find.byType(DirectionalBackButton);
       expect(tester.getCenter(back).dx, greaterThan(390 / 2));
@@ -232,6 +236,9 @@ void main() {
         expect(tester.takeException(), isNull);
         await _tap(tester, find.byType(DirectionalBackButton));
 
+        // The Home header scrolls with the list at large text sizes.
+        await tester.drag(find.byType(ListView).first, const Offset(0, 3000));
+        await tester.pumpAndSettle();
         await _tap(tester, _key('open-settings'));
         expect(tester.takeException(), isNull);
       });

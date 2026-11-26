@@ -577,11 +577,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'Online updates are not set up in this build. All content is included in the app.';
 
   @override
-  String get homeWelcomeTitle => 'Welcome to Hagaha Janaasada';
+  String get homeWelcomeTitle => 'Welcome';
 
   @override
-  String get homeWelcomeBody =>
-      'Clear, concise religious guidance you can rely on. Open any section directly.';
+  String get homeWelcomeBody => 'Clear religious guidance, Shafiʿi school.';
 
   @override
   String get moduleWashingDesc => 'How to wash the deceased correctly';
@@ -601,4 +600,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get deceasedGenderLabel => 'Gender of the deceased';
+
+  @override
+  String get textSizeLabel => 'Text size';
 }
